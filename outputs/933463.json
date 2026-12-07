@@ -1,0 +1,433 @@
+{
+  "source": {
+    "paper_id": "933463",
+    "title": "Curvature-Compensated BiCMOS Bandgap with 1-V Supply Voltage",
+    "doi": null,
+    "year": 2001
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "bandgap",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 1",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "systematic offset",
+      "metric_id": "offset",
+      "operator": "=",
+      "value": 1.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "1-V",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e13"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "gain",
+      "metric_id": "gain",
+      "operator": "=",
+      "value": 60.0,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "around 60 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e14"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "current consumption",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 9.2e-05,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "92 µA",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e9"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "temperature coefficient",
+      "metric_id": "temperature_coefficient",
+      "operator": "=",
+      "value": 7.5,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "ppm/K",
+      "raw": "7.5 ppm/K",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e10"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Power Consumption",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 9.2e-05,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "92μW",
+      "conditions": "T = 25° C",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e2",
+        "e10",
+        "e18"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Reference Voltage",
+      "metric_id": "reference_voltage",
+      "operator": "=",
+      "value": 0.536,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "536 mV",
+      "conditions": "T = 25° C",
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e19",
+        "e20",
+        "e21"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "vdd",
+      "operator": "=",
+      "value": 1.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "1V",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.8 μm",
+      "status": "stated",
+      "evidence_ids": [
+        "e10",
+        "e15",
+        "e16",
+        "e17"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "technology",
+      "operator": null,
+      "value": "BiCMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "BiCMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "e10",
+        "e15",
+        "e16",
+        "e17"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "measured",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [
+      {
+        "parameter": "temperature",
+        "value": "room temperature",
+        "evidence_ids": [
+          "e2",
+          "e9",
+          "e10",
+          "e11",
+          "e12"
+        ]
+      }
+    ],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE III",
+      "quote": "Power Supply Voltage | 1V"
+    },
+    {
+      "id": "e2",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The circuit, implemented in a submicron BiCMOS technology, operates with a supply voltage of 1 V, consuming 92 µ W at room temperature."
+    },
+    {
+      "id": "e3",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "This paper discusses a bandgap architecture capable of operating with a 1-V supply, while using a conventional BiCMOS technology with a threshold voltage of about 0.7 V for both n-channel and p-channel transistors."
+    },
+    {
+      "id": "e4",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. II",
+      "quote": "Using a supply voltage (V�� ) as low as 1 V, obviously 1.2 V cannot be produced; instead, we can generate a fraction of 1.2 V with similar temperature features."
+    },
+    {
+      "id": "e5",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. III",
+      "quote": "A careful analysis of the above issues shows that we can use a CMOS technology with a 1-V supply only if the thresholds of the n-channel and p-channel devices are 0.5 V or below."
+    },
+    {
+      "id": "e6",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. VII",
+      "quote": "This paper presented a BiCMOS bandgap reference circuit which produces an output voltage of 0.54 V, starting from a supply voltage as low as 1 V."
+    },
+    {
+      "id": "e7",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "Of course, when the supply voltage goes down below 1.2 V, it is no longer possible to use the conventional structures, and designing the required operational amplifier also becomes quite difficult."
+    },
+    {
+      "id": "e8",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. VI",
+      "quote": "The circuit operates properly with supply voltages higher than 0.95 V and achieves a dependence on the supply voltage as low as 212 ppm/V."
+    },
+    {
+      "id": "e9",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. VI",
+      "quote": "The total current consumption of the circuit at room temperature is 92 µ A."
+    },
+    {
+      "id": "e10",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. VII",
+      "quote": "The proposed bandgap reference circuit, fabricated in a 0.8-µ m BiCMOS technology, achieves a temperature coefficient of 7.5 ppm/K and depen- dence on the supply voltage of 212 ppm/V, with a power con- sumption of only 92 µ W at room temperature."
+    },
+    {
+      "id": "e11",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "The circuit also incorporates a network that, despite its simplicity, allows us to accurately correct the curvature error, thus limiting the voltage variation to 7.5 ppm/K in the temperature range from 0 °C."
+    },
+    {
+      "id": "e12",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. VI",
+      "quote": "We observe that a variation of 800 µ V in the temperature range from 0 °C is re- duced by the curvature compensation to approximately 300 µ V."
+    },
+    {
+      "id": "e13",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "In the bandgap circuit proposed, we use a nonconventional operational amplifier which achieves virtually zero systematic offset, operating directly from the 1-V power supply."
+    },
+    {
+      "id": "e14",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. III",
+      "quote": "Moreover, the gain of the opera- tional amplifier must be around 60 dB without any bandwidth constraints."
+    },
+    {
+      "id": "e15",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE III",
+      "quote": "Technology | 0.8 μm BiCMOS"
+    },
+    {
+      "id": "e16",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "The operational amplifier was designed using a 0.8- µm BiCMOS technology."
+    },
+    {
+      "id": "e17",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. VI",
+      "quote": "The proposed circuit was integrated using a 0.8- µm BiCMOS technology."
+    },
+    {
+      "id": "e18",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE III",
+      "quote": "Power Consumption @ T = 25° C | 92μW"
+    },
+    {
+      "id": "e19",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE III",
+      "quote": "Reference Voltage @ T = 25° C | 536 mV"
+    },
+    {
+      "id": "e20",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "In this paper, we present a bandgap circuit capable of generating a reference voltage of 0.54 V."
+    },
+    {
+      "id": "e21",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "Conventional structures allow us to achieve a reference voltage of about 1.2 V with minimum sensitivity to temperature variations."
+    },
+    {
+      "id": "e0",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Fig. 1 caption",
+      "quote": "Fig. 1."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.line_regulation|supply_dependence",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.psrr",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.output_noise",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

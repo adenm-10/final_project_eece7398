@@ -1,0 +1,108 @@
+{
+  "source": {
+    "paper": "1225803",
+    "title": "A 16-GHz Ultra-High-Speed Si–SiGe HBT Comparator"
+  },
+  "circuit_type": "comparator",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 1",
+    "evidence": [
+      "p. 1, Fig. 1 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 0.08,
+      "unit": "W",
+      "evidence": [
+        "p. 1, Abstract"
+      ]
+    },
+    {
+      "metric": "transient_response_time",
+      "operator": "=",
+      "value": 1.2e-11,
+      "unit": "s",
+      "evidence": [
+        "p. 3, Sec. II"
+      ]
+    },
+    {
+      "metric": "gain",
+      "operator": "=",
+      "value": 12.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 4, Sec. III"
+      ]
+    },
+    {
+      "metric": "offset",
+      "operator": "=",
+      "value": 0.001,
+      "unit": "V",
+      "evidence": [
+        "p. 4, Sec. III"
+      ]
+    },
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 0.08,
+      "unit": "W",
+      "evidence": [
+        "p. 4, Sec. IV"
+      ]
+    },
+    {
+      "metric": "supply_current",
+      "operator": "=",
+      "value": 0.0001,
+      "unit": "A",
+      "evidence": [
+        "p. 5, Sec. IV"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "parameter": "feature_size",
+      "value": 5e-07,
+      "unit": "m",
+      "evidence": [
+        "p. 1, Abstract"
+      ]
+    },
+    {
+      "parameter": "technology",
+      "value": "55-GHz BiCMOS",
+      "unit": null,
+      "evidence": [
+        "p. 1, Abstract"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 1, Abstract",
+    "p. 3, Sec. II",
+    "p. 4, Sec. III",
+    "p. 4, Sec. IV",
+    "p. 5, Sec. IV",
+    "p. 1, Fig. 1 caption"
+  ],
+  "missing_information": [
+    "constraints.vdd: not_stated",
+    "simulation_conditions.temperature_C: not_stated",
+    "simulation_conditions.corner: not_stated",
+    "objectives.sample_rate: only_in_plot"
+  ]
+}

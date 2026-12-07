@@ -1,0 +1,199 @@
+{
+  "source": {
+    "paper": "1253849",
+    "title": "A 69-mW 10-bit 80-MSample/s Pipelined CMOS ADC"
+  },
+  "circuit_type": "adc",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 1",
+    "evidence": [
+      "p. 2, Fig. 1 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "sample_rate",
+      "operator": "=",
+      "value": 80000000.0,
+      "unit": "S/s",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 1, Sec. I",
+        "p. 2, Sec. II",
+        "p. 6, Sec. V",
+        "p. 7, Sec. V",
+        "p. 8, Sec. VI",
+        "p. 8, Sec. V"
+      ]
+    },
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 0.069,
+      "unit": "W",
+      "evidence": [
+        "p. 1, Abstract"
+      ]
+    },
+    {
+      "metric": "area",
+      "operator": "=",
+      "value": 1.85e-06,
+      "unit": "m²",
+      "evidence": [
+        "p. 8, Sec. VI",
+        "p. 1, Abstract"
+      ]
+    },
+    {
+      "metric": "resolution",
+      "operator": "=",
+      "value": 1.0,
+      "unit": "bit",
+      "evidence": [
+        "p. 1, Sec. II",
+        "p. 1, Sec. II"
+      ]
+    },
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 0.032,
+      "unit": "W",
+      "evidence": [
+        "p. 4, Sec. IV"
+      ]
+    },
+    {
+      "metric": "gain",
+      "operator": "=",
+      "value": -3.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 5, Sec. IV"
+      ]
+    },
+    {
+      "metric": "dc_gain",
+      "operator": ">=",
+      "value": 90.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 5, Sec. IV"
+      ]
+    },
+    {
+      "metric": "gbw",
+      "operator": ">=",
+      "value": 1000000000.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 5, Sec. IV"
+      ]
+    },
+    {
+      "metric": "inl",
+      "operator": "<=",
+      "value": 0.5,
+      "unit": "LSB",
+      "evidence": [
+        "p. 6, Sec. V"
+      ]
+    },
+    {
+      "metric": "dnl",
+      "operator": "<=",
+      "value": 0.25,
+      "unit": "LSB",
+      "evidence": [
+        "p. 6, Sec. V"
+      ]
+    },
+    {
+      "metric": "sfdr",
+      "operator": "=",
+      "value": 73.0,
+      "unit": "dBc",
+      "evidence": [
+        "p. 6, Sec. V"
+      ]
+    },
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 0.069,
+      "unit": "W",
+      "evidence": [
+        "p. 7, Sec. V"
+      ]
+    },
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 0.069,
+      "unit": "W",
+      "evidence": [
+        "p. 8, Sec. VI"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "parameter": "vdd",
+      "value": 3.0,
+      "unit": "V",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 4, Sec. IV",
+        "p. 7, Sec. V",
+        "p. 5, Sec. IV",
+        "p. 5, Sec. IV",
+        "p. 5, Sec. IV"
+      ]
+    },
+    {
+      "parameter": "feature_size",
+      "value": 1.8e-07,
+      "unit": "m",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 6, Sec. V",
+        "p. 8, Sec. VI"
+      ]
+    },
+    {
+      "parameter": "technology",
+      "value": "dual-gate-oxidation CMOS",
+      "unit": null,
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 6, Sec. V",
+        "p. 8, Sec. VI"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "corner": "FS",
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 1, Abstract",
+    "p. 1, Sec. I",
+    "p. 2, Sec. II",
+    "p. 6, Sec. V",
+    "p. 7, Sec. V",
+    "p. 8, Sec. VI",
+    "p. 8, Sec. V",
+    "p. 4, Sec. IV",
+    "p. 5, Sec. IV",
+    "p. 1, Sec. II",
+    "p. 2, Fig. 1 caption"
+  ],
+  "missing_information": [
+    "simulation_conditions.temperature_C: not_stated",
+    "objectives.sndr|enob: not_stated"
+  ]
+}

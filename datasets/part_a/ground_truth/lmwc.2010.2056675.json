@@ -1,0 +1,1355 @@
+{
+  "source": {
+    "paper_id": "lmwc.2010.2056675",
+    "title": "A High Efficiency Broadband Class-E Power Amplifier Using a Reactance Compensation Technique",
+    "doi": "10.1109/LMWC.2010.2056675",
+    "year": 2010
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": "One fabricated two-stage MMIC. M1 and M2 are stages of the same amplifier.",
+      "circuit_type": "pa",
+      "function": "Broadband RF power amplification for wireless mobile communications.",
+      "topology_ref": {
+        "value": "Class-B driver feeds a class-E output stage. Input and interstage networks provide conjugate matching. Complete schematic in Fig. 3.",
+        "structures": null,
+        "figure": "Fig. 3",
+        "evidence_ids": [
+          "E04",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32",
+          "E33"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "efficiency (not in list)",
+      "metric_id": null,
+      "operator": "maximize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "maximize",
+      "conditions": "Qualitative target; High efficiency and broad bandwidth",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E21"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "efficiency (not in list)",
+        "printed_value": "maximize",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'efficiency (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "3-dB bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "maximize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "maximize",
+      "conditions": "Qualitative target; High efficiency and broad bandwidth",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E21"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 1,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "3-dB bandwidth",
+        "printed_value": "maximize",
+        "metric_match": "3-db bandwidth"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "output P1dB",
+      "metric_id": "p1db_out",
+      "operator": "=",
+      "value": 28.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "28 dBm",
+      "conditions": "3.5 GHz, on wafer; source metric: Output P₁dB",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E37",
+        "E38",
+        "E39"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "output P1dB",
+        "printed_value": "28",
+        "metric_match": "output p1db"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "power gain",
+      "metric_id": "power_gain",
+      "operator": "=",
+      "value": 20.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "20 dB",
+      "conditions": "3.5 GHz, output-power sweep; source metric: Peak power gain",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E37",
+        "E38",
+        "E39"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power gain",
+        "printed_value": "20",
+        "metric_match": "power gain"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "PAE",
+      "metric_id": "pae",
+      "operator": "=",
+      "value": 73.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "%",
+      "raw": "73 %",
+      "conditions": "3.5 GHz, Pin = 8 dBm; source metric: Peak PAE",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E37",
+        "E38",
+        "E39"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "PAE",
+        "printed_value": "73",
+        "metric_match": "pae"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "output P1dB",
+      "metric_id": "p1db_out",
+      "operator": ">=",
+      "value": 27.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": ">27 dBm",
+      "conditions": "1.5–3.8 GHz; author-labeled P₁dB. Fig. 6: Pin = 8 dBm; compression sweep procedure unspecified.; source metric: Output P₁dB",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 3,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "output P1dB",
+        "printed_value": ">27",
+        "metric_match": "output p1db"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "power gain",
+      "metric_id": "power_gain",
+      "operator": ">=",
+      "value": 18.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": ">18 dB",
+      "conditions": "1.5–3.8 GHz, Pin = 8 dBm",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 4,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power gain",
+        "printed_value": ">18",
+        "metric_match": "power gain"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "PAE",
+      "metric_id": "pae",
+      "operator": ">=",
+      "value": 62.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "%",
+      "raw": ">62 %",
+      "conditions": "1.5–3.8 GHz, Pin = 8 dBm",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 5,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "PAE",
+        "printed_value": ">62",
+        "metric_match": "pae"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "process",
+      "operator": null,
+      "value": "GaAs",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "GaAs",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E22",
+        "E08",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "process",
+        "printed_value": "GaAs"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'GaAs' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 5e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.5 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E22",
+        "E08",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "0.5"
+      }
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "main",
+      "name": "inductance",
+      "kind": "inductance",
+      "component_ref": "Lp",
+      "value": 5e-09,
+      "unit": "H",
+      "raw": "5 nH",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "inductance",
+        "printed_value": "5"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "Cp",
+      "value": 7e-13,
+      "unit": "F",
+      "raw": "0.7 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "capacitance",
+        "printed_value": "0.7"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "inductance",
+      "kind": "inductance",
+      "component_ref": "Ls",
+      "value": 1.7e-09,
+      "unit": "H",
+      "raw": "1.7 nH",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "inductance",
+        "printed_value": "1.7"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "Cs",
+      "value": 4e-12,
+      "unit": "F",
+      "raw": "4 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "capacitance",
+        "printed_value": "4"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "resistance",
+      "kind": "resistance",
+      "component_ref": "RL",
+      "value": 27.0,
+      "unit": "Ω",
+      "raw": "27 Ω",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E23",
+        "E24",
+        "E04",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 4,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "resistance",
+        "printed_value": "27"
+      }
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": null,
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Analysis Type",
+        "value": "Not stated",
+        "evidence_ids": [
+          "E05",
+          "E34",
+          "E35",
+          "E36",
+          "E06",
+          "E37",
+          "E38",
+          "E39",
+          "E07",
+          "E40",
+          "E41",
+          "E42",
+          "E10",
+          "E49",
+          "E11"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Measurement: On-wafer probing. Driver Vd1 = 3 V and output Vd2 = 6 V.",
+        "evidence_ids": [
+          "E05",
+          "E34",
+          "E35",
+          "E36"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Power sweep: 3.5 GHz, Vd2 = 6 V. Fig. 5 plots gain and PAE against output power.",
+        "evidence_ids": [
+          "E06",
+          "E37",
+          "E38",
+          "E39"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Frequency sweep: Figs. 6–7 specify Pin = 8 dBm and Vd2 = 6 V.",
+        "evidence_ids": [
+          "E07",
+          "E40",
+          "E41",
+          "E42"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Simulation: Full-wave EM analysis of passives. Fig. 2 concerns the compensation network.",
+        "evidence_ids": [
+          "E05",
+          "E34",
+          "E35",
+          "E36"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Technology / device reference only: Sec. II reports device fmax about 70 GHz, fT about 35 GHz, typical breakdown voltage 15 V, and peak transconductance 500 mS/mm. These describe the process/device, not complete-PA performance or adopted numerical design targets.",
+        "evidence_ids": [
+          "E10",
+          "E49"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Passive network simulation only: The authors state that the simulated conductance of the compensation network varies within 0.2 S (their wording). This auxiliary model statement is not a measured result or a simulated metric for the complete PA.",
+        "evidence_ids": [
+          "E11"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Chip dimensions (not in list): 2 × 2; mm² as printed; Whole MMIC photograph, Fig. 4; fabricated layout; no area calculated; source metric: Chip dimensions; measured",
+        "evidence_ids": [
+          "E05",
+          "E34",
+          "E35",
+          "E36"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Device sizing: M1 / M2; 4 × 150 / 8 × 150; µm, as labeled",
+        "evidence_ids": [
+          "E04",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32",
+          "E33"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Output match: Series L / shunt C; 1.4 nH / 1.67 pF; as listed",
+        "evidence_ids": [
+          "E04",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32",
+          "E33"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Input matching network: Series C / shunt L; 1.67 pF / 1.4 nH; as labeled in Fig. 3",
+        "evidence_ids": [
+          "E09",
+          "E43",
+          "E44",
+          "E45",
+          "E46",
+          "E47",
+          "E48"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Interstage matching network: Series C / shunt L; 2 pF / 3.1 nH; as labeled in Fig. 3",
+        "evidence_ids": [
+          "E09",
+          "E43",
+          "E44",
+          "E45",
+          "E46",
+          "E47",
+          "E48"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Bias branch components: Bypass capacitors / resistors; 32 pF / 20 Ω; repeated nominal values, as labeled",
+        "evidence_ids": [
+          "E09",
+          "E43",
+          "E44",
+          "E45",
+          "E46",
+          "E47",
+          "E48"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "fractional bandwidth: 87; %; Table I, 1.5–3.8 GHz; reported",
+        "evidence_ids": [
+          "E08",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E19",
+          "E20"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Network design criterion: dB_AB(ω)/dω = 0 at ω = ω₀ (zero susceptance slope at resonance), Eq. (2); —;",
+        "evidence_ids": [
+          "E03",
+          "E23",
+          "E24"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Driver drain feed: Inductor at Vd1; 2.7; nH",
+        "evidence_ids": [
+          "E09",
+          "E43",
+          "E44",
+          "E45",
+          "E46",
+          "E47",
+          "E48"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "RL design point: 6 V supply and 27 dBm output",
+        "evidence_ids": [
+          "E03",
+          "E23",
+          "E24",
+          "E04",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32",
+          "E33"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E09",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E19",
+      "E20",
+      "E23",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "E28",
+      "E29",
+      "E30",
+      "E31",
+      "E32",
+      "E33",
+      "E34",
+      "E35",
+      "E36",
+      "E37",
+      "E38",
+      "E39",
+      "E40",
+      "E41",
+      "E42",
+      "E43",
+      "E44",
+      "E45",
+      "E46",
+      "E47",
+      "E48",
+      "E49"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "To achieve high efficiency and broad bandwidth, the reactance compensation component is employed in the load network of the class-E PA."
+    },
+    {
+      "id": "E21",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "Therefore, a high efficiency PA is required for the mobile communications due to the limitation of the battery capacity."
+    },
+    {
+      "id": "E02",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. II",
+      "quote": "The two-stage class-E PA is designed using 0.5 µm E/D-PHEMT process provided by WIN Semiconductors Corp."
+    },
+    {
+      "id": "E22",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. II",
+      "quote": "The reactance compensation network consists of series LC (Ls − Cs) and shunt LC (Lp − Cp) resonators."
+    },
+    {
+      "id": "E03",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "To achieve broad bandwidth at the resonant angular frequency ω0, the slope of the susceptance versus the angular frequency should be zero."
+    },
+    {
+      "id": "E23",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Eq. (2)",
+      "quote": "dBAB(ω)/dω |ω=ω0 = 0."
+    },
+    {
+      "id": "E24",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "With a dc supply voltage of 6 V and an output power of 27 dBm, the load resistance (RL) is 27 Ω."
+    },
+    {
+      "id": "E04",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 printed label",
+      "quote": "M1 : 4 × 150 µm"
+    },
+    {
+      "id": "E25",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 printed label",
+      "quote": "M2 : 8 × 150 µm"
+    },
+    {
+      "id": "E26",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 printed label",
+      "quote": "Lp 5 nH"
+    },
+    {
+      "id": "E27",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 printed label",
+      "quote": "Cp 0.7 pF"
+    },
+    {
+      "id": "E28",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 printed label",
+      "quote": "Ls 1.7 nH"
+    },
+    {
+      "id": "E29",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 printed label",
+      "quote": "Cs 4 pF"
+    },
+    {
+      "id": "E30",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 output matching network series-inductor label",
+      "quote": "1.4 nH"
+    },
+    {
+      "id": "E31",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 output matching network shunt-capacitor label",
+      "quote": "1.67 pF"
+    },
+    {
+      "id": "E32",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "The drive stage is designed using class-B mode for high gain and high efficiency."
+    },
+    {
+      "id": "E33",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "The input and the inter-stage networks are conjugate matches for high power gain."
+    },
+    {
+      "id": "E05",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "The passive components, including transmission lines, MIM capacitors, and spiral inductors, are all simulated with a full-wave EM simulator [13]."
+    },
+    {
+      "id": "E34",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "The chip photo of the two-stage class-E PA is shown in Fig. 4 with a chip size of 2 × 2 mm²."
+    },
+    {
+      "id": "E35",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. III",
+      "quote": "The proposed class-E PA is fully characterized via on-wafer probing."
+    },
+    {
+      "id": "E36",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. III",
+      "quote": "The dc supply voltage Vd1 and Vd2 of the two-stage class-E PA are 3 and 6 V, respectively."
+    },
+    {
+      "id": "E06",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "The measured power gain and PAE as a function of output power at 3.5 GHz are plotted in Fig. 5."
+    },
+    {
+      "id": "E37",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "The measured output P1dB is 28 dBm with a peak power gain of 20 dB."
+    },
+    {
+      "id": "E38",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "The peak PAE is 73% with an input power of 8 dBm."
+    },
+    {
+      "id": "E39",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Fig. 5 caption",
+      "quote": "Measured power gain and PAE as a function of output power at fixed drain bias voltage Vd2 = 6 V."
+    },
+    {
+      "id": "E07",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "From 1.5 to 3.8 GHz, our class-E PA demonstrates a power added efficiency (PAE) of above 62% and an output 1 dB compression point (P1dB) of higher than 27 dBm over the 3 dB bandwidth."
+    },
+    {
+      "id": "E40",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "Between 1.5 and 3.8 GHz, the measured output power, power gain, and PAE are better than 27 dBm, 18 dB, and 62%, respectively."
+    },
+    {
+      "id": "E41",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Fig. 6 caption",
+      "quote": "Measured output and gain as a function of frequency with an input power of 8 dBm and Vd2 = 6 V."
+    },
+    {
+      "id": "E42",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Fig. 7 caption",
+      "quote": "Measured PAE as a function of frequency with an input power of 8 dBm and Vd2 = 6 V."
+    },
+    {
+      "id": "E08",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work Technology | 0.5-µm GaAs PHEMT"
+    },
+    {
+      "id": "E12",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work Freq. (GHz) | 1.5 – 3.8"
+    },
+    {
+      "id": "E13",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work Vdd (V) | 6"
+    },
+    {
+      "id": "E14",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work Pout (W) | 0.62"
+    },
+    {
+      "id": "E15",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work Gain (dB) | 20"
+    },
+    {
+      "id": "E16",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work PAE (%) | 73"
+    },
+    {
+      "id": "E17",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work BW (%) | 87"
+    },
+    {
+      "id": "E18",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work FOMPA | 110.9"
+    },
+    {
+      "id": "E19",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work FOMPA,BW | 95.48"
+    },
+    {
+      "id": "E20",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work Power Density (W/mm) | 0.52"
+    },
+    {
+      "id": "E09",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 input series-capacitor label",
+      "quote": "1.67 pF"
+    },
+    {
+      "id": "E43",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 input shunt-inductor label",
+      "quote": "1.4 nH"
+    },
+    {
+      "id": "E44",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 interstage series-capacitor label",
+      "quote": "2 pF"
+    },
+    {
+      "id": "E45",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 interstage shunt-inductor label",
+      "quote": "3.1 nH"
+    },
+    {
+      "id": "E46",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 driver drain-feed label",
+      "quote": "2.7 nH"
+    },
+    {
+      "id": "E47",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 bias bypass-capacitor labels",
+      "quote": "32 pF"
+    },
+    {
+      "id": "E48",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 bias resistor labels",
+      "quote": "20 Ω"
+    },
+    {
+      "id": "E10",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. II",
+      "quote": "The maximum oscillator frequency (fmax) of an E-mode device is about 70 GHz, and a unity gain frequency (fT) is about 35 GHz."
+    },
+    {
+      "id": "E49",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. II",
+      "quote": "The breakdown voltage is typically 15 V and the peak transconductance is 500 mS/mm."
+    },
+    {
+      "id": "E11",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "Also, the simulated conductance of the network is varying within 0.2 S."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "test conditions: temperature",
+      "reason": "not_stated",
+      "note": "No temperature or corner specified for chip measurements."
+    },
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "No temperature or corner specified for chip measurements."
+    },
+    {
+      "field": "objectives: DC power",
+      "reason": "not_stated",
+      "note": "Stage voltages are stated without total DC consumption or stage currents."
+    },
+    {
+      "field": "objectives: drain current",
+      "reason": "not_stated",
+      "note": "Stage voltages are stated without total DC consumption or stage currents."
+    },
+    {
+      "field": "design variables: Gate bias",
+      "reason": "not_stated",
+      "note": "Vg1 and Vg2 are labeled without voltage values in Fig. 3."
+    },
+    {
+      "field": "objectives: Saturated power",
+      "reason": "not_stated",
+      "note": "No explicit Psat value. Table I labels its entry Pout."
+    },
+    {
+      "field": "design variables: Transistor output capacitance Co",
+      "reason": "not_stated",
+      "note": "Figs. 1 and 3 and Eq. (5) use Co and Cp, but do not separately quantify Co. The labeled Cp = 0.7 pF is the shunt capacitor and is not a reported value for Co or Co + Cp."
+    },
+    {
+      "field": "objectives: lmwc.2010.2056675-C01: broadband output measurement definition",
+      "reason": "ambiguous",
+      "note": "SectionI andFig.6 label the broadband output asP1dB, whileFig.6/SectionIII also specifyPin=8dBm; a per-frequency compression sweep is not described (E07, E40–E42). Annotation decision: retain the author-labeled>27dBm result with both the source label and fixed-drive qualification. Do not claim an independently established compression-sweep procedure or add a duplicate fixed-drive output result."
+    },
+    {
+      "field": "objectives: area",
+      "reason": "not_stated",
+      "note": "A numerical scalar area is not separately stated in the retained source entry; dimensions remain in Section 6 without multiplication."
+    },
+    {
+      "field": "objectives: fractional bandwidth origin",
+      "reason": "not_stated",
+      "note": "The printed 87% comparison value is retained in S6; the table does not independently identify its measurement/calculation origin."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/lmwc.2010.2056675.pdf",
+    "annotator": "AI-assisted reference extraction / 2026-11-29; First Pass completion and review checkboxes confirmed by user / 2026-11-29",
+    "verification": {
+      "Manual extraction completed": false,
+      "Values, units and classification checked": false,
+      "Evidence and missing information checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'efficiency (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 0,
+          "page": 1,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "efficiency (not in list)",
+          "printed_value": "maximize",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'GaAs' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 0,
+          "page": 2,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "process",
+          "printed_value": "GaAs"
+        }
+      }
+    ],
+    "features": [
+      "inequality",
+      "long_worksheet",
+      "no_metric_id",
+      "qualitative",
+      "single_design",
+      "text_value"
+    ],
+    "corrections": []
+  }
+}

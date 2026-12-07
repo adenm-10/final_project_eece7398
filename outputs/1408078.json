@@ -1,0 +1,1243 @@
+{
+  "source": {
+    "paper_id": "1408078",
+    "title": "Single Miller Capacitor Frequency Compensation Technique for Low-Power Multistage Amplifiers",
+    "doi": "10.1109/JSSC.2005.843602",
+    "year": 2005
+  },
+  "designs": [
+    {
+      "variant": "SMC",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "op_amp",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 6",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    },
+    {
+      "variant": "SMFFC",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "op_amp",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 6",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "all",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "<=",
+      "value": 0.00042,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "less than 0.42 mW",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e1"
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "phase margin",
+      "metric_id": "phase_margin",
+      "operator": "=",
+      "value": 50.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "deg",
+      "raw": "50°",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "gain",
+      "metric_id": "gain",
+      "operator": "=",
+      "value": 100.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "100-dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e6"
+      ]
+    },
+    {
+      "variant": "SMC",
+      "metric": "DC gain",
+      "metric_id": "dc_gain",
+      "operator": ">=",
+      "value": 100.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": ">100",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e8"
+      ]
+    },
+    {
+      "variant": "SMC",
+      "metric": "GBW",
+      "metric_id": "gbw",
+      "operator": "=",
+      "value": 4600000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "4.6",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e1",
+        "e7",
+        "e9"
+      ]
+    },
+    {
+      "variant": "SMC",
+      "metric": "Phase margin",
+      "metric_id": "phase_margin",
+      "operator": "=",
+      "value": 58.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "deg",
+      "raw": "58°",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e10"
+      ]
+    },
+    {
+      "variant": "SMC",
+      "metric": "Power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.00038,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "0.38@2",
+      "conditions": "Vdd; 2",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e11"
+      ]
+    },
+    {
+      "variant": "SMC",
+      "metric": "SR",
+      "metric_id": "slew_rate",
+      "operator": "=",
+      "value": 3280000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/s",
+      "raw": "3.28",
+      "conditions": "+",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e13"
+      ]
+    },
+    {
+      "variant": "SMC",
+      "metric": "SR",
+      "metric_id": "slew_rate",
+      "operator": "=",
+      "value": 1310000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/s",
+      "raw": "1.31",
+      "conditions": "-",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e14"
+      ]
+    },
+    {
+      "variant": "SMC",
+      "metric": "+1% TS",
+      "metric_id": "settling_time",
+      "operator": "=",
+      "value": 5.3e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "s",
+      "raw": "0.53",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e15"
+      ]
+    },
+    {
+      "variant": "SMC",
+      "metric": "-1% TS",
+      "metric_id": "settling_time",
+      "operator": "=",
+      "value": 4e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "s",
+      "raw": "0.4",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e16"
+      ]
+    },
+    {
+      "variant": "SMC",
+      "metric": "Area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 2e-08,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.020",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e17"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "DC gain",
+      "metric_id": "dc_gain",
+      "operator": ">=",
+      "value": 100.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": ">100",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e20"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "GBW",
+      "metric_id": "gbw",
+      "operator": "=",
+      "value": 9000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "9",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e21"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "Phase margin",
+      "metric_id": "phase_margin",
+      "operator": "=",
+      "value": 57.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "deg",
+      "raw": "57°",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e22"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "Power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.00041,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "0.41@2",
+      "conditions": "Vdd; 2",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e23"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "SR",
+      "metric_id": "slew_rate",
+      "operator": "=",
+      "value": 4800000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/s",
+      "raw": "4.8",
+      "conditions": "+",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e25"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "SR",
+      "metric_id": "slew_rate",
+      "operator": "=",
+      "value": 2000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/s",
+      "raw": "2",
+      "conditions": "-",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e26"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "+1% TS",
+      "metric_id": "settling_time",
+      "operator": "=",
+      "value": 5.8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "s",
+      "raw": "0.58",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e27"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "-1% TS",
+      "metric_id": "settling_time",
+      "operator": "=",
+      "value": 4.2999999999999996e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "s",
+      "raw": "0.43",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e28"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "Area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 1.5e-08,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.015",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e29"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "all",
+      "parameter": "vdd",
+      "operator": "=",
+      "value": 1.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "±1-V",
+      "status": "stated",
+      "evidence_ids": [
+        "e1"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "parameter": "load_capacitance",
+      "operator": "=",
+      "value": 5e-10,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "F",
+      "raw": "500-pF",
+      "status": "stated",
+      "evidence_ids": [
+        "e7"
+      ]
+    },
+    {
+      "variant": "all",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 5e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.5μm",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e18",
+        "e19",
+        "e30"
+      ]
+    },
+    {
+      "variant": "all",
+      "parameter": "technology",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e18",
+        "e19",
+        "e30"
+      ]
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "SMC",
+      "name": "Cm",
+      "kind": "capacitance",
+      "component_ref": "Cm",
+      "value": 7e-12,
+      "unit": "F",
+      "raw": "Cm=7 (one)",
+      "status": "stated",
+      "evidence_ids": [
+        "e12"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "name": "Cm",
+      "kind": "capacitance",
+      "component_ref": "Cm",
+      "value": 4e-12,
+      "unit": "F",
+      "raw": "Cm=4 (one)",
+      "status": "stated",
+      "evidence_ids": [
+        "e24"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "Mb1",
+      "kind": "transistor_W_L",
+      "component_ref": "Mb1",
+      "value": {
+        "W": 1.11e-05,
+        "L": 1.05e-06
+      },
+      "unit": "m",
+      "raw": "2*(5.55/1.05)",
+      "status": "stated",
+      "evidence_ids": [
+        "e31",
+        "e32"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "Mb2",
+      "kind": "transistor_W_L",
+      "component_ref": "Mb2",
+      "value": {
+        "W": 4.44e-05,
+        "L": 1.05e-06
+      },
+      "unit": "m",
+      "raw": "8*(5.55/1.05)",
+      "status": "stated",
+      "evidence_ids": [
+        "e33",
+        "e34"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "M1,2",
+      "kind": "transistor_W_L",
+      "component_ref": "M1,2",
+      "value": {
+        "W": 4.92e-05,
+        "L": 6e-07
+      },
+      "unit": "m",
+      "raw": "8*(6.15/0.6)",
+      "status": "stated",
+      "evidence_ids": [
+        "e35",
+        "e36"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "M3,4",
+      "kind": "transistor_W_L",
+      "component_ref": "M3,4",
+      "value": {
+        "W": 6.03e-05,
+        "L": 1.05e-06
+      },
+      "unit": "m",
+      "raw": "6*(10.05/1.05)",
+      "status": "stated",
+      "evidence_ids": [
+        "e37",
+        "e38"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "M5,6",
+      "kind": "transistor_W_L",
+      "component_ref": "M5,6",
+      "value": {
+        "W": 2.01e-05,
+        "L": 1.05e-06
+      },
+      "unit": "m",
+      "raw": "2*(10.05/1.05)",
+      "status": "stated",
+      "evidence_ids": [
+        "e39",
+        "e40"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "M7,8",
+      "kind": "transistor_W_L",
+      "component_ref": "M7,8",
+      "value": {
+        "W": 3.69e-05,
+        "L": 1.95e-06
+      },
+      "unit": "m",
+      "raw": "6*(6.15/1.95)",
+      "status": "stated",
+      "evidence_ids": [
+        "e41",
+        "e42"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "M9",
+      "kind": "transistor_W_L",
+      "component_ref": "M9",
+      "value": {
+        "W": 3.78e-05,
+        "L": 6e-07
+      },
+      "unit": "m",
+      "raw": "6*(6.3/0.6)",
+      "status": "stated",
+      "evidence_ids": [
+        "e43",
+        "e44"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "M10,11",
+      "kind": "transistor_W_L",
+      "component_ref": "M10,11",
+      "value": {
+        "W": 1.8e-05,
+        "L": 7.5e-07
+      },
+      "unit": "m",
+      "raw": "2*(9/0.75)",
+      "status": "stated",
+      "evidence_ids": [
+        "e45",
+        "e46"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "M12",
+      "kind": "transistor_W_L",
+      "component_ref": "M12",
+      "value": {
+        "W": 3.33e-05,
+        "L": 6e-07
+      },
+      "unit": "m",
+      "raw": "6*(5.55/0.6)",
+      "status": "stated",
+      "evidence_ids": [
+        "e47",
+        "e48"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "M14",
+      "kind": "transistor_W_L",
+      "component_ref": "M14",
+      "value": {
+        "W": 0.0001005,
+        "L": 6e-07
+      },
+      "unit": "m",
+      "raw": "10*(10.05/0.6)",
+      "status": "stated",
+      "evidence_ids": [
+        "e49",
+        "e50"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "M13",
+      "kind": "transistor_W_L",
+      "component_ref": "M13",
+      "value": {
+        "W": 1.86e-05,
+        "L": 6e-07
+      },
+      "unit": "m",
+      "raw": "2*(9.3/0.6)",
+      "status": "stated",
+      "evidence_ids": [
+        "e51",
+        "e52"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "name": "Mf1,2",
+      "kind": "transistor_W_L",
+      "component_ref": "Mf1,2",
+      "value": {
+        "W": 3.33e-05,
+        "L": 7.5e-07
+      },
+      "unit": "m",
+      "raw": "6*(5.55/0.75)",
+      "status": "stated",
+      "evidence_ids": [
+        "e53"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "name": "Mb3",
+      "kind": "transistor_W_L",
+      "component_ref": "Mb3",
+      "value": {
+        "W": 3.33e-05,
+        "L": 1.05e-06
+      },
+      "unit": "m",
+      "raw": "6*(5.55/1.05)",
+      "status": "stated",
+      "evidence_ids": [
+        "e54"
+      ]
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": "both",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The 0.5-µ m CMOS ampliﬁers, SMC, and SMFFC driving a 25-k //120-pF load achieve 4.6-MHz and 9-MHz gain-bandwidth product, respectively, each dissipates less than 0.42 mW of power with a ±1-V power supply, and each occupies less than 0.02 mm2 of silicon area."
+    },
+    {
+      "id": "e2",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "The phase margin (PM) is given by Under the stability conditions on (���/�1), (���/ , the phase margin becomes 50° . 4) Slew Rate and Settling Time: The transient response of the ampliﬁer is comprised of the slewing and settling behavior of the ampliﬁer in closed-loop condition [14]."
+    },
+    {
+      "id": "e3",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "In the proposed ampliﬁer, there are no pole-zero doublets in the passband, and the calculated phase margin is 50 °."
+    },
+    {
+      "id": "e4",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. III",
+      "quote": "The phase margin (PM) is calculated as In our particular case, PM yields 75° ."
+    },
+    {
+      "id": "e5",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. III",
+      "quote": "Since the zero-pole doublet occurs at high frequency (around twice the bandwidth), the performance of the ampliﬁer is not signiﬁcantly disturbed. 4) Slew Rate and Settling Time: In the case of SMFFC the theoretical phase margin obtainable is close to 75 °."
+    },
+    {
+      "id": "e6",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "For example, a 100-dB gain from three stages can be distributed as 60, 30, and 10 dB for the ﬁrst, second, and third stages, respectively."
+    },
+    {
+      "id": "e7",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "Increasing the value of the Miller capacitor m C from 4 to 8 pF, with a 500-pF load capacitor, SMFFC achieves 4.64-MHz GBW, and 59 ° phase margin with the same power consumption as that for 25-k Ω//500-pF load."
+    },
+    {
+      "id": "e8",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "THIS WORK SMC | DC gain(dB) | >100"
+    },
+    {
+      "id": "e9",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "THIS WORK SMC | GBW(MHz) | 4.6"
+    },
+    {
+      "id": "e10",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "THIS WORK SMC | Phase margin | 58°"
+    },
+    {
+      "id": "e11",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "THIS WORK SMC | Power(mW@Vdd) | 0.38@2"
+    },
+    {
+      "id": "e12",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "THIS WORK SMC | Capacitor Value (pF) | Cm=7 (one)"
+    },
+    {
+      "id": "e13",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "THIS WORK SMC | SR+(V/μS) | 3.28"
+    },
+    {
+      "id": "e14",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "THIS WORK SMC | SR-(V/μS) | 1.31"
+    },
+    {
+      "id": "e15",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "THIS WORK SMC | +1% TS (μs) | 0.53"
+    },
+    {
+      "id": "e16",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "THIS WORK SMC | -1% TS (μs) | 0.4"
+    },
+    {
+      "id": "e17",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "THIS WORK SMC | Area(mm²) | 0.020"
+    },
+    {
+      "id": "e18",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "THIS WORK SMC | Technology | 0.5μm CMOS"
+    },
+    {
+      "id": "e19",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The proposed SMC and SMFFC ampliﬁers are implemented in AMI 0.5-µ m CMOS technology."
+    },
+    {
+      "id": "e20",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "THIS WORK SMFFC | DC gain(dB) | >100"
+    },
+    {
+      "id": "e21",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "THIS WORK SMFFC | GBW(MHz) | 9"
+    },
+    {
+      "id": "e22",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "THIS WORK SMFFC | Phase margin | 57°"
+    },
+    {
+      "id": "e23",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "THIS WORK SMFFC | Power(mW@Vdd) | 0.41@2"
+    },
+    {
+      "id": "e24",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "THIS WORK SMFFC | Capacitor Value (pF) | Cm=4 (one)"
+    },
+    {
+      "id": "e25",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "THIS WORK SMFFC | SR+(V/μS) | 4.8"
+    },
+    {
+      "id": "e26",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "THIS WORK SMFFC | SR-(V/μS) | 2"
+    },
+    {
+      "id": "e27",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "THIS WORK SMFFC | +1% TS (μs) | 0.58"
+    },
+    {
+      "id": "e28",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "THIS WORK SMFFC | -1% TS (μs) | 0.43"
+    },
+    {
+      "id": "e29",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "THIS WORK SMFFC | Area(mm²) | 0.015"
+    },
+    {
+      "id": "e30",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "THIS WORK SMFFC | Technology | 0.5μm CMOS"
+    },
+    {
+      "id": "e31",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMC | Mb1 | 2*(5.55/1.05)"
+    },
+    {
+      "id": "e32",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC | Mb1 | 2*(5.55/1.05)"
+    },
+    {
+      "id": "e33",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMC | Mb2 | 8*(5.55/1.05)"
+    },
+    {
+      "id": "e34",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC | Mb2 | 8*(5.55/1.05)"
+    },
+    {
+      "id": "e35",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMC | M1,2 | 8*(6.15/0.6)"
+    },
+    {
+      "id": "e36",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC | M1,2 | 8*(6.15/0.6)"
+    },
+    {
+      "id": "e37",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMC | M3,4 | 6*(10.05/1.05)"
+    },
+    {
+      "id": "e38",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC | M3,4 | 6*(10.05/1.05)"
+    },
+    {
+      "id": "e39",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMC | M5,6 | 2*(10.05/1.05)"
+    },
+    {
+      "id": "e40",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC | M5,6 | 2*(10.05/1.05)"
+    },
+    {
+      "id": "e41",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMC | M7,8 | 6*(6.15/1.95)"
+    },
+    {
+      "id": "e42",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC | M7,8 | 6*(6.15/1.95)"
+    },
+    {
+      "id": "e43",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMC | M9 | 6*(6.3/0.6)"
+    },
+    {
+      "id": "e44",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC | M9 | 6*(6.3/0.6)"
+    },
+    {
+      "id": "e45",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMC | M10,11 | 2*(9/0.75)"
+    },
+    {
+      "id": "e46",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC | M10,11 | 2*(9/0.75)"
+    },
+    {
+      "id": "e47",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMC | M12 | 6*(5.55/0.6)"
+    },
+    {
+      "id": "e48",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC | M12 | 6*(5.55/0.6)"
+    },
+    {
+      "id": "e49",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMC | M14 | 10*(10.05/0.6)"
+    },
+    {
+      "id": "e50",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC | M14 | 10*(10.05/0.6)"
+    },
+    {
+      "id": "e51",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMC | M13 | 2*(9.3/0.6)"
+    },
+    {
+      "id": "e52",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC | M13 | 2*(9.3/0.6)"
+    },
+    {
+      "id": "e53",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC | Mf1,2 | 6*(5.55/0.75)"
+    },
+    {
+      "id": "e54",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC | Mb3 | 6*(5.55/1.05)"
+    },
+    {
+      "id": "e0",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Fig. 6 caption",
+      "quote": "Fig. 6."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.input_noise",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.offset",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

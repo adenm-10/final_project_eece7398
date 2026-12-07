@@ -1,0 +1,7 @@
+pymupdf==1.24.14   # 2.x find_tables finds no tables on our PDFs
+pyyaml>=6.0
+jsonschema>=4.0
+scipy>=1.10
+matplotlib>=3.7    # outputs/figures only
+# Also needed: RoCktNet cloned next to this repo (README, "Setup").
+# PaddleOCR is only needed to rebuild datasets/part_a/table_ocr, in its own venv (partA/tables.py).

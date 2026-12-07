@@ -1,0 +1,27 @@
+group,split,f1,precision,recall,recall:objective,recall:constraint,recall:design_variable
+all rules,val,0.687,0.751,0.634,0.771,0.69,0.393
+all rules,eval,0.389,0.571,0.295,0.358,0.696,0.035
+glyph_map,val,0.664,0.769,0.584,0.729,0.586,0.348
+glyph_map,eval,0.348,0.578,0.248,0.309,0.522,0.035
+header_footer,val,0.687,0.751,0.634,0.771,0.69,0.393
+header_footer,eval,0.389,0.574,0.295,0.358,0.696,0.035
+references_cut,val,0.683,0.741,0.634,0.771,0.69,0.393
+references_cut,eval,0.387,0.565,0.295,0.358,0.696,0.035
+text_scan,val,0.633,0.852,0.504,0.604,0.483,0.348
+text_scan,eval,0.245,0.784,0.145,0.181,0.261,0.035
+list_pairing,val,0.689,0.755,0.634,0.771,0.69,0.393
+list_pairing,eval,0.389,0.571,0.295,0.358,0.696,0.035
+intro_filter,val,0.689,0.743,0.641,0.771,0.759,0.393
+intro_filter,eval,0.385,0.553,0.295,0.358,0.696,0.035
+circuit_context,val,0.683,0.741,0.634,0.771,0.69,0.393
+circuit_context,eval,0.387,0.565,0.295,0.358,0.696,0.035
+perf_tables,val,0.518,0.649,0.431,0.438,0.586,0.371
+perf_tables,eval,0.316,0.519,0.227,0.247,0.696,0.035
+this_work_column,val,0.586,0.678,0.515,0.583,0.621,0.371
+this_work_column,eval,0.347,0.446,0.284,0.344,0.674,0.035
+device_tables,val,0.623,0.77,0.523,0.771,0.69,0.067
+device_tables,eval,0.378,0.562,0.284,0.358,0.696,0.0
+device_sentences,val,0.679,0.753,0.618,0.771,0.69,0.348
+device_sentences,eval,0.39,0.576,0.295,0.358,0.696,0.035
+unit_fixes,val,0.668,0.743,0.607,0.722,0.69,0.393
+unit_fixes,eval,0.389,0.571,0.295,0.358,0.696,0.035

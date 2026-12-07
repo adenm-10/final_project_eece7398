@@ -1,0 +1,1155 @@
+{
+  "source": {
+    "paper_id": "1015682",
+    "title": "A 7-GHz 1.8-dB NF CMOS Low-Noise Amplifier",
+    "doi": null,
+    "year": 2002
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": "fabricated dual-gate MOSFET LNA with shielded pads. Comparison: conventional-pad LNA estimated from measured networks; conventional-MOSFET comparison simulated (not a second fabricated chip).",
+      "circuit_type": "lna",
+      "function": "Low-noise, high-linearity amplification for wireless systems above 5 GHz.",
+      "topology_ref": {
+        "value": "Cascode LNA implemented with a dual-gate MOSFET and shielded input/output pads.",
+        "structures": "M1/M2 cascode; source degeneration L1; on-chip output matching L2/C1; salicided multifinger gates. External input matching is discussed separately.",
+        "figure": "Fig. 2",
+        "evidence_ids": [
+          "E01",
+          "E02",
+          "E03",
+          "E06",
+          "E10",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "power gain",
+      "metric_id": "power_gain",
+      "operator": "maximize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "maximize",
+      "conditions": "Qualitative target; Improve high-frequency gain and reduce substrate-related noise/loss",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E10",
+        "E02",
+        "E11",
+        "E12"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power gain",
+        "printed_value": "maximize",
+        "metric_match": "power gain"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "substrate noise and loss (not in list)",
+      "metric_id": null,
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Improve high-frequency gain and reduce substrate-related noise/loss",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E10",
+        "E02",
+        "E11",
+        "E12"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "substrate noise and loss (not in list)",
+        "printed_value": "minimize",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'substrate noise and loss (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "power gain",
+      "metric_id": "power_gain",
+      "operator": "=",
+      "value": 6.2,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "6.2 dB",
+      "conditions": "Main; 7 GHz; no input matching; source metric: |S21| gain",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power gain",
+        "printed_value": "6.2",
+        "metric_match": "power gain"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "power gain",
+      "metric_id": "power_gain",
+      "operator": "=",
+      "value": 8.9,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "8.9 dB",
+      "conditions": "Main; 7 GHz; no input matching; source metric: Associated gain Ga",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power gain",
+        "printed_value": "8.9",
+        "metric_match": "power gain"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "maximum available gain",
+      "metric_id": "maximum_available_gain",
+      "operator": "=",
+      "value": 10.3,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "10.3 dB",
+      "conditions": "Main; 7 GHz; no input matching",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "maximum available gain",
+        "printed_value": "10.3",
+        "metric_match": "maximum available gain"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "noise figure",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 3.3,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "3.3 dB",
+      "conditions": "Main; 7 GHz; 50 Ω source; source metric: Noise figure NF50",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 3,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "noise figure",
+        "printed_value": "3.3",
+        "metric_match": "noise figure"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "minimum noise figure",
+      "metric_id": "noise_figure_min",
+      "operator": "=",
+      "value": 1.8,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "1.8 dB",
+      "conditions": "Main; 7 GHz; NFmin distinct from NF50",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 4,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "minimum noise figure",
+        "printed_value": "1.8",
+        "metric_match": "minimum noise figure"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": "=",
+      "value": 8.4,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "+8.4 dBm",
+      "conditions": "Main; without input matching; tones 7.0/7.05 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E17",
+        "E05",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 5,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "IIP3",
+        "printed_value": "+8.4",
+        "metric_match": "iip3"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "VSWR",
+      "metric_id": "vswr",
+      "operator": "=",
+      "value": 1.3,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "1.3",
+      "conditions": "Main; 7 GHz; source metric: Output VSWR",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 6,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "VSWR",
+        "printed_value": "1.3",
+        "metric_match": "vswr"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "supply current",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 0.0069,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "6.9 mA",
+      "conditions": "Main; 2.0 V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E05",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 7,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "supply current",
+        "printed_value": "6.9",
+        "metric_match": "supply current"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "Gain improvement vs conventional MOSFETs (not in list)",
+      "metric_id": null,
+      "operator": "=",
+      "value": 1.2,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "1.2 dB",
+      "conditions": "Dual-gate vs two conventional MOSFETs; MAG; source metric: Gain improvement vs conventional MOSFETs",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E11",
+        "E12"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 8,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "Gain improvement vs conventional MOSFETs (not in list)",
+        "printed_value": "1.2",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'Gain improvement vs conventional MOSFETs (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "NFmin improvement vs conventional MOSFETs (not in list)",
+      "metric_id": null,
+      "operator": "=",
+      "value": 0.7,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "0.7 dB",
+      "conditions": "Dual-gate vs two conventional MOSFETs; source metric: NFmin improvement vs conventional MOSFETs",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E11",
+        "E12"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 9,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "NFmin improvement vs conventional MOSFETs (not in list)",
+        "printed_value": "0.7",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'NFmin improvement vs conventional MOSFETs (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Gain enhancement (not in list)",
+      "metric_id": null,
+      "operator": "=",
+      "value": 2.7,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "2.7 dB",
+      "conditions": "Sec. III Measured Results; achieved by adding input matching for NFmin at 7 GHz; distinct from the expected IIP3.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E07"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 10,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "Gain enhancement (not in list)",
+        "printed_value": "2.7",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'Gain enhancement (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "process",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E10"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "process",
+        "printed_value": "CMOS"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'CMOS' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 2.5e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.25 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E10"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "0.25"
+      }
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "main",
+      "name": "inductance",
+      "kind": "inductance",
+      "component_ref": "L1",
+      "value": 3e-10,
+      "unit": "H",
+      "raw": "0.3 nH",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E17"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "inductance",
+        "printed_value": "0.3"
+      }
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": null,
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [
+      "noise"
+    ],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Measurement supply voltage: 2.0 V (main LNA measurements; Table I)",
+        "evidence_ids": [
+          "E03",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E05",
+          "E18",
+          "E19",
+          "E20",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Source Type: Both: main silicon measured; conventional MOSFET comparison simulated; conventional-pad performance analytically estimated from measured networks.",
+        "evidence_ids": [
+          "E02",
+          "E11",
+          "E12",
+          "E03",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E06"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Temperature: Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Process Corner: Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Analysis Type: Measured frequency-domain S/noise parameters and two-tone intermodulation; do not infer simulator analysis commands.",
+        "evidence_ids": [
+          "E03",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E04",
+          "E17"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Other Conditions: On-wafer probing; Table I without input matching; 7.0 GHz. Two-tone inputs 7.0 and 7.05 GHz. NF50 uses a directly connected 50 Ω source.",
+        "evidence_ids": [
+          "E03",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E04",
+          "E17",
+          "E05",
+          "E18",
+          "E19",
+          "E20",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Additional topology references: Fig. 2 LNA; Fig. 3 dual-gate structure. Figs. 11–13 are analytical two-port representations.",
+        "evidence_ids": [
+          "E02",
+          "E11",
+          "E12",
+          "E06"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Si-substrate resistivity (process characteristic): 1–2 Ω·cm",
+        "evidence_ids": [
+          "E09"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Chip dimensions (not in list): 860 × 610; µm; Main chip; includes pads; fabricated layout; no area calculated; source metric: Chip dimensions; measured",
+        "evidence_ids": [
+          "E03",
+          "E13",
+          "E14",
+          "E15",
+          "E16"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Source metadata — DOI: No DOI confirmed from supplied paper/CSV; publisher item identifier is not substituted.",
+        "evidence_ids": []
+      }
+    ],
+    "evidence_ids": [
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E09",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "A 7-GHz low-noise amplifier (LNA) was designed and fabricated using 0.25-µm CMOS technology."
+    },
+    {
+      "id": "E10",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "A cascode configuration with a dual-gate MOSFET and shielded pads were adopted to improve the gain and the noise performance."
+    },
+    {
+      "id": "E02",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 2 caption",
+      "quote": "Schematic diagram of LNA."
+    },
+    {
+      "id": "E11",
+      "page": 1,
+      "pages": [
+        1,
+        2
+      ],
+      "locator": "Sec. II-A-1",
+      "quote": "Circuit simulation results indicate that the LNA with the dual-gate MOSFET attains 1.2 dB higher gain (maximum available gain) and 0.7 dB lower noise figure (minimum noise figure) compared to the values in the case of conventional MOSFETs for M1 and M2."
+    },
+    {
+      "id": "E12",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II-B",
+      "quote": "To reduce gate resistance of dual-gate MOSFET, salicided gate material and multifinger gate structure, shown in Fig. 3 are adopted."
+    },
+    {
+      "id": "E03",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "The chip size including the area of the pads is 860 µm × 610 µm."
+    },
+    {
+      "id": "E13",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "The degeneration inductor L1, and the output matching elements L2 and C1 are integrated on the chip."
+    },
+    {
+      "id": "E14",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "Measured results are obtained by using on-wafer probing technique."
+    },
+    {
+      "id": "E15",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "The power supply voltage is 2 V and the current consumption of the LNA is 6.9 mA."
+    },
+    {
+      "id": "E16",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "NFmin is the minimum noise figure and NF50 is the noise figure when a signal source with 50-Ω impedance is connected directly to the LNA."
+    },
+    {
+      "id": "E04",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "A very high input-referred third-order intercept point (IIP3) of +8.4 dBm is obtained without the input matching circuit."
+    },
+    {
+      "id": "E17",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "Such a high IIP3 value is achieved due to the approximately square-low property of MOSFETs and appropriate valued degeneration inductor L1 of 0.3 nH."
+    },
+    {
+      "id": "E05",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "Frequency[GHz] | 7.0"
+    },
+    {
+      "id": "E18",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "Gain(|S21|)[dB] | 6.2"
+    },
+    {
+      "id": "E19",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "Associated Gain(Ga)[dB] | 8.9"
+    },
+    {
+      "id": "E20",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "MAG[dB] | 10.3"
+    },
+    {
+      "id": "E21",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "NF50[dB] | 3.3"
+    },
+    {
+      "id": "E22",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "NFmin[dB] | 1.8"
+    },
+    {
+      "id": "E23",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "IIP3[dBm] | +8.4"
+    },
+    {
+      "id": "E24",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "Output VSWR | 1.3"
+    },
+    {
+      "id": "E25",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "Supply Voltage[V] | 2.0"
+    },
+    {
+      "id": "E26",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "Current Consumption[mA] | 6.9"
+    },
+    {
+      "id": "E06",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "The effect of the shielded pads is evaluated by comparing the measured results of the LNA with the shielded pads and estimated results of the LNA with conventional pads."
+    },
+    {
+      "id": "E07",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "A 2.7 dB gain enhancement is achieved by adopting the input matching circuit which realizes NFmin at 7 GHz."
+    },
+    {
+      "id": "E08",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "For good impedance matching, the voltage standing-wave ratio (VSWR) should be less than 2; the input VSWR < 2 and NF < 2 dB can be satisfied by adding an appropriate matching circuit."
+    },
+    {
+      "id": "E09",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. III",
+      "quote": "The Si-substrate resistivity is the medium value, i.e., 1–2 Ω·cm, and so these parasitic resistances affect high-frequency circuit performances."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "test conditions: temperature",
+      "reason": "not_stated",
+      "note": "No explicit temperature or named process corner in inspected full paper."
+    },
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "No explicit temperature or named process corner in inspected full paper."
+    },
+    {
+      "field": "objectives: power",
+      "reason": "not_stated",
+      "note": "No explicit total power value is supplied. Stated voltage and current are retained separately; no product is calculated."
+    },
+    {
+      "field": "design variables: M1",
+      "reason": "not_stated",
+      "note": "No numerical sizing or L2/C1 values identified in full paper."
+    },
+    {
+      "field": "design variables: M2",
+      "reason": "not_stated",
+      "note": "No numerical sizing or L2/C1 values identified in full paper."
+    },
+    {
+      "field": "design variables: L2",
+      "reason": "not_stated",
+      "note": "No numerical sizing or L2/C1 values identified in full paper."
+    },
+    {
+      "field": "design variables: C1",
+      "reason": "not_stated",
+      "note": "No numerical sizing or L2/C1 values identified in full paper."
+    },
+    {
+      "field": "objectives: frequency_sweeps",
+      "reason": "only_in_plot",
+      "note": "S11/noise-circle plots and frequency sweeps in Figs. 7–9 are not sampled numerically. The text states input VSWR < 2 and NF < 2 dB can be satisfied with appropriate input matching (E08); these are conditional claims, not separately identified matched-input measurements."
+    },
+    {
+      "field": "objectives: input_reflection_curves",
+      "reason": "only_in_plot",
+      "note": "S11/noise-circle plots and frequency sweeps in Figs. 7–9 are not sampled numerically. The text states input VSWR < 2 and NF < 2 dB can be satisfied with appropriate input matching (E08); these are conditional claims, not separately identified matched-input measurements."
+    },
+    {
+      "field": "constraints: supply voltage",
+      "reason": "not_stated",
+      "note": "No explicit mandatory supply voltage or allowable supply range is stated. The reported 2.0 V is a measurement condition (Section 6; E03, E13–E16, E05, E18–E26)."
+    },
+    {
+      "field": "objectives: area",
+      "reason": "not_stated",
+      "note": "A numerical scalar area is not separately stated in the retained source entry; dimensions remain in Section 6 without multiplication."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/1015682.pdf",
+    "annotator": "AI-assisted reference extraction / 2026-11-24; issue-driven human First Pass confirmed / 2026-11-25; First Pass completion and review checkboxes confirmed by user / 2026-11-27",
+    "verification": {
+      "Manual extraction completed": false,
+      "Values, units and classification checked": false,
+      "Evidence and missing information checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'substrate noise and loss (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 1,
+          "page": 2,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "substrate noise and loss (not in list)",
+          "printed_value": "minimize",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'Gain improvement vs conventional MOSFETs (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 7,
+          "row": 8,
+          "page": 3,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "Gain improvement vs conventional MOSFETs (not in list)",
+          "printed_value": "1.2",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'NFmin improvement vs conventional MOSFETs (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 7,
+          "row": 9,
+          "page": 3,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "NFmin improvement vs conventional MOSFETs (not in list)",
+          "printed_value": "0.7",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'Gain enhancement (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 7,
+          "row": 10,
+          "page": 3,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "Gain enhancement (not in list)",
+          "printed_value": "2.7",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'CMOS' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 0,
+          "page": 2,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "process",
+          "printed_value": "CMOS"
+        }
+      }
+    ],
+    "features": [
+      "long_worksheet",
+      "no_metric_id",
+      "qualitative",
+      "single_design",
+      "text_value"
+    ],
+    "corrections": []
+  }
+}

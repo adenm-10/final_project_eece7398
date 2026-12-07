@@ -1,0 +1,1034 @@
+{
+  "source": {
+    "paper_id": "987079",
+    "title": "A 0.9-V 0.5-µA Rail-to-Rail CMOS Operational Amplifier",
+    "doi": null,
+    "year": 2002
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": "One fabricated rail-to-rail CMOS operational amplifier; bias trimming and supply/load tests are configurations of this design.",
+      "circuit_type": "op_amp",
+      "function": "Low-power precision DC applications in portable systems",
+      "topology_ref": {
+        "value": "Rail-to-rail CMOS op-amp using weak inversion techniques",
+        "structures": "Depletion-mode nMOS source followers; bulk-driven pMOS differential pair; class-AB output stage with translinear control; bias and trim circuitry",
+        "figure": "Fig. 8",
+        "evidence_ids": [
+          "E01",
+          "E03",
+          "E04",
+          "E05",
+          "E06"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "compensation capacitance (not in list)",
+      "metric_id": null,
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Minimize (qualitative)",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E04"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "compensation capacitance (not in list)",
+        "printed_value": "minimize",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'compensation capacitance (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "circuit complexity (not in list)",
+      "metric_id": null,
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Minimize (qualitative)",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E04"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 1,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "circuit complexity (not in list)",
+        "printed_value": "minimize",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'circuit complexity (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "output swing",
+      "metric_id": "output_swing",
+      "operator": "range",
+      "value": {
+        "min": 0.01,
+        "max": 0.89
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "0.01 to 0.89 V",
+      "conditions": "RL = 100 kΩ to VCC/2; source metric: Output voltage swing",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E09",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "output swing",
+        "printed_value": "0.01 to 0.89",
+        "metric_match": "output swing"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "supply current",
+      "metric_id": "supply_current",
+      "operator": "range",
+      "value": {
+        "min": 3.6e-07,
+        "max": 5e-07
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "0.36 to 0.50 µA",
+      "conditions": "Table I",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E09",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "supply current",
+        "printed_value": "0.36 to 0.50",
+        "metric_match": "supply current"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "offset",
+      "metric_id": "offset",
+      "operator": "<=",
+      "value": 0.0026,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "< 2.6 mV",
+      "conditions": "Trimmed; source metric: Input offset (trimmed)",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E09",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "offset",
+        "printed_value": "< 2.6",
+        "metric_match": "offset"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "output current",
+      "metric_id": "output_current",
+      "operator": "range",
+      "value": {
+        "min": 3.2e-05,
+        "max": 0.000105
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "32 to 105 µA",
+      "conditions": "VIN = 10 mV; VOUT = VCC − 0.1 V; source metric: Output source current",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E09",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "output current",
+        "printed_value": "32 to 105",
+        "metric_match": "output current"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "output current",
+      "metric_id": "output_current",
+      "operator": "range",
+      "value": {
+        "min": 3.1e-05,
+        "max": 8.8e-05
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "31 to 88 µA",
+      "conditions": "VIN = 10 mV; VOUT = VEE + 0.1 V; source metric: Output sink current",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E09",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 4,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "output current",
+        "printed_value": "31 to 88",
+        "metric_match": "output current"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "dc gain",
+      "metric_id": "dc_gain",
+      "operator": "range",
+      "value": {
+        "min": 70.0,
+        "max": 79.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "70 to 79 dB",
+      "conditions": "RL = 1 MΩ",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E09",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 5,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "dc gain",
+        "printed_value": "70 to 79",
+        "metric_match": "dc gain"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "CMRR",
+      "metric_id": "cmrr",
+      "operator": "range",
+      "value": {
+        "min": 26.0,
+        "max": 59.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "26 to 59 dB",
+      "conditions": "VEE < VIN < VCC",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E09",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 6,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "CMRR",
+        "printed_value": "26 to 59",
+        "metric_match": "cmrr"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "GBW",
+      "metric_id": "gbw",
+      "operator": "=",
+      "value": 5600.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "5.6 kHz",
+      "conditions": "VIN = 0.45 V; ZL = 1 MΩ ∥ 12 pF; source metric: Unity gain bandwidth",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E09",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 7,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "GBW",
+        "printed_value": "5.6",
+        "metric_match": "gbw"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "phase margin",
+      "metric_id": "phase_margin",
+      "operator": "=",
+      "value": 62.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "deg",
+      "raw": "62 deg",
+      "conditions": "VIN = 0.45 V; ZL = 1 MΩ ∥ 12 pF",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E09",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 8,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "phase margin",
+        "printed_value": "62",
+        "metric_match": "phase margin"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "supply voltage",
+      "operator": "=",
+      "value": 0.9,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "0.9 V",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E19"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "supply voltage",
+        "printed_value": "0.9"
+      }
+    },
+    {
+      "variant": "main",
+      "parameter": "process",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E19"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "process",
+        "printed_value": "CMOS"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'CMOS' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 2.5e-06,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "2.5 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E19"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 2,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "2.5"
+      }
+    },
+    {
+      "variant": "main",
+      "parameter": "supply voltage",
+      "operator": "=",
+      "value": 6.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "6 V",
+      "status": "stated",
+      "evidence_ids": [
+        "E07"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 3,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "supply voltage",
+        "printed_value": "6"
+      }
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "main",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "Cc",
+      "value": 5.2e-12,
+      "unit": "F",
+      "raw": "5.2 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "E08",
+        "E20"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "capacitance",
+        "printed_value": "5.2"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "Cm",
+      "value": 5e-13,
+      "unit": "F",
+      "raw": "0.5 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "E08",
+        "E20"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "capacitance",
+        "printed_value": "0.5"
+      }
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": "measured",
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Analysis Type",
+        "value": "Not stated",
+        "evidence_ids": [
+          "E07",
+          "E09",
+          "E10",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E06",
+          "E05"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Source Type: Measured",
+        "evidence_ids": [
+          "E07"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Temperature: 25 °C (Table I)",
+        "evidence_ids": [
+          "E09",
+          "E10",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E18"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Process Corner:",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Analysis Type:",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Other Conditions: VCC = 0.9 V; VEE = 0 V (Table I)",
+        "evidence_ids": [
+          "E09",
+          "E10",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E18"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Additional topology references: Fig. 8 — complete amplifier schematic",
+        "evidence_ids": [
+          "E06"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Aspect ratio (trimmed) — MN12, MN13:",
+        "evidence_ids": [
+          "E05"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Relative sizing — MN10 / MN11:",
+        "evidence_ids": [
+          "E05"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "input voltage range: VEE < VIN < VCC; V; Table I; measured",
+        "evidence_ids": [
+          "E09",
+          "E10",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E18"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "E05",
+      "E06",
+      "E07",
+      "E09",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "A 0.9-V 0.5-µA, rail-to-rail CMOS operational amplifier designed with weak inversion techniques is presented."
+    },
+    {
+      "id": "E02",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "Since the amplifier was designed with low power precision dc applications in mind, a 2.5-µm n-well CMOS process was used to minimize cost."
+    },
+    {
+      "id": "E19",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "As an example of techniques which can be used to meet the stringent requirements of portable systems, the operational amplifier described here achieves a common-mode input voltage range which includes the supply rails, a rail-to-rail output range within 10 mV of the supplies into a 100-kΩ load, and operates with a bias current of 0.5 µA from a 0.9-V supply."
+    },
+    {
+      "id": "E03",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Fig. 4 caption",
+      "quote": "Amplifier input stage."
+    },
+    {
+      "id": "E04",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "Since die area was a concern in this design, rather than frequency response, an architecture that minimized compensation capacitance and complexity was a goal."
+    },
+    {
+      "id": "E05",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "The bias current for the amplifier is adjusted at the wafer level by changing the aspect ratio of MN12 and MN13 with a trimming network of poly fuses."
+    },
+    {
+      "id": "E06",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 8 caption",
+      "quote": "Schematic of entire 0.9-V rail-to-rail amplifier."
+    },
+    {
+      "id": "E07",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The amplifier is rated to operate on a supply voltage of up to 6 V."
+    },
+    {
+      "id": "E08",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Fig. 6 CC printed label",
+      "quote": "5.2pF"
+    },
+    {
+      "id": "E20",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Fig. 6 CM printed label",
+      "quote": "0.5pF"
+    },
+    {
+      "id": "E09",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "Input Voltage Range | VEE < VIN < VCC"
+    },
+    {
+      "id": "E10",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "Output Voltage Swing (RL=100kΩ to VCC/2) | +0.89V/+0.01"
+    },
+    {
+      "id": "E11",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "Supply Current | 0.36µA min./0.50µA max."
+    },
+    {
+      "id": "E12",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "Input Offset Voltage (trimmed) | < 2.6mV"
+    },
+    {
+      "id": "E13",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "Output Source Current (Vin = 10mV, Vout = VCC − 0.1V) | 32µA min./105µA max."
+    },
+    {
+      "id": "E14",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "Output Sink Current (Vin = 10mV, Vout = VEE+0.1V) | 31µA min./88µA max."
+    },
+    {
+      "id": "E15",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "DC Gain (RL=1MΩ) | 70dB min./79dB max."
+    },
+    {
+      "id": "E16",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "CMRR (VEE < VIN < VCC) | 26dB min./59dB max."
+    },
+    {
+      "id": "E17",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "Unity Gain Bandwidth (VIN = 0.45V, ZL = 1MΩ//12pF) | 5.6kHz"
+    },
+    {
+      "id": "E18",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "Phase Margin (VIN = 0.45V, ZL = 1MΩ//12pF) | 62 degrees"
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "No named process corner reported."
+    },
+    {
+      "field": "design variables: MN12",
+      "reason": "not_stated",
+      "note": "Numerical aspect ratios not given."
+    },
+    {
+      "field": "design variables: MN13",
+      "reason": "not_stated",
+      "note": "Numerical aspect ratios not given."
+    },
+    {
+      "field": "design variables: MN12, MN13",
+      "reason": "not_stated",
+      "note": "No numerical value stated in the reviewed source; original description retained in S6."
+    },
+    {
+      "field": "design variables: MN10",
+      "reason": "not_stated",
+      "note": "No numerical value stated in the reviewed source; original description retained in S6."
+    },
+    {
+      "field": "design variables: MN11",
+      "reason": "not_stated",
+      "note": "No numerical value stated in the reviewed source; original description retained in S6."
+    },
+    {
+      "field": "objectives: numeric input voltage range",
+      "reason": "not_stated",
+      "note": "Final worksheet-format check beyond the original candidate list; source meaning and human review comments retained. Source prints only a rail-referenced inequality; no absolute numeric limits inferred."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/987079.pdf",
+    "annotator": "First Pass completion and review checkboxes confirmed by user / 2026-11-27",
+    "verification": {
+      "Manual extraction completed": false,
+      "Values, units and classification checked": false,
+      "Evidence and missing information checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'compensation capacitance (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 0,
+          "page": 1,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "compensation capacitance (not in list)",
+          "printed_value": "minimize",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'circuit complexity (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 1,
+          "page": 1,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "circuit complexity (not in list)",
+          "printed_value": "minimize",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'CMOS' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 1,
+          "page": 1,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "process",
+          "printed_value": "CMOS"
+        }
+      }
+    ],
+    "features": [
+      "inequality",
+      "long_worksheet",
+      "no_metric_id",
+      "qualitative",
+      "range",
+      "single_design",
+      "text_value"
+    ],
+    "corrections": []
+  }
+}

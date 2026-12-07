@@ -1,0 +1,1257 @@
+{
+  "source": {
+    "paper_id": "1261293",
+    "title": "1.25-Gb/s Regulated Cascode CMOS Transimpedance Amplifier for Gigabit Ethernet Applications",
+    "doi": "10.1109/JSSC.2003.820884",
+    "year": 2004
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": "fabricated RGC TIA, Fig. 2. Cpd = 0 / 0.5 / 1 pF are test conditions. CS/CD/CG TIAs in Fig. 3 and prior-work Table II columns are comparisons, not fabricated variants of this work.",
+      "circuit_type": "tia",
+      "function": "Optical-receiver photocurrent-to-voltage amplification for 1.25-Gb/s Gigabit Ethernet.",
+      "topology_ref": {
+        "value": "Regulated-cascode input current buffer plus common-drain-type voltage-gain stage with resistive feedback applied to high-impedance drain of M1.",
+        "structures": "M1/MB local-feedback RGC input; CD voltage-gain stage and source-follower output buffering. Photodiode/ESD/pad parasitics included in analysis.",
+        "figure": "Fig. 2",
+        "evidence_ids": [
+          "E02",
+          "E03",
+          "E04",
+          "E10",
+          "E19",
+          "E20",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "data rate (not in list)",
+      "metric_id": null,
+      "operator": "=",
+      "value": 1.25,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Gb/s",
+      "raw": "1.25 Gb/s",
+      "conditions": "source metric: Application data rate",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E9"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "data rate (not in list)",
+        "printed_value": "1.25",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "unit_kept_as_printed",
+          "blocking": false,
+          "message": "unit 'Gb/s' is not converted to SI"
+        },
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'data rate (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "photodiode bandwidth sensitivity (not in list)",
+      "metric_id": null,
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Reduce input-photodiode parasitic influence on bandwidth and high-frequency noise",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E9",
+        "E03",
+        "E10"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 1,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "photodiode bandwidth sensitivity (not in list)",
+        "printed_value": "minimize",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'photodiode bandwidth sensitivity (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "high-frequency noise (not in list)",
+      "metric_id": null,
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Reduce input-photodiode parasitic influence on bandwidth and high-frequency noise",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E9",
+        "E03",
+        "E10"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "high-frequency noise (not in list)",
+        "printed_value": "minimize",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'high-frequency noise (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "transimpedance gain",
+      "metric_id": "transimpedance_gain",
+      "operator": "=",
+      "value": 58.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBΩ",
+      "raw": "58 dBΩ",
+      "conditions": "Electrical measurement; 0.5-pF Cpd case",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transimpedance gain",
+        "printed_value": "58",
+        "metric_match": "transimpedance gain"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "3-dB bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "=",
+      "value": 950000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "950 MHz",
+      "conditions": "Cpd = 0.5 pF; source metric: −3-dB bandwidth",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "3-dB bandwidth",
+        "printed_value": "950",
+        "metric_match": "3-db bandwidth"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "3-dB bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "=",
+      "value": 860000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "860 MHz",
+      "conditions": "Cpd = 1 pF; source metric: −3-dB bandwidth",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E07",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "3-dB bandwidth",
+        "printed_value": "860",
+        "metric_match": "3-db bandwidth"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "3-dB bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "=",
+      "value": 1014000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "1.014 GHz",
+      "conditions": "Cpd = 0; source metric: −3-dB bandwidth",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 3,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "3-dB bandwidth",
+        "printed_value": "1.014",
+        "metric_match": "3-db bandwidth"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "input noise",
+      "metric_id": "input_noise",
+      "operator": "=",
+      "value": 6.3e-12,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A/√Hz",
+      "raw": "6.3 pA/√Hz",
+      "conditions": "Measured noise over 10–950 MHz; source metric: Average input-noise density",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E26",
+        "E27",
+        "E28",
+        "E29"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 4,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "input noise",
+        "printed_value": "6.3",
+        "metric_match": "input noise"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "Electrical sensitivity (not in list)",
+      "metric_id": null,
+      "operator": "=",
+      "value": 5e-06,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "5 µA",
+      "conditions": "1.25 Gb/s; BER 10^−12; 2^7−1 PRBS; peak-to-peak; source metric: Electrical sensitivity; peak-to-peak",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E26",
+        "E27",
+        "E28",
+        "E29"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 5,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "Electrical sensitivity (not in list)",
+        "printed_value": "5",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'Electrical sensitivity (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "input impedance",
+      "metric_id": "input_impedance",
+      "operator": "=",
+      "value": 50.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Ω",
+      "raw": "50 Ω",
+      "conditions": "Sec. IV explicitly reported; not curve sampled; source metric: Input resistance",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E11",
+        "E12"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 6,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "input impedance",
+        "printed_value": "50",
+        "metric_match": "input impedance"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "input impedance",
+      "metric_id": "input_impedance",
+      "operator": "<=",
+      "value": 100.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Ω",
+      "raw": "≤100 Ω",
+      "conditions": "Within bandwidth; slight peaking around 500 MHz; source metric: Input impedance bound",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E11",
+        "E12"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 7,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "input impedance",
+        "printed_value": "≤100",
+        "metric_match": "input impedance"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.085,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "85 mW",
+      "conditions": "Single 5-V supply; core only; source metric: Core power",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E11",
+        "E12"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 8,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power",
+        "printed_value": "85",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "transimpedance gain",
+      "metric_id": "transimpedance_gain",
+      "operator": "=",
+      "value": 800.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Ω",
+      "raw": "800 Ω",
+      "conditions": "Table II This Work; Cpd=1 pF. Same metric as the separately reported58 dBΩ at Cpd=0.5 pF; conditions kept distinct.; source metric: Transimpedance gain (Table II)",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 9,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transimpedance gain",
+        "printed_value": "800",
+        "metric_match": "transimpedance gain"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "process",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E9",
+        "E04",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "process",
+        "printed_value": "CMOS"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'CMOS' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 6e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.6 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E9",
+        "E04",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "0.6"
+      }
+    },
+    {
+      "variant": "main",
+      "parameter": "supply voltage",
+      "operator": "=",
+      "value": 5.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "5 V",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E11",
+        "E12"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "supply voltage",
+        "printed_value": "5"
+      }
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "main",
+      "name": "transistor width",
+      "kind": "other",
+      "component_ref": "M1",
+      "value": 6e-05,
+      "unit": "m",
+      "raw": "60 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E10"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor width",
+        "printed_value": "60"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor width",
+      "kind": "other",
+      "component_ref": "MB",
+      "value": 0.00012,
+      "unit": "m",
+      "raw": "120 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E10"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor width",
+        "printed_value": "120"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor width",
+      "kind": "other",
+      "component_ref": "M2",
+      "value": 4e-05,
+      "unit": "m",
+      "raw": "40 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E10"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor width",
+        "printed_value": "40"
+      }
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": null,
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [
+      "ac",
+      "noise"
+    ],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Source Type: Both: electrically measured chip; simulated noise curve in Fig. 8(b). MATLAB noise-source calculation is separately identified.",
+        "evidence_ids": [
+          "E04",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E05",
+          "E26",
+          "E27",
+          "E28",
+          "E29"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Temperature: Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Process Corner: Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Analysis Type: Frequency response, input impedance, input-referred noise, eye diagram, BER/sensitivity; analytical noise derivations in Appendices I–III.",
+        "evidence_ids": [
+          "E04",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E06",
+          "E11",
+          "E12"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Other Conditions: FR-4 board, electrical photodiode equivalent. Frequency test 50 MHz–2 GHz (HP8753ES); noise 10–950 MHz (ZFL-1000LN / HP8650A). Cpd = 0, 0.5, 1 pF; pad ESD capacitance 0.6 pF. Eye diagrams 2^31−1 PRBS / 125 µA; sensitivity 2^7−1 PRBS.",
+        "evidence_ids": [
+          "E04",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E05",
+          "E26",
+          "E27",
+          "E28",
+          "E29"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "MATLAB noise-calculation conditions: Fig.8(a) only: total input capacitance Ctot=2 pF; MOS noise factor Γ=2.5. Analytical calculation; not global fixed constraints or measured-chip loading.",
+        "evidence_ids": [
+          "E05",
+          "E26",
+          "E27",
+          "E28",
+          "E29"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Additional topology references: Fig. 2 (PDF p.2) complete RGC TIA; Fig. 1 input mechanism; Fig. 5 electrical photodiode equivalent test circuit; Figs. 11–13 analytical equivalents.",
+        "evidence_ids": [
+          "E02",
+          "E19",
+          "E20",
+          "E04",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Local-loop voltage-gain design choice — 1 + gmB RB: 8 ratio",
+        "evidence_ids": [
+          "E02",
+          "E19",
+          "E20"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Input transconductance design ratio — gmB / gm1: 3 ratio",
+        "evidence_ids": [
+          "E03",
+          "E10"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Feedback/load resistance selection — Rf / R1 / RB: Not stated Ω",
+        "evidence_ids": [
+          "E02",
+          "E19",
+          "E20",
+          "E03",
+          "E10"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "area: 0.5 × 0.2; mm²; Core only; original multiplicative expression retained; fabricated layout; no area calculated; source metric: Core area (as reported); measured",
+        "evidence_ids": [
+          "E08"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E08",
+      "E10",
+      "E11",
+      "E12",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "E28",
+      "E29"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "This proposed RGC TIA is realized in a 0.6-µm CMOS technology for targeting 1.25-Gb/s Gigabit Ethernet applications."
+    },
+    {
+      "id": "E9",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The RGC input configuration isolates the input parasitic capacitance including photodiode capacitance from the bandwidth determination better than common-gate TIA."
+    },
+    {
+      "id": "E02",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "Since the value of the voltage gain (1 + gmBRB) is designed to be eight in this work, the RGC input stage enables eight times better isolation of the input parasitic capacitance from the bandwidth determination."
+    },
+    {
+      "id": "E19",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. III",
+      "quote": "Rather, the feedback can be applied to a high impedance node that is the drain of M1."
+    },
+    {
+      "id": "E20",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. III",
+      "quote": "In this work, a CD-type voltage-gain stage is chosen."
+    },
+    {
+      "id": "E03",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "In this work, the value of gmB is designed to be three times larger than that of gm1."
+    },
+    {
+      "id": "E10",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "In this work, the gate widths of W1 and WB are chosen to be 60 and 120 µm, respectively and the gate width W2 of M2 to be 40 µm."
+    },
+    {
+      "id": "E04",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "ESD protection diodes with parasitic capacitance of 0.6 pF are included in all pads."
+    },
+    {
+      "id": "E21",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "The frequency response is measured in the frequency range of 50 MHz–2 GHz, using an HP8753ES network analyzer."
+    },
+    {
+      "id": "E22",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "Fig. 6 shows the measured results, achieving transimpedance gain of 58 dBΩ and −3-dB bandwidth of 950 MHz for 0.5-pF photodiode capacitance."
+    },
+    {
+      "id": "E23",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "Even with 1-pF photodiode capacitance, the bandwidth of the RGC TIA is measured to be 860 MHz, showing only 90-MHz reduction."
+    },
+    {
+      "id": "E24",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "With no photodiode capacitance, the bandwidth is measured to be 1.014 GHz."
+    },
+    {
+      "id": "E25",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "Fig. 7 shows the measured eye diagrams at different data rates of 622.08 Mb/s, 1.0625 Gb/s, 1.25 Gb/s, and 1.86624 Gb/s for 2³¹−1 pseudorandom bit sequence (PRBS) with 125-µA equivalent photocurrent."
+    },
+    {
+      "id": "E05",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "The noise current spectral density of the RGC TIA is measured in the frequency range of 10–950 MHz using wide-band low-noise amplifiers (ZFL-1000LN) and an HP8650A spectrum analyzer."
+    },
+    {
+      "id": "E26",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "Fig. 8 shows the measured noise data along with the simulation results, where the average noise current spectral density is measured to be 6.3 pA/√Hz."
+    },
+    {
+      "id": "E27",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "Fig. 8(a) depicts the calculated noise sources of the RGC TIA by using MATLAB, where the total input capacitance of 2 pF and the noise factor of 2.5 are assumed."
+    },
+    {
+      "id": "E28",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "Fig. 9 demonstrates the measured sensitivity of the RGC TIA for 622 Mb/s, 1.0625 G/s, and 1.25 Gb/s 2⁷−1 PRBS."
+    },
+    {
+      "id": "E29",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "For 1.25-Gb/s operation, the electrical sensitivity is measured to be 5 µApp for a bit-error rate (BER) of 10⁻¹²."
+    },
+    {
+      "id": "E06",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "Fig. 10 shows the measured input impedance of the RGC TIA, where input resistance of 50 Ω is obtained."
+    },
+    {
+      "id": "E11",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "Although a slight peaking occurs around 500 MHz, the input impedance does not increase over 100 Ω within the bandwidth."
+    },
+    {
+      "id": "E12",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "The dc measurements show that the chip core dissipates 85 mW from a single 5-V supply."
+    },
+    {
+      "id": "E07",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "This Work Technologies | 0.6µm"
+    },
+    {
+      "id": "E13",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "This Work Bandwidth | 860MHz"
+    },
+    {
+      "id": "E14",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "This Work Photodiode Capacitance | 1pF"
+    },
+    {
+      "id": "E15",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "This Work Transimpedance Gain | 800Ω"
+    },
+    {
+      "id": "E16",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "This Work Noise Current Density | 6.3pA/sqrtHz"
+    },
+    {
+      "id": "E17",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "This Work Sensitivity | −20dBm for 10⁻¹² BER"
+    },
+    {
+      "id": "E18",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "This Work Power Consumption (core) | 85mW"
+    },
+    {
+      "id": "E08",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "Fig. 4 shows the chip microphotograph, where the core has an area of 0.5 × 0.2 mm²."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "test conditions: temperature",
+      "reason": "not_stated",
+      "note": "Neither named corner nor test temperature identified after full text/appendix check."
+    },
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "Neither named corner nor test temperature identified after full text/appendix check."
+    },
+    {
+      "field": "design variables: L",
+      "reason": "not_stated",
+      "note": "Widths and gain/gm ratios supplied; full lengths, resistor values and numerical branch bias allocation not stated."
+    },
+    {
+      "field": "design variables: resistor_values",
+      "reason": "not_stated",
+      "note": "Widths and gain/gm ratios supplied; full lengths, resistor values and numerical branch bias allocation not stated."
+    },
+    {
+      "field": "design variables: bias_current",
+      "reason": "not_stated",
+      "note": "Widths and gain/gm ratios supplied; full lengths, resistor values and numerical branch bias allocation not stated."
+    },
+    {
+      "field": "objectives: sensitivity.optical_direct_measure ment",
+      "reason": "unsupported",
+      "note": "−20 dBm is inferred using assumed responsivity from electrical sensitivity, not direct optical test."
+    },
+    {
+      "field": "objectives: noise_frequency_samples",
+      "reason": "only_in_plot",
+      "note": "Measured/simulated curves exist; no individual frequency-point values read from curves."
+    },
+    {
+      "field": "design variables: Rf",
+      "reason": "not_stated",
+      "note": "No numerical value stated in the reviewed source; original description retained in S6."
+    },
+    {
+      "field": "design variables: R1",
+      "reason": "not_stated",
+      "note": "No numerical value stated in the reviewed source; original description retained in S6."
+    },
+    {
+      "field": "design variables: RB",
+      "reason": "not_stated",
+      "note": "No numerical value stated in the reviewed source; original description retained in S6."
+    },
+    {
+      "field": "objectives: area",
+      "reason": "not_stated",
+      "note": "A numerical scalar area is not separately stated in the retained source entry; dimensions remain in Section 6 without multiplication."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/1261293.pdf",
+    "annotator": "AI-assisted reference extraction / 2026-11-24; First Pass completion and review checkboxes confirmed by user / 2026-11-27",
+    "verification": {
+      "Manual extraction completed": false,
+      "Values, units and classification checked": false,
+      "Evidence and missing information checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "unit_kept_as_printed",
+        "blocking": false,
+        "message": "unit 'Gb/s' is not converted to SI",
+        "trace": {
+          "section": 3,
+          "row": 0,
+          "page": 1,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "data rate (not in list)",
+          "printed_value": "1.25",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'data rate (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 0,
+          "page": 1,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "data rate (not in list)",
+          "printed_value": "1.25",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'photodiode bandwidth sensitivity (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 1,
+          "page": 1,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "photodiode bandwidth sensitivity (not in list)",
+          "printed_value": "minimize",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'high-frequency noise (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 2,
+          "page": 2,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "high-frequency noise (not in list)",
+          "printed_value": "minimize",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'Electrical sensitivity (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 7,
+          "row": 5,
+          "page": 3,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "Electrical sensitivity (not in list)",
+          "printed_value": "5",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'CMOS' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 0,
+          "page": 2,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "process",
+          "printed_value": "CMOS"
+        }
+      }
+    ],
+    "features": [
+      "inequality",
+      "long_worksheet",
+      "no_metric_id",
+      "qualitative",
+      "single_design",
+      "text_value",
+      "unit_kept_as_printed"
+    ],
+    "corrections": []
+  }
+}

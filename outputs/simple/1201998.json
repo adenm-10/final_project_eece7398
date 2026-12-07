@@ -1,0 +1,182 @@
+{
+  "source": {
+    "paper": "1201998",
+    "title": "A Low-Power Low-Noise CMOS Amplifier for Neural Recording Applications"
+  },
+  "circuit_type": "other",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 1",
+    "evidence": [
+      "p. 1, Fig. 1 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 8e-05,
+      "unit": "W",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 1, Abstract",
+        "p. 6, Sec. III",
+        "p. 1, Sec. I",
+        "p. 7, Sec. V"
+      ]
+    },
+    {
+      "metric": "area",
+      "operator": "=",
+      "value": 1.6e-07,
+      "unit": "m²",
+      "evidence": [
+        "p. 1, Abstract"
+      ]
+    },
+    {
+      "metric": "bandwidth_3db",
+      "operator": "=",
+      "value": 30.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 6, Sec. III",
+        "p. 6, Sec. III",
+        "p. 6, Sec. III",
+        "p. 7, Sec. V"
+      ]
+    },
+    {
+      "metric": "phase_margin",
+      "operator": "=",
+      "value": 52.0,
+      "unit": "deg",
+      "evidence": [
+        "p. 3, Sec. II"
+      ]
+    },
+    {
+      "metric": "cutoff_frequency",
+      "operator": "=",
+      "value": 0.025,
+      "unit": "Hz",
+      "evidence": [
+        "p. 4, Sec. III"
+      ]
+    },
+    {
+      "metric": "dynamic_range",
+      "operator": "=",
+      "value": 69.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 5, Sec. III",
+        "p. 6, Sec. III",
+        "p. 5, Sec. III"
+      ]
+    },
+    {
+      "metric": "thd",
+      "operator": "=",
+      "value": 1.0,
+      "unit": "%",
+      "evidence": [
+        "p. 5, Sec. III"
+      ]
+    },
+    {
+      "metric": "psrr",
+      "operator": "=",
+      "value": 80.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 6, Sec. III",
+        "p. 5, Sec. III"
+      ]
+    },
+    {
+      "metric": "crosstalk",
+      "operator": "=",
+      "value": -64.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 5, Sec. III"
+      ]
+    },
+    {
+      "metric": "offset",
+      "operator": "range",
+      "value": {
+        "min": 0.00018,
+        "max": 0.00055
+      },
+      "unit": "V",
+      "evidence": [
+        "p. 5, Sec. III",
+        "p. 6, Sec. III"
+      ]
+    },
+    {
+      "metric": "gain",
+      "operator": "=",
+      "value": 40.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 6, Sec. III"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "parameter": "feature_size",
+      "value": 1.5e-06,
+      "unit": "m",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 4, Sec. III",
+        "p. 6, Sec. III"
+      ]
+    },
+    {
+      "parameter": "technology",
+      "value": "CMOS",
+      "unit": null,
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 4, Sec. III",
+        "p. 6, Sec. III"
+      ]
+    },
+    {
+      "parameter": "load_capacitance",
+      "value": 1.7e-11,
+      "unit": "F",
+      "evidence": [
+        "p. 4, Sec. III",
+        "p. 6, Sec. III"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 1, Abstract",
+    "p. 6, Sec. III",
+    "p. 1, Sec. I",
+    "p. 7, Sec. V",
+    "p. 4, Sec. III",
+    "p. 3, Sec. II",
+    "p. 5, Sec. III",
+    "p. 1, Fig. 1 caption"
+  ],
+  "missing_information": [
+    "constraints.vdd: not_stated",
+    "simulation_conditions.temperature_C: not_stated",
+    "simulation_conditions.corner: not_stated"
+  ]
+}

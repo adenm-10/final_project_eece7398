@@ -1,0 +1,173 @@
+{
+  "source": {
+    "paper": "1424225",
+    "title": "Area-Efficient Linear Regulator With Ultra-Fast Load Regulation"
+  },
+  "circuit_type": "ldo",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 2",
+    "evidence": [
+      "p. 2, Fig. 2 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "area",
+      "operator": "=",
+      "value": 8e-09,
+      "unit": "m²",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 1, Sec. I",
+        "p. 7, Sec. VI",
+        "p. 6, Sec. V"
+      ]
+    },
+    {
+      "metric": "dropout_voltage",
+      "operator": "=",
+      "value": 0.2,
+      "unit": "V",
+      "evidence": [
+        "p. 1, Abstract"
+      ]
+    },
+    {
+      "metric": "area",
+      "operator": "=",
+      "value": 9e-08,
+      "unit": "m²",
+      "evidence": [
+        "p. 1, Abstract"
+      ]
+    },
+    {
+      "metric": "dc_gain",
+      "operator": ">=",
+      "value": 40.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 2, Sec. II",
+        "p. 4, Sec. III"
+      ]
+    },
+    {
+      "metric": "gain",
+      "operator": "=",
+      "value": 20.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 2, Sec. II",
+        "p. 5, Sec. III"
+      ]
+    },
+    {
+      "metric": "output_current",
+      "operator": "=",
+      "value": 0.005,
+      "unit": "A",
+      "evidence": [
+        "p. 3, Sec. II",
+        "p. 7, Sec. VI"
+      ]
+    },
+    {
+      "metric": "output_variation",
+      "operator": "=",
+      "value": 90.0,
+      "unit": "%",
+      "evidence": [
+        "p. 4, Sec. III"
+      ]
+    },
+    {
+      "metric": "phase_margin",
+      "operator": "=",
+      "value": 86.0,
+      "unit": "deg",
+      "evidence": [
+        "p. 4, Sec. III"
+      ]
+    },
+    {
+      "metric": "gbw",
+      "operator": "=",
+      "value": 330000000.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 4, Sec. III"
+      ]
+    },
+    {
+      "metric": "bandwidth_3db",
+      "operator": "=",
+      "value": 20000000000.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 5, Sec. IV"
+      ]
+    },
+    {
+      "metric": "current_efficiency",
+      "operator": "=",
+      "value": 94.3,
+      "unit": "%",
+      "evidence": [
+        "p. 6, TABLE I",
+        "p. 1, Abstract",
+        "p. 1, Sec. I",
+        "p. 1, Sec. I",
+        "p. 5, Sec. IV",
+        "p. 4, Sec. III",
+        "p. 6, Sec. V",
+        "p. 4, Sec. III"
+      ]
+    },
+    {
+      "metric": "transient_response_time",
+      "operator": "=",
+      "value": 5.4e-10,
+      "unit": "s",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 6, TABLE I",
+        "p. 1, Sec. I",
+        "p. 7, Sec. VI"
+      ]
+    }
+  ],
+  "constraints": [],
+  "design_variables": [],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 1, Abstract",
+    "p. 1, Sec. I",
+    "p. 7, Sec. VI",
+    "p. 6, Sec. V",
+    "p. 2, Sec. II",
+    "p. 4, Sec. III",
+    "p. 5, Sec. III",
+    "p. 3, Sec. II",
+    "p. 5, Sec. IV",
+    "p. 6, TABLE I",
+    "p. 2, Fig. 2 caption"
+  ],
+  "missing_information": [
+    "constraints.process: not_stated",
+    "constraints.vdd: not_stated",
+    "simulation_conditions.temperature_C: not_stated",
+    "simulation_conditions.corner: not_stated",
+    "objectives.power: not_stated",
+    "objectives.quiescent_current: not_stated",
+    "objectives.line_regulation: not_stated",
+    "objectives.load_regulation: not_stated",
+    "objectives.psrr: not_stated",
+    "objectives.transient_deviation: not_stated",
+    "objectives.output_noise: not_stated"
+  ]
+}

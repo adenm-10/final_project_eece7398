@@ -1,0 +1,1107 @@
+{
+  "source": {
+    "paper_id": "1362835",
+    "title": "A 3–10-GHz Low-Noise Amplifier With Wideband LC-Ladder Matching Network",
+    "doi": "10.1109/JSSC.2004.836344",
+    "year": 2004
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": "One fabricated SiGe LNA. Output emitter follower is measurement-only.",
+      "circuit_type": "lna",
+      "function": "Wideband UWB receiver input amplification.",
+      "topology_ref": {
+        "value": "LC ladder embeds inductively degenerated input HBT. Cascode, series RL collector load, on-chip bandgap bias and measurement buffer in Fig. 17.",
+        "structures": null,
+        "figure": "Fig. 17",
+        "evidence_ids": [
+          "E02",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "Input impedance",
+      "metric_id": "input_impedance",
+      "operator": "=",
+      "value": 50.0,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "Ω",
+      "raw": "~50 Ω",
+      "conditions": "; Source wording: close to 50 Ω; across 3–10 GHz.",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "Input impedance",
+        "printed_value": "~50",
+        "metric_match": "input impedance"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 1.8e-06,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "1.8 mm²",
+      "conditions": "Entire chip, Fig. 18; fabricated layout; no area calculated; source metric: Total die area",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "area",
+        "printed_value": "1.8",
+        "metric_match": "area"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "gain",
+      "metric_id": "power_gain",
+      "operator": "=",
+      "value": 21.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "21 dB",
+      "conditions": "3–8 GHz, rolls off by 4 dB at 10 GHz; source metric: Peak gain",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E29",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "gain",
+        "printed_value": "21",
+        "metric_match": "gain -> power_gain (lna)"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "noise figure",
+      "metric_id": "noise_figure",
+      "operator": "range",
+      "value": {
+        "min": 2.5,
+        "max": 4.2
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "2.5 to 4.2 dB",
+      "conditions": "Minimum in 3–6 GHz, 4.2 dB at 10 GHz; source metric: NF",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E29",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "noise figure",
+        "printed_value": "2.5 to 4.2",
+        "metric_match": "noise figure"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "S11",
+      "metric_id": "s11",
+      "operator": "<=",
+      "value": -10.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "<-10 dB",
+      "conditions": "2.2–8 GHz, about −9 dB at 10 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E29",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "S11",
+        "printed_value": "<-10",
+        "metric_match": "s11"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": "=",
+      "value": -5.5,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "−5.5 dBm",
+      "conditions": "TABLE I tone pair 3.4 GHz, 3.6 GHz; Sec. VI separately states 100-MHz tone spacing. Source conflict remains in S9 and the original comment.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E29",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E05",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 4,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "IIP3",
+        "printed_value": "−5.5",
+        "metric_match": "iip3"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": "=",
+      "value": -1.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "−1 dBm",
+      "conditions": "TABLE I tone pair 5.4 GHz, 5.6 GHz; out-of-band test; no single spacing selected to replace the conflicting prose.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E29",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E05",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 5,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "IIP3",
+        "printed_value": "−1",
+        "metric_match": "iip3"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "Compression point (not in list)",
+      "metric_id": null,
+      "operator": "=",
+      "value": -11.8,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "−11.8 dBm",
+      "conditions": "TABLE I CP (@3.4 GHz, 3.6 GHz); source row label retained; not recast as a single-tone measurement.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E29",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 6,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "Compression point (not in list)",
+        "printed_value": "−11.8",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'Compression point (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Compression point (not in list)",
+      "metric_id": null,
+      "operator": "=",
+      "value": -14.7,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "−14.7 dBm",
+      "conditions": "TABLE I CP (@3.4 GHz, 5.4 GHz); source row label retained; not recast as a single-tone measurement.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E29",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 7,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "Compression point (not in list)",
+        "printed_value": "−14.7",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'Compression point (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.03,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "30 mW",
+      "conditions": "LNA, excludes test follower",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E29",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 8,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power",
+        "printed_value": "30",
+        "metric_match": "power"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "process",
+      "operator": null,
+      "value": "SiGe BiCMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "SiGe BiCMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "process",
+        "printed_value": "SiGe BiCMOS"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'SiGe BiCMOS' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 1.8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.18 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "0.18"
+      }
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "main",
+      "name": "inductance",
+      "kind": "inductance",
+      "component_ref": "L1",
+      "value": 2.6e-09,
+      "unit": "H",
+      "raw": "2.6 nH",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "inductance",
+        "printed_value": "2.6"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "inductance",
+      "kind": "inductance",
+      "component_ref": "L2",
+      "value": 2e-10,
+      "unit": "H",
+      "raw": "0.2 nH",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "inductance",
+        "printed_value": "0.2"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "inductance",
+      "kind": "inductance",
+      "component_ref": "L3",
+      "value": 1.4e-09,
+      "unit": "H",
+      "raw": "1.4 nH",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "inductance",
+        "printed_value": "1.4"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "resistance",
+      "kind": "resistance",
+      "component_ref": "R3",
+      "value": 40.0,
+      "unit": "Ω",
+      "raw": "40 Ω",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "resistance",
+        "printed_value": "40"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "CC",
+      "value": 3e-12,
+      "unit": "F",
+      "raw": "3 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 4,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "capacitance",
+        "printed_value": "3"
+      }
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": "measured",
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Analysis Type",
+        "value": "Not stated",
+        "evidence_ids": [
+          "E02",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E04",
+          "E6"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Operating point: 3 V, 10 mA amplifier. Additional 15 mA from the test follower drives 50 Ω.",
+        "evidence_ids": [
+          "E02",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Input-network C1 parasitic design bound: <300; for stated cutoff ωU >10 GHz fF",
+        "evidence_ids": [
+          "E04",
+          "E6"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Chosen bias point: Input HBT fT; 60; GHz",
+        "evidence_ids": [
+          "E02",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "E02",
+      "E04",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "E28",
+      "E6"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "To interface with the antenna and preselect filter, the LNA input impedance should be close to 50 Ω across the band from 3 to 10 GHz."
+    },
+    {
+      "id": "E02",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 17 printed label",
+      "quote": "L1=2.6nH"
+    },
+    {
+      "id": "E21",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 17 printed label",
+      "quote": "L2=0.2nH"
+    },
+    {
+      "id": "E22",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 17 printed label",
+      "quote": "L3=1.4nH"
+    },
+    {
+      "id": "E23",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 17 printed label",
+      "quote": "R3=40Ω"
+    },
+    {
+      "id": "E24",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 17 input series capacitor label",
+      "quote": "3pF"
+    },
+    {
+      "id": "E25",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "However, the transistor is biased at an fT of 60 GHz for two reasons."
+    },
+    {
+      "id": "E26",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The amplifier draws 10 mA and the emitter follower draws 15 mA from a 3-V supply."
+    },
+    {
+      "id": "E27",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The circuit was fabricated in the Jazz Semiconductor SiGe 0.18-µm BICMOS process."
+    },
+    {
+      "id": "E28",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The total die area is 1.8 mm²."
+    },
+    {
+      "id": "E03",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE I",
+      "quote": "s21 | 21 dB"
+    },
+    {
+      "id": "E29",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II, This work",
+      "quote": "Power (mW) | 30"
+    },
+    {
+      "id": "E7",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE I",
+      "quote": "NF | 2.5 - 4.2 dB"
+    },
+    {
+      "id": "E8",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE I",
+      "quote": "s11 | < −10 dB"
+    },
+    {
+      "id": "E9",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE I",
+      "quote": "IIP3 (3.4 GHz, 3.6 GHz) | −5.5 dBm"
+    },
+    {
+      "id": "E10",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE I",
+      "quote": "IIP3 (5.4 GHz, 5.6 GHz) | −1 dBm"
+    },
+    {
+      "id": "E11",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE I",
+      "quote": "CP (@3.4 GHz, 3.6 GHz) | −11.8 dBm"
+    },
+    {
+      "id": "E12",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE I",
+      "quote": "CP (@3.4 GHz, 5.4 GHz) | −14.7 dBm"
+    },
+    {
+      "id": "E13",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE I",
+      "quote": "Current / Supply | 10 mA / 3 V"
+    },
+    {
+      "id": "E14",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE I",
+      "quote": "Bandwidth | 3 - 10 GHz"
+    },
+    {
+      "id": "E15",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. VII",
+      "quote": "The measured gain has a peak of 21 dB from 3 to 8 GHz and rolls of by 4 dB at 10 GHz."
+    },
+    {
+      "id": "E16",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. VII",
+      "quote": "The measured noise figure agrees well with simulations with a minimum of 2.5 dB from 3 to 6 GHz and rising to 4.2 dB at 10 GHz."
+    },
+    {
+      "id": "E17",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. VII",
+      "quote": "The measured s11 is also close to simulations and is below −10 dB from 2.2 to 8 GHz, worsening slightly to −9 dB at 10 GHz."
+    },
+    {
+      "id": "E04",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "C1 is the parasitic capacitance of the pad and of the on-chip inductor L1."
+    },
+    {
+      "id": "E6",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "To push ωU to a frequency higher than 10 GHz, C1 should be less than 300 fF."
+    },
+    {
+      "id": "E05",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. VI",
+      "quote": "IP3 was measured using two tones that are separated by a 100 MHz and of equal amplitude."
+    },
+    {
+      "id": "E18",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. VI",
+      "quote": "An out-of-band IP3 measurement at 5.4 and 5.6 GHz which lie in the WLAN band was added for completion and to show that the same LNA can receive both UWB and WLAN."
+    },
+    {
+      "id": "E19",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE I",
+      "quote": "IIP3 (3.4 GHz, 3.6 GHz) | −5.5 dBm"
+    },
+    {
+      "id": "E20",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE I",
+      "quote": "IIP3 (5.4 GHz, 5.6 GHz) | −1 dBm"
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "test conditions: temperature",
+      "reason": "not_stated",
+      "note": "No named corner or bench temperature for measured RF results."
+    },
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "No named corner or bench temperature for measured RF results."
+    },
+    {
+      "field": "test conditions: IIP3 tone spacing",
+      "reason": "ambiguous",
+      "note": "SectionVI states100MHz, whereas TableI prints frequency pairs3.4/3.6GHz and5.4/5.6GHz (E05, E18–E20). Annotation decision: retain each tabulated IIP3 with its exact printed frequency pair; do not select a single common tone spacing or alter the numerical IIP3. The inconsistent spacing description remains a source limitation, not a pending annotation approval."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/1362835.pdf",
+    "annotator": "AI-assisted reference extraction / 2026-11-25; First Pass completion and review checkboxes confirmed by user / 2026-11-29",
+    "verification": {
+      "Manual extraction completed": false,
+      "Values, units and classification checked": false,
+      "Evidence and missing information checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'Compression point (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 7,
+          "row": 6,
+          "page": 3,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "Compression point (not in list)",
+          "printed_value": "−11.8",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'Compression point (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 7,
+          "row": 7,
+          "page": 3,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "Compression point (not in list)",
+          "printed_value": "−14.7",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'SiGe BiCMOS' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 0,
+          "page": 1,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "process",
+          "printed_value": "SiGe BiCMOS"
+        }
+      }
+    ],
+    "features": [
+      "approximate",
+      "inequality",
+      "long_worksheet",
+      "no_metric_id",
+      "range",
+      "single_design",
+      "text_value"
+    ],
+    "corrections": []
+  }
+}

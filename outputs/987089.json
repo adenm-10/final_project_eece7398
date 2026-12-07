@@ -1,0 +1,601 @@
+{
+  "source": {
+    "paper_id": "987089",
+    "title": "A CMOS Transconductor With 80-dB SFDR up to 10 MHz",
+    "doi": null,
+    "year": 2002
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "ota",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 4",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "THD",
+      "metric_id": "thd",
+      "operator": "=",
+      "value": -79.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "-79dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e10",
+        "e11",
+        "e12",
+        "e13",
+        "e14",
+        "e15"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.01056,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "10.56 mW",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e4",
+        "e7",
+        "e8"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Die Area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 4e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.4mm2",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e4",
+        "e16"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "THD",
+      "metric_id": "thd",
+      "operator": "=",
+      "value": -75.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "− 75 dB",
+      "conditions": "1 kHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e5"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "power consumption",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.0528,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "52.8 mW",
+      "conditions": "a 3.3-V supply",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e7"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "input amplitude",
+      "metric_id": "input_range",
+      "operator": "<=",
+      "value": 1.8,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "up to 1.8 V",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e19"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "dynamic range",
+      "metric_id": "dynamic_range",
+      "operator": "=",
+      "value": 80.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "80 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e20"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "sample_rate",
+      "metric_id": "sample_rate",
+      "operator": "=",
+      "value": 20000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "S/s",
+      "raw": "20 MS/s",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e21"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "SFDR",
+      "metric_id": "sfdr",
+      "operator": "=",
+      "value": 80.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "80dB @ fin = 1MHz",
+      "conditions": "3.6Vpp diff. input; fin = 1MHz",
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e13",
+        "e19",
+        "e22",
+        "e23",
+        "e24",
+        "e25"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "SFDR",
+      "metric_id": "sfdr",
+      "operator": "=",
+      "value": 79.5,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "79.5dB @ fin = 10MHz",
+      "conditions": "3.6Vpp diff. input; fin = 10MHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e26"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "SFDR",
+      "metric_id": "sfdr",
+      "operator": "=",
+      "value": 65.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "65dB @ fin = 20MHz",
+      "conditions": "3.6Vpp diff. input; fin = 20MHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e27"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "IM3",
+      "metric_id": "im3",
+      "operator": "=",
+      "value": -79.4,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBc",
+      "raw": "-79.4dBc @ fin = 1MHz",
+      "conditions": "1.8Vpp diff. inputs; fin = 1MHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e28"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "vdd",
+      "operator": "=",
+      "value": 3.3,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "3.3V",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 3.5e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.35μm",
+      "status": "stated",
+      "evidence_ids": [
+        "e4",
+        "e8",
+        "e17",
+        "e18"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "technology",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e4",
+        "e8",
+        "e17",
+        "e18"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "both",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE I",
+      "quote": "Supply Voltage | 3.3V"
+    },
+    {
+      "id": "e2",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "This work | Power Supply | 3.3V"
+    },
+    {
+      "id": "e3",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The combination of resistors at the input and negative feed- back around the operational transconductance amplifier (OTA) allows this transconductor to accommodate a differential input swing of 4 V with a 3.3-V supply."
+    },
+    {
+      "id": "e4",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The transconductance core dissipates 10.56 mW from a 3.3-V supply and occupies 0.4 mm2 in a 0.35- µm CMOS process."
+    },
+    {
+      "id": "e5",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. II",
+      "quote": "To date, the best perfor- mance achieved is a total harmonic distortion (THD) of − 75 dB at 1 kHz, with a 3.3-V supply."
+    },
+    {
+      "id": "e6",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. III",
+      "quote": "Hence, the circuit in Fig. 3 can accom- modate a differential input swing of 4 V with a 3.3-V supply."
+    },
+    {
+      "id": "e7",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. V",
+      "quote": "The total power consump- tion is 52.8 mW from a 3.3-V supply, of which the transconduc- tance core consumes 10.56 mW."
+    },
+    {
+      "id": "e8",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. VI",
+      "quote": "The transcon- ductance core dissipates 10.56 mW from a 3.3-V supply and occupies 0.4 mm � in a 0.35- µm CMOS process."
+    },
+    {
+      "id": "e9",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. II",
+      "quote": "This transconductor allows for a useful range of approximately 1 V with a 5-V power supply and lin- earity of 60 dB."
+    },
+    {
+      "id": "e10",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "This work | THD | -79dB"
+    },
+    {
+      "id": "e11",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "This work | THD | -77dB"
+    },
+    {
+      "id": "e12",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The total harmonic distortion (THD) of the transconductor is − 77 dB at 10 MHz for a 3.6-V�� differential input and third-order intermodulation spurs measure less than − 79 dBc for 1.8-V�� differential inputs at 1 MHz."
+    },
+    {
+      "id": "e13",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. V",
+      "quote": "The SFDR is approximately 80 dB and the THD is − 77 dB."
+    },
+    {
+      "id": "e14",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "This work | THD | -61dB"
+    },
+    {
+      "id": "e15",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. V",
+      "quote": "While many more transconductors have been published, our literature review did not identify any other transconductor with a reported THD less than − 60 dB for signal frequencies of 10 MHz or higher."
+    },
+    {
+      "id": "e16",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE I",
+      "quote": "Die Area | 0.4mm2"
+    },
+    {
+      "id": "e17",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE I",
+      "quote": "Technology | 0.35μm CMOS"
+    },
+    {
+      "id": "e18",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. V",
+      "quote": "V–� converter has been fabricated in a 0.35- µm quad- metal double-poly CMOS process."
+    },
+    {
+      "id": "e19",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. V",
+      "quote": "The SFDR of the output current is over 80 dB for an input amplitude up to 1.8 V."
+    },
+    {
+      "id": "e20",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. VI",
+      "quote": "A CMOS transconductor with a spurious-free dynamic range of 80 dB up to 10 MHz is presented."
+    },
+    {
+      "id": "e21",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. VI",
+      "quote": "This transconductor can be used in a �� � filter or as the front-end of a 20 MS/s cur- rent-mode track-and-hold."
+    },
+    {
+      "id": "e22",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE I",
+      "quote": "SFDR (3.6Vpp diff. input) | 80dB @ fin = 1MHz"
+    },
+    {
+      "id": "e23",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. VI",
+      "quote": "The SFDR can be maintained at 80 dB for signal frequencies above 10 MHz by increasing the bandwidth of the OTA."
+    },
+    {
+      "id": "e24",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. V",
+      "quote": "The SFDR stays constant at around 80 dB for signals up to 10 MHz and drops to 65 dB at 20 MHz."
+    },
+    {
+      "id": "e25",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "The second harmonic is 87 dB below the fundamental, but the third harmonic still sets the limit to the spurious-free dynamic range (SFDR) at 84 dB."
+    },
+    {
+      "id": "e26",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE I",
+      "quote": "SFDR (3.6Vpp diff. input) | 79.5dB @ fin = 10MHz"
+    },
+    {
+      "id": "e27",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE I",
+      "quote": "SFDR (3.6Vpp diff. input) | 65dB @ fin = 20MHz"
+    },
+    {
+      "id": "e28",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE I",
+      "quote": "IM3 (1.8Vpp diff. inputs) | -79.4dBc @ fin = 1MHz"
+    },
+    {
+      "id": "e0",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Fig. 4 caption",
+      "quote": "Fig. 4."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.transconductance",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.bandwidth_3db",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.input_noise",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "source": {
+    "paper": "1435603",
+    "title": "A Low-Voltage Folded-Switching Mixer in 0.18-µm CMOS"
+  },
+  "circuit_type": "mixer",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 2",
+    "evidence": [
+      "p. 3, Fig. 2 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "noise_figure",
+      "operator": "=",
+      "value": 13.9,
+      "unit": "dB",
+      "evidence": [
+        "p. 2, Abstract",
+        "p. 5, Sec. IV",
+        "p. 2, Abstract",
+        "p. 6, Sec. VI",
+        "p. 2, Sec. I"
+      ]
+    },
+    {
+      "metric": "conversion_gain",
+      "operator": "=",
+      "value": 11.9,
+      "unit": "dB",
+      "evidence": [
+        "p. 2, Abstract",
+        "p. 2, Abstract",
+        "p. 6, Sec. VI",
+        "p. 2, Sec. I"
+      ]
+    },
+    {
+      "metric": "iip3",
+      "operator": "=",
+      "value": -3.0,
+      "unit": "dBm",
+      "evidence": [
+        "p. 2, Abstract",
+        "p. 2, Abstract",
+        "p. 2, Sec. I",
+        "p. 5, Sec. IV"
+      ]
+    },
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 0.0032,
+      "unit": "W",
+      "evidence": [
+        "p. 2, Abstract",
+        "p. 2, Abstract",
+        "p. 2, Sec. I",
+        "p. 5, Sec. IV"
+      ]
+    },
+    {
+      "metric": "noise_figure",
+      "operator": "=",
+      "value": 12.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 5, Sec. IV"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "parameter": "feature_size",
+      "value": 1.8e-07,
+      "unit": "m",
+      "evidence": [
+        "p. 2, Abstract",
+        "p. 3, Sec. II",
+        "p. 6, Sec. VI"
+      ]
+    },
+    {
+      "parameter": "technology",
+      "value": "CMOS",
+      "unit": null,
+      "evidence": [
+        "p. 2, Abstract",
+        "p. 3, Sec. II",
+        "p. 6, Sec. VI"
+      ]
+    },
+    {
+      "parameter": "vdd",
+      "value": 1.0,
+      "unit": "V",
+      "evidence": [
+        "p. 3, Sec. II",
+        "p. 2, Abstract",
+        "p. 5, Sec. IV",
+        "p. 2, Abstract",
+        "p. 6, Sec. VI",
+        "p. 2, Sec. I",
+        "p. 2, Sec. I",
+        "p. 3, Sec. II",
+        "p. 5, Sec. IV",
+        "p. 5, Sec. IV",
+        "p. 5, Sec. IV",
+        "p. 5, Sec. IV"
+      ]
+    },
+    {
+      "parameter": "load_resistance",
+      "value": 1000.0,
+      "unit": "Ω",
+      "evidence": [
+        "p. 5, Sec. IV"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 2, Abstract",
+    "p. 3, Sec. II",
+    "p. 6, Sec. VI",
+    "p. 5, Sec. IV",
+    "p. 2, Sec. I",
+    "p. 3, Fig. 2 caption"
+  ],
+  "missing_information": [
+    "simulation_conditions.temperature_C: not_stated",
+    "simulation_conditions.corner: not_stated"
+  ]
+}

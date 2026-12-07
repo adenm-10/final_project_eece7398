@@ -1,0 +1,523 @@
+paper_id,split,block,stage,seconds
+1015682,eval,read_paper,Read,0.7322
+1015682,eval,read_cells,Find,0.001
+1015682,eval,select_tables,Find,0.0001
+1015682,eval,scan_text,Extract,0.2292
+1015682,eval,table_candidates,Extract,0.0147
+1015682,eval,device_candidates,Extract,0.0
+1015682,eval,apply_context,Normalize,0.0
+1015682,eval,split_technology,Normalize,0.0001
+1015682,eval,normalize,Normalize,0.0002
+1015682,eval,merge,Normalize,0.0091
+1015682,eval,classify,Assemble & check,0.0001
+1015682,eval,find_design_variables,Extract,0.0
+1015682,eval,scan_captions,Extract,0.0018
+1015682,eval,pick_topology_figure,Assemble & check,0.0002
+1015682,eval,assemble,Assemble & check,0.0002
+1015682,eval,missing_information,Assemble & check,0.0018
+1015682,eval,validate,Assemble & check,0.0062
+1015682,eval,total,total,0.9972
+1158795,eval,read_paper,Read,1.8498
+1158795,eval,read_cells,Find,0.0005
+1158795,eval,select_tables,Find,0.0
+1158795,eval,scan_text,Extract,0.1538
+1158795,eval,table_candidates,Extract,0.0
+1158795,eval,device_candidates,Extract,0.0001
+1158795,eval,apply_context,Normalize,0.0
+1158795,eval,split_technology,Normalize,0.0
+1158795,eval,normalize,Normalize,0.0002
+1158795,eval,merge,Normalize,0.006
+1158795,eval,classify,Assemble & check,0.0
+1158795,eval,find_design_variables,Extract,0.0
+1158795,eval,scan_captions,Extract,0.0016
+1158795,eval,pick_topology_figure,Assemble & check,0.0
+1158795,eval,assemble,Assemble & check,0.0003
+1158795,eval,missing_information,Assemble & check,0.0016
+1158795,eval,validate,Assemble & check,0.0041
+1158795,eval,total,total,2.0183
+1201998,eval,read_paper,Read,2.3287
+1201998,eval,read_cells,Find,0.0012
+1201998,eval,select_tables,Find,0.0001
+1201998,eval,scan_text,Extract,0.3948
+1201998,eval,table_candidates,Extract,0.0
+1201998,eval,device_candidates,Extract,0.0
+1201998,eval,apply_context,Normalize,0.0
+1201998,eval,split_technology,Normalize,0.0
+1201998,eval,normalize,Normalize,0.0003
+1201998,eval,merge,Normalize,0.0296
+1201998,eval,classify,Assemble & check,0.0002
+1201998,eval,find_design_variables,Extract,0.0
+1201998,eval,scan_captions,Extract,0.0175
+1201998,eval,pick_topology_figure,Assemble & check,0.0003
+1201998,eval,assemble,Assemble & check,0.0003
+1201998,eval,missing_information,Assemble & check,0.0173
+1201998,eval,validate,Assemble & check,0.0081
+1201998,eval,total,total,2.7988
+1208468,eval,read_paper,Read,2.7718
+1208468,eval,read_cells,Find,0.0007
+1208468,eval,select_tables,Find,0.0001
+1208468,eval,scan_text,Extract,0.382
+1208468,eval,table_candidates,Extract,0.0563
+1208468,eval,device_candidates,Extract,0.0
+1208468,eval,apply_context,Normalize,0.0
+1208468,eval,split_technology,Normalize,0.0001
+1208468,eval,normalize,Normalize,0.0003
+1208468,eval,merge,Normalize,0.0415
+1208468,eval,classify,Assemble & check,0.0001
+1208468,eval,find_design_variables,Extract,0.0
+1208468,eval,scan_captions,Extract,0.006
+1208468,eval,pick_topology_figure,Assemble & check,0.0
+1208468,eval,assemble,Assemble & check,0.0004
+1208468,eval,missing_information,Assemble & check,0.0059
+1208468,eval,validate,Assemble & check,0.012
+1208468,eval,total,total,3.2775
+1214729,eval,read_paper,Read,2.5554
+1214729,eval,read_cells,Find,0.0005
+1214729,eval,select_tables,Find,0.0001
+1214729,eval,scan_text,Extract,0.4043
+1214729,eval,table_candidates,Extract,0.0358
+1214729,eval,device_candidates,Extract,0.0
+1214729,eval,apply_context,Normalize,0.0
+1214729,eval,split_technology,Normalize,0.0001
+1214729,eval,normalize,Normalize,0.0003
+1214729,eval,merge,Normalize,0.0415
+1214729,eval,classify,Assemble & check,0.0002
+1214729,eval,find_design_variables,Extract,0.0
+1214729,eval,scan_captions,Extract,0.011
+1214729,eval,pick_topology_figure,Assemble & check,0.0003
+1214729,eval,assemble,Assemble & check,0.0003
+1214729,eval,missing_information,Assemble & check,0.011
+1214729,eval,validate,Assemble & check,0.0127
+1214729,eval,total,total,3.0737
+1225803,eval,read_paper,Read,0.6396
+1225803,eval,read_cells,Find,0.0
+1225803,eval,select_tables,Find,0.0
+1225803,eval,scan_text,Extract,0.2258
+1225803,eval,table_candidates,Extract,0.0
+1225803,eval,device_candidates,Extract,0.0
+1225803,eval,apply_context,Normalize,0.0
+1225803,eval,split_technology,Normalize,0.0
+1225803,eval,normalize,Normalize,0.0001
+1225803,eval,merge,Normalize,0.0078
+1225803,eval,classify,Assemble & check,0.0001
+1225803,eval,find_design_variables,Extract,0.0
+1225803,eval,scan_captions,Extract,0.003
+1225803,eval,pick_topology_figure,Assemble & check,0.0001
+1225803,eval,assemble,Assemble & check,0.0003
+1225803,eval,missing_information,Assemble & check,0.003
+1225803,eval,validate,Assemble & check,0.0037
+1225803,eval,total,total,0.8837
+1233757,val,read_paper,Read,3.8265
+1233757,val,read_cells,Find,0.0005
+1233757,val,select_tables,Find,0.0001
+1233757,val,scan_text,Extract,0.4521
+1233757,val,table_candidates,Extract,0.0419
+1233757,val,device_candidates,Extract,0.0
+1233757,val,apply_context,Normalize,0.0
+1233757,val,split_technology,Normalize,0.0
+1233757,val,normalize,Normalize,0.0003
+1233757,val,merge,Normalize,0.0176
+1233757,val,classify,Assemble & check,0.0002
+1233757,val,find_design_variables,Extract,0.0
+1233757,val,scan_captions,Extract,0.0149
+1233757,val,pick_topology_figure,Assemble & check,0.0003
+1233757,val,assemble,Assemble & check,0.0003
+1233757,val,missing_information,Assemble & check,0.0149
+1233757,val,validate,Assemble & check,0.0097
+1233757,val,total,total,4.3794
+1261293,val,read_paper,Read,2.2874
+1261293,val,read_cells,Find,0.0019
+1261293,val,select_tables,Find,0.0001
+1261293,val,scan_text,Extract,0.3043
+1261293,val,table_candidates,Extract,0.0086
+1261293,val,device_candidates,Extract,0.0
+1261293,val,apply_context,Normalize,0.0
+1261293,val,split_technology,Normalize,0.0001
+1261293,val,normalize,Normalize,0.0002
+1261293,val,merge,Normalize,0.0171
+1261293,val,classify,Assemble & check,0.0001
+1261293,val,find_design_variables,Extract,0.0
+1261293,val,scan_captions,Extract,0.0067
+1261293,val,pick_topology_figure,Assemble & check,0.0003
+1261293,val,assemble,Assemble & check,0.0002
+1261293,val,missing_information,Assemble & check,0.0067
+1261293,val,validate,Assemble & check,0.006
+1261293,val,total,total,2.64
+1302265,eval,read_paper,Read,2.0583
+1302265,eval,read_cells,Find,0.0008
+1302265,eval,select_tables,Find,0.0
+1302265,eval,scan_text,Extract,0.4616
+1302265,eval,table_candidates,Extract,0.0
+1302265,eval,device_candidates,Extract,0.0
+1302265,eval,apply_context,Normalize,0.0
+1302265,eval,split_technology,Normalize,0.0
+1302265,eval,normalize,Normalize,0.0003
+1302265,eval,merge,Normalize,0.0359
+1302265,eval,classify,Assemble & check,0.0001
+1302265,eval,find_design_variables,Extract,0.0
+1302265,eval,scan_captions,Extract,0.015
+1302265,eval,pick_topology_figure,Assemble & check,0.0001
+1302265,eval,assemble,Assemble & check,0.0003
+1302265,eval,missing_information,Assemble & check,0.015
+1302265,eval,validate,Assemble & check,0.0074
+1302265,eval,total,total,2.595
+1362834,val,read_paper,Read,3.129
+1362834,val,read_cells,Find,0.001
+1362834,val,select_tables,Find,0.0001
+1362834,val,scan_text,Extract,0.5188
+1362834,val,table_candidates,Extract,0.0185
+1362834,val,device_candidates,Extract,0.0
+1362834,val,apply_context,Normalize,0.0
+1362834,val,split_technology,Normalize,0.0001
+1362834,val,normalize,Normalize,0.0004
+1362834,val,merge,Normalize,0.0463
+1362834,val,classify,Assemble & check,0.0002
+1362834,val,find_design_variables,Extract,0.0
+1362834,val,scan_captions,Extract,0.0178
+1362834,val,pick_topology_figure,Assemble & check,0.0003
+1362834,val,assemble,Assemble & check,0.0004
+1362834,val,missing_information,Assemble & check,0.0172
+1362834,val,validate,Assemble & check,0.0145
+1362834,val,total,total,3.765
+1362835,eval,read_paper,Read,2.1648
+1362835,eval,read_cells,Find,0.0006
+1362835,eval,select_tables,Find,0.0001
+1362835,eval,scan_text,Extract,0.4306
+1362835,eval,table_candidates,Extract,0.0227
+1362835,eval,device_candidates,Extract,0.0
+1362835,eval,apply_context,Normalize,0.0
+1362835,eval,split_technology,Normalize,0.0
+1362835,eval,normalize,Normalize,0.0002
+1362835,eval,merge,Normalize,0.0154
+1362835,eval,classify,Assemble & check,0.0001
+1362835,eval,find_design_variables,Extract,0.0
+1362835,eval,scan_captions,Extract,0.0144
+1362835,eval,pick_topology_figure,Assemble & check,0.0003
+1362835,eval,assemble,Assemble & check,0.0002
+1362835,eval,missing_information,Assemble & check,0.0144
+1362835,eval,validate,Assemble & check,0.006
+1362835,eval,total,total,2.6702
+1388645,eval,read_paper,Read,1.1648
+1388645,eval,read_cells,Find,0.0008
+1388645,eval,select_tables,Find,0.0
+1388645,eval,scan_text,Extract,0.2023
+1388645,eval,table_candidates,Extract,0.0015
+1388645,eval,device_candidates,Extract,0.0
+1388645,eval,apply_context,Normalize,0.0
+1388645,eval,split_technology,Normalize,0.0001
+1388645,eval,normalize,Normalize,0.0003
+1388645,eval,merge,Normalize,0.0122
+1388645,eval,classify,Assemble & check,0.0001
+1388645,eval,find_design_variables,Extract,0.0
+1388645,eval,scan_captions,Extract,0.0034
+1388645,eval,pick_topology_figure,Assemble & check,0.0
+1388645,eval,assemble,Assemble & check,0.0003
+1388645,eval,missing_information,Assemble & check,0.0034
+1388645,eval,validate,Assemble & check,0.0073
+1388645,eval,total,total,1.3967
+1408078,val,read_paper,Read,3.5934
+1408078,val,read_cells,Find,0.001
+1408078,val,select_tables,Find,0.0001
+1408078,val,scan_text,Extract,0.3908
+1408078,val,table_candidates,Extract,0.0241
+1408078,val,device_candidates,Extract,0.0002
+1408078,val,apply_context,Normalize,0.0
+1408078,val,split_technology,Normalize,0.0001
+1408078,val,normalize,Normalize,0.0004
+1408078,val,merge,Normalize,0.0145
+1408078,val,classify,Assemble & check,0.0002
+1408078,val,find_design_variables,Extract,0.0
+1408078,val,scan_captions,Extract,0.0
+1408078,val,pick_topology_figure,Assemble & check,0.0002
+1408078,val,assemble,Assemble & check,0.0004
+1408078,val,missing_information,Assemble & check,0.0001
+1408078,val,validate,Assemble & check,0.0144
+1408078,val,total,total,4.0401
+1408085,eval,read_paper,Read,2.8906
+1408085,eval,read_cells,Find,0.0006
+1408085,eval,select_tables,Find,0.0
+1408085,eval,scan_text,Extract,0.3986
+1408085,eval,table_candidates,Extract,0.006
+1408085,eval,device_candidates,Extract,0.0
+1408085,eval,apply_context,Normalize,0.0
+1408085,eval,split_technology,Normalize,0.0001
+1408085,eval,normalize,Normalize,0.0003
+1408085,eval,merge,Normalize,0.0465
+1408085,eval,classify,Assemble & check,0.0001
+1408085,eval,find_design_variables,Extract,0.0
+1408085,eval,scan_captions,Extract,0.008
+1408085,eval,pick_topology_figure,Assemble & check,0.0002
+1408085,eval,assemble,Assemble & check,0.0002
+1408085,eval,missing_information,Assemble & check,0.008
+1408085,eval,validate,Assemble & check,0.0104
+1408085,eval,total,total,3.3699
+1424228,val,read_paper,Read,2.6864
+1424228,val,read_cells,Find,0.0005
+1424228,val,select_tables,Find,0.0001
+1424228,val,scan_text,Extract,0.5442
+1424228,val,table_candidates,Extract,0.0183
+1424228,val,device_candidates,Extract,0.0
+1424228,val,apply_context,Normalize,0.0
+1424228,val,split_technology,Normalize,0.0001
+1424228,val,normalize,Normalize,0.0003
+1424228,val,merge,Normalize,0.0478
+1424228,val,classify,Assemble & check,0.0001
+1424228,val,find_design_variables,Extract,0.0
+1424228,val,scan_captions,Extract,0.0046
+1424228,val,pick_topology_figure,Assemble & check,0.0
+1424228,val,assemble,Assemble & check,0.0003
+1424228,val,missing_information,Assemble & check,0.0047
+1424228,val,validate,Assemble & check,0.0094
+1424228,val,total,total,3.317
+1435603,eval,read_paper,Read,1.4458
+1435603,eval,read_cells,Find,0.0005
+1435603,eval,select_tables,Find,0.0001
+1435603,eval,scan_text,Extract,0.2979
+1435603,eval,table_candidates,Extract,0.0004
+1435603,eval,device_candidates,Extract,0.0
+1435603,eval,apply_context,Normalize,0.0
+1435603,eval,split_technology,Normalize,0.0
+1435603,eval,normalize,Normalize,0.0002
+1435603,eval,merge,Normalize,0.0206
+1435603,eval,classify,Assemble & check,0.0001
+1435603,eval,find_design_variables,Extract,0.0
+1435603,eval,scan_captions,Extract,0.0048
+1435603,eval,pick_topology_figure,Assemble & check,0.0
+1435603,eval,assemble,Assemble & check,0.0003
+1435603,eval,missing_information,Assemble & check,0.0047
+1435603,eval,validate,Assemble & check,0.0069
+1435603,eval,total,total,1.7826
+1501990,val,read_paper,Read,2.0383
+1501990,val,read_cells,Find,0.0005
+1501990,val,select_tables,Find,0.0001
+1501990,val,scan_text,Extract,0.3903
+1501990,val,table_candidates,Extract,0.0147
+1501990,val,device_candidates,Extract,0.0
+1501990,val,apply_context,Normalize,0.0
+1501990,val,split_technology,Normalize,0.0001
+1501990,val,normalize,Normalize,0.0003
+1501990,val,merge,Normalize,0.022
+1501990,val,classify,Assemble & check,0.0001
+1501990,val,find_design_variables,Extract,0.0
+1501990,val,scan_captions,Extract,0.0054
+1501990,val,pick_topology_figure,Assemble & check,0.0002
+1501990,val,assemble,Assemble & check,0.0003
+1501990,val,missing_information,Assemble & check,0.0054
+1501990,val,validate,Assemble & check,0.0071
+1501990,val,total,total,2.4849
+1506898,val,read_paper,Read,1.2553
+1506898,val,read_cells,Find,0.0006
+1506898,val,select_tables,Find,0.0001
+1506898,val,scan_text,Extract,0.1894
+1506898,val,table_candidates,Extract,0.0151
+1506898,val,device_candidates,Extract,0.0
+1506898,val,apply_context,Normalize,0.0
+1506898,val,split_technology,Normalize,0.0001
+1506898,val,normalize,Normalize,0.0002
+1506898,val,merge,Normalize,0.0101
+1506898,val,classify,Assemble & check,0.0001
+1506898,val,find_design_variables,Extract,0.0
+1506898,val,scan_captions,Extract,0.005
+1506898,val,pick_topology_figure,Assemble & check,0.0002
+1506898,val,assemble,Assemble & check,0.0002
+1506898,val,missing_information,Assemble & check,0.005
+1506898,val,validate,Assemble & check,0.006
+1506898,val,total,total,1.4875
+1522555,eval,read_paper,Read,2.7569
+1522555,eval,read_cells,Find,0.0013
+1522555,eval,select_tables,Find,0.0001
+1522555,eval,scan_text,Extract,0.3636
+1522555,eval,table_candidates,Extract,0.0083
+1522555,eval,device_candidates,Extract,0.0
+1522555,eval,apply_context,Normalize,0.0
+1522555,eval,split_technology,Normalize,0.0001
+1522555,eval,normalize,Normalize,0.0003
+1522555,eval,merge,Normalize,0.0301
+1522555,eval,classify,Assemble & check,0.0001
+1522555,eval,find_design_variables,Extract,0.0
+1522555,eval,scan_captions,Extract,0.0179
+1522555,eval,pick_topology_figure,Assemble & check,0.0003
+1522555,eval,assemble,Assemble & check,0.0002
+1522555,eval,missing_information,Assemble & check,0.0179
+1522555,eval,validate,Assemble & check,0.0086
+1522555,eval,total,total,3.2059
+933463,eval,read_paper,Read,0.6853
+933463,eval,read_cells,Find,0.0007
+933463,eval,select_tables,Find,0.0001
+933463,eval,scan_text,Extract,0.2647
+933463,eval,table_candidates,Extract,0.0057
+933463,eval,device_candidates,Extract,0.0
+933463,eval,apply_context,Normalize,0.0
+933463,eval,split_technology,Normalize,0.0001
+933463,eval,normalize,Normalize,0.0002
+933463,eval,merge,Normalize,0.0194
+933463,eval,classify,Assemble & check,0.0001
+933463,eval,find_design_variables,Extract,0.0
+933463,eval,scan_captions,Extract,0.0036
+933463,eval,pick_topology_figure,Assemble & check,0.0002
+933463,eval,assemble,Assemble & check,0.0002
+933463,eval,missing_information,Assemble & check,0.0036
+933463,eval,validate,Assemble & check,0.0071
+933463,eval,total,total,0.9912
+974548,val,read_paper,Read,0.3739
+974548,val,read_cells,Find,0.0007
+974548,val,select_tables,Find,0.0001
+974548,val,scan_text,Extract,0.1704
+974548,val,table_candidates,Extract,0.0109
+974548,val,device_candidates,Extract,0.0002
+974548,val,apply_context,Normalize,0.0
+974548,val,split_technology,Normalize,0.0
+974548,val,normalize,Normalize,0.0003
+974548,val,merge,Normalize,0.0063
+974548,val,classify,Assemble & check,0.0001
+974548,val,find_design_variables,Extract,0.0
+974548,val,scan_captions,Extract,0.0051
+974548,val,pick_topology_figure,Assemble & check,0.0002
+974548,val,assemble,Assemble & check,0.0004
+974548,val,missing_information,Assemble & check,0.0051
+974548,val,validate,Assemble & check,0.0153
+974548,val,total,total,0.5892
+987079,val,read_paper,Read,0.7315
+987079,val,read_cells,Find,0.0004
+987079,val,select_tables,Find,0.0001
+987079,val,scan_text,Extract,0.3211
+987079,val,table_candidates,Extract,0.0217
+987079,val,device_candidates,Extract,0.0
+987079,val,apply_context,Normalize,0.0
+987079,val,split_technology,Normalize,0.0
+987079,val,normalize,Normalize,0.0002
+987079,val,merge,Normalize,0.0197
+987079,val,classify,Assemble & check,0.0001
+987079,val,find_design_variables,Extract,0.0
+987079,val,scan_captions,Extract,0.0051
+987079,val,pick_topology_figure,Assemble & check,0.0002
+987079,val,assemble,Assemble & check,0.0002
+987079,val,missing_information,Assemble & check,0.005
+987079,val,validate,Assemble & check,0.005
+987079,val,total,total,1.1103
+987089,eval,read_paper,Read,0.6497
+987089,eval,read_cells,Find,0.0006
+987089,eval,select_tables,Find,0.0001
+987089,eval,scan_text,Extract,0.2665
+987089,eval,table_candidates,Extract,0.0241
+987089,eval,device_candidates,Extract,0.0
+987089,eval,apply_context,Normalize,0.0
+987089,eval,split_technology,Normalize,0.0001
+987089,eval,normalize,Normalize,0.0003
+987089,eval,merge,Normalize,0.0166
+987089,eval,classify,Assemble & check,0.0001
+987089,eval,find_design_variables,Extract,0.0
+987089,eval,scan_captions,Extract,0.009
+987089,eval,pick_topology_figure,Assemble & check,0.0
+987089,eval,assemble,Assemble & check,0.0003
+987089,eval,missing_information,Assemble & check,0.0092
+987089,eval,validate,Assemble & check,0.0075
+987089,eval,total,total,0.9844
+ieee_10398190,val,read_paper,Read,0.9583
+ieee_10398190,val,read_cells,Find,0.0009
+ieee_10398190,val,select_tables,Find,0.0
+ieee_10398190,val,scan_text,Extract,0.3355
+ieee_10398190,val,table_candidates,Extract,0.0107
+ieee_10398190,val,device_candidates,Extract,0.0
+ieee_10398190,val,apply_context,Normalize,0.0
+ieee_10398190,val,split_technology,Normalize,0.0
+ieee_10398190,val,normalize,Normalize,0.0002
+ieee_10398190,val,merge,Normalize,0.0163
+ieee_10398190,val,classify,Assemble & check,0.0002
+ieee_10398190,val,find_design_variables,Extract,0.0
+ieee_10398190,val,scan_captions,Extract,0.0038
+ieee_10398190,val,pick_topology_figure,Assemble & check,0.0002
+ieee_10398190,val,assemble,Assemble & check,0.0002
+ieee_10398190,val,missing_information,Assemble & check,0.0039
+ieee_10398190,val,validate,Assemble & check,0.0073
+ieee_10398190,val,total,total,1.3378
+ieee_10546477,eval,read_paper,Read,2.7421
+ieee_10546477,eval,read_cells,Find,0.0006
+ieee_10546477,eval,select_tables,Find,0.0001
+ieee_10546477,eval,scan_text,Extract,0.4346
+ieee_10546477,eval,table_candidates,Extract,0.0
+ieee_10546477,eval,device_candidates,Extract,0.0
+ieee_10546477,eval,apply_context,Normalize,0.0
+ieee_10546477,eval,split_technology,Normalize,0.0
+ieee_10546477,eval,normalize,Normalize,0.0002
+ieee_10546477,eval,merge,Normalize,0.0346
+ieee_10546477,eval,classify,Assemble & check,0.0002
+ieee_10546477,eval,find_design_variables,Extract,0.0
+ieee_10546477,eval,scan_captions,Extract,0.0216
+ieee_10546477,eval,pick_topology_figure,Assemble & check,0.0003
+ieee_10546477,eval,assemble,Assemble & check,0.0002
+ieee_10546477,eval,missing_information,Assemble & check,0.0216
+ieee_10546477,eval,validate,Assemble & check,0.0076
+ieee_10546477,eval,total,total,3.2639
+ieee_10596985,eval,read_paper,Read,1.7223
+ieee_10596985,eval,read_cells,Find,0.0014
+ieee_10596985,eval,select_tables,Find,0.0001
+ieee_10596985,eval,scan_text,Extract,0.3237
+ieee_10596985,eval,table_candidates,Extract,0.0313
+ieee_10596985,eval,device_candidates,Extract,0.0
+ieee_10596985,eval,apply_context,Normalize,0.0
+ieee_10596985,eval,split_technology,Normalize,0.0
+ieee_10596985,eval,normalize,Normalize,0.0003
+ieee_10596985,eval,merge,Normalize,0.0256
+ieee_10596985,eval,classify,Assemble & check,0.0001
+ieee_10596985,eval,find_design_variables,Extract,0.0
+ieee_10596985,eval,scan_captions,Extract,0.0054
+ieee_10596985,eval,pick_topology_figure,Assemble & check,0.0001
+ieee_10596985,eval,assemble,Assemble & check,0.0003
+ieee_10596985,eval,missing_information,Assemble & check,0.0055
+ieee_10596985,eval,validate,Assemble & check,0.0135
+ieee_10596985,eval,total,total,2.1298
+1233753,eval,read_paper,Read,1.8203
+1233753,eval,read_cells,Find,0.0004
+1233753,eval,select_tables,Find,0.0
+1233753,eval,scan_text,Extract,0.3873
+1233753,eval,table_candidates,Extract,0.0082
+1233753,eval,device_candidates,Extract,0.0
+1233753,eval,apply_context,Normalize,0.0
+1233753,eval,split_technology,Normalize,0.0001
+1233753,eval,normalize,Normalize,0.0003
+1233753,eval,merge,Normalize,0.0287
+1233753,eval,classify,Assemble & check,0.0001
+1233753,eval,find_design_variables,Extract,0.0
+1233753,eval,scan_captions,Extract,0.0123
+1233753,eval,pick_topology_figure,Assemble & check,0.0002
+1233753,eval,assemble,Assemble & check,0.0003
+1233753,eval,missing_information,Assemble & check,0.0123
+1233753,eval,validate,Assemble & check,0.0081
+1233753,eval,total,total,2.2787
+1253849,eval,read_paper,Read,0.8179
+1253849,eval,read_cells,Find,0.0004
+1253849,eval,select_tables,Find,0.0
+1253849,eval,scan_text,Extract,0.4296
+1253849,eval,table_candidates,Extract,0.0
+1253849,eval,device_candidates,Extract,0.0
+1253849,eval,apply_context,Normalize,0.0
+1253849,eval,split_technology,Normalize,0.0001
+1253849,eval,normalize,Normalize,0.0003
+1253849,eval,merge,Normalize,0.0368
+1253849,eval,classify,Assemble & check,0.0001
+1253849,eval,find_design_variables,Extract,0.0
+1253849,eval,scan_captions,Extract,0.0059
+1253849,eval,pick_topology_figure,Assemble & check,0.0
+1253849,eval,assemble,Assemble & check,0.0003
+1253849,eval,missing_information,Assemble & check,0.0058
+1253849,eval,validate,Assemble & check,0.0095
+1253849,eval,total,total,1.307
+1424225,eval,read_paper,Read,2.1902
+1424225,eval,read_cells,Find,0.0006
+1424225,eval,select_tables,Find,0.0
+1424225,eval,scan_text,Extract,0.4255
+1424225,eval,table_candidates,Extract,0.0161
+1424225,eval,device_candidates,Extract,0.0
+1424225,eval,apply_context,Normalize,0.0
+1424225,eval,split_technology,Normalize,0.0
+1424225,eval,normalize,Normalize,0.0004
+1424225,eval,merge,Normalize,0.0393
+1424225,eval,classify,Assemble & check,0.0002
+1424225,eval,find_design_variables,Extract,0.0
+1424225,eval,scan_captions,Extract,0.0065
+1424225,eval,pick_topology_figure,Assemble & check,0.0002
+1424225,eval,assemble,Assemble & check,0.0002
+1424225,eval,missing_information,Assemble & check,0.0064
+1424225,eval,validate,Assemble & check,0.01
+1424225,eval,total,total,2.6959

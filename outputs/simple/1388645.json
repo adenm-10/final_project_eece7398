@@ -1,0 +1,180 @@
+{
+  "source": {
+    "paper": "1388645",
+    "title": "An Ultra-Wideband CMOS Low Noise Amplifier for 3–5-GHz UWB System"
+  },
+  "circuit_type": "lna",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 2",
+    "evidence": [
+      "p. 2, Fig. 2 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "bandwidth_3db",
+      "operator": "range",
+      "value": {
+        "min": 2000000000.0,
+        "max": 4600000000.0
+      },
+      "unit": "Hz",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 3, Sec. III",
+        "p. 4, Sec. IV",
+        "p. 3, Sec. III"
+      ]
+    },
+    {
+      "metric": "noise_figure",
+      "operator": "=",
+      "value": 2.3,
+      "unit": "dB",
+      "evidence": [
+        "p. 1, Abstract"
+      ]
+    },
+    {
+      "metric": "power_gain",
+      "operator": "=",
+      "value": 9.8,
+      "unit": "dB",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 3, Sec. III",
+        "p. 4, Sec. IV",
+        "p. 3, Sec. III"
+      ]
+    },
+    {
+      "metric": "iip3",
+      "operator": "=",
+      "value": -7.0,
+      "unit": "dBm",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 3, Sec. III"
+      ]
+    },
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 0.0126,
+      "unit": "W",
+      "evidence": [
+        "p. 1, Abstract"
+      ]
+    },
+    {
+      "metric": "s11",
+      "operator": ">=",
+      "value": 9.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 4, Sec. IV",
+        "p. 3, Sec. III"
+      ]
+    },
+    {
+      "metric": "s22",
+      "operator": ">=",
+      "value": 11.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 3, Sec. III"
+      ]
+    },
+    {
+      "metric": "reverse_isolation",
+      "operator": "=",
+      "value": 20.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 3, Sec. III"
+      ]
+    },
+    {
+      "metric": "noise_figure",
+      "operator": "=",
+      "value": 2.3,
+      "unit": "dB",
+      "evidence": [
+        "p. 3, Sec. III",
+        "p. 3, Sec. III"
+      ]
+    },
+    {
+      "metric": "noise_figure",
+      "operator": "=",
+      "value": 2.3,
+      "unit": "dB",
+      "evidence": [
+        "p. 4, Sec. IV"
+      ]
+    },
+    {
+      "metric": "iip3",
+      "operator": "range",
+      "value": {
+        "min": 2.3,
+        "max": 7.0
+      },
+      "unit": "dBm",
+      "evidence": [
+        "p. 4, TABLE I"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "parameter": "vdd",
+      "value": 1.8,
+      "unit": "V",
+      "evidence": [
+        "p. 4, Sec. IV"
+      ]
+    },
+    {
+      "parameter": "feature_size",
+      "value": 1.8e-07,
+      "unit": "m",
+      "evidence": [
+        "p. 4, TABLE I",
+        "p. 1, Abstract",
+        "p. 2, Sec. III",
+        "p. 4, Sec. IV"
+      ]
+    },
+    {
+      "parameter": "technology",
+      "value": "CMOS",
+      "unit": null,
+      "evidence": [
+        "p. 4, TABLE I",
+        "p. 1, Abstract",
+        "p. 2, Sec. III",
+        "p. 4, Sec. IV"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 1, Abstract",
+    "p. 3, Sec. III",
+    "p. 4, Sec. IV",
+    "p. 4, TABLE I",
+    "p. 2, Sec. III",
+    "p. 2, Fig. 2 caption"
+  ],
+  "missing_information": [
+    "simulation_conditions.temperature_C: not_stated",
+    "simulation_conditions.corner: not_stated"
+  ]
+}

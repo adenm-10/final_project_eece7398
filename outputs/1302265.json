@@ -1,0 +1,446 @@
+{
+  "source": {
+    "paper_id": "1302265",
+    "title": "A Low-Power 20-GHz 52-dB Transimpedance Amplifier in 80-nm CMOS",
+    "doi": "10.1109/JSSC.2004.827807",
+    "year": 2004
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "tia",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 2",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.0022,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "2.2 mW",
+      "conditions": "a 1-V supply",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e1"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "transimpedance gain",
+      "metric_id": "transimpedance_gain",
+      "operator": "=",
+      "value": 52.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "52 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "=",
+      "value": 20000000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "20 GHz",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e4",
+        "e6",
+        "e7",
+        "e8",
+        "e9",
+        "e10"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.002,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "2 mW",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e11"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "SNR",
+      "metric_id": "snr",
+      "operator": "=",
+      "value": 14.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "14 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e12"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "current",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 0.0005,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "0.5 mA",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e5",
+        "e13",
+        "e14"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "input impedance",
+      "metric_id": "input_impedance",
+      "operator": "=",
+      "value": 50.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Ω",
+      "raw": "50 Ω",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e15"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "output power",
+      "metric_id": "output_power",
+      "operator": "=",
+      "value": -15.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "− 15 dBm",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e16"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "phase margin",
+      "metric_id": "phase_margin",
+      "operator": "=",
+      "value": 55.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "deg",
+      "raw": "55 °",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e18"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "noise-current spectral density",
+      "metric_id": "input_noise",
+      "operator": "<=",
+      "value": 5e-11,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A/√Hz",
+      "raw": "less than 50 pA/√Hz",
+      "conditions": "all frequencies up to 20 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e19"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "vdd",
+      "operator": "=",
+      "value": 1.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "1-V",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "load_capacitance",
+      "operator": "=",
+      "value": 5.000000000000001e-15,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "F",
+      "raw": "5 fF",
+      "status": "stated",
+      "evidence_ids": [
+        "e9",
+        "e17"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "both",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The single-ended circuit has been designed in an 80-nm digital CMOS process and con- sumes only 2.2 mW from a 1-V supply."
+    },
+    {
+      "id": "e2",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "Two gate–source voltages exceed the voltage supply limit of 1 V if the transistors are biased at least at half the supply limit."
+    },
+    {
+      "id": "e3",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "The biasing of the transistors could be decreased to fit into the 1-V supply limit."
+    },
+    {
+      "id": "e4",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The measured results show a transimpedance gain of 52 dB and a large bandwidth of 20 GHz."
+    },
+    {
+      "id": "e5",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "Fig. 3 clearly shows that, with this circuit topology in 80-nm CMOS, a transimpedance gain of over 200 Ω can only be achieved by supplying a current of at least 100 mA in a single-ended configuration."
+    },
+    {
+      "id": "e6",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "Assuming that the photodiode and amplifier contribute an rms current spectral density of 13 pA/√ Hz, a BER of 10−12 , and a bandwidth of 20 GHz, (1) yields a sensitivity of − 11.8 dBm."
+    },
+    {
+      "id": "e7",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "Another drawback in the topology of Fig. 2 is the large capacitance associated with the pMOS transistor, which decreases the amplifier bandwidth considerably. = 300 fF and f−3�� = 20 GHz have been assumed."
+    },
+    {
+      "id": "e8",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "For a noise bandwidth of 20 GHz, at least −8.0 dBm optical power in- cident to the active area of the photodiode is required to achieve a BER of 10 −12."
+    },
+    {
+      "id": "e9",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "The tran- simpedance bandwidth of the TIA reduces to approximately 20 GHz, assuming a capacitive load of the next stage of about 5 fF."
+    },
+    {
+      "id": "e10",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "Until now, TIAs with a bandwidth greater than 10 GHz could only be built in GaAs, InP, or SiGe technology."
+    },
+    {
+      "id": "e11",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "A typical VCSEL emits 2 mW of optical power [14]."
+    },
+    {
+      "id": "e12",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "The required SNR for a BER of 10− 12 is 14 dB [17] for NRZ signaling, matched filter detection, and in the presence of additive white Gaussian noise (AWGN). � denotes the photodetector responsivity."
+    },
+    {
+      "id": "e13",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "For short-distance optical-interconnect applications, the photodiode will operate at high current levels, e.g., 0.5 mA, if ���npt = 0 dBm and � = 0·� A/W."
+    },
+    {
+      "id": "e14",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The maximum photo current injected into the TIA is 0.5 mA, as mentioned in Section II."
+    },
+    {
+      "id": "e15",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "Assuming an input impedance of 50 Ω, the maximum signal voltage at the input of the TIA amounts to 25 mVp."
+    },
+    {
+      "id": "e16",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The network analyzer input and output power levels have been set to − 15 dBm, in order not to saturate the signal."
+    },
+    {
+      "id": "e17",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The capacitive load of 5 fF has not been in- cluded in any of the measurements and simulations."
+    },
+    {
+      "id": "e18",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "The worst case phase margin was 55 °."
+    },
+    {
+      "id": "e19",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "The input-referred rms noise-cur- rent spectral density is less than 50 pA/√ Hz for all frequencies up to 20 GHz, as shown in Fig. 10."
+    },
+    {
+      "id": "e0",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Fig. 2 caption",
+      "quote": "Fig. 2."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "constraints.process",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

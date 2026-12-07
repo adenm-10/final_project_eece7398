@@ -1,0 +1,1112 @@
+{
+  "source": {
+    "paper_id": "974548",
+    "title": "A CMOS Bandgap Reference Without Resistors",
+    "doi": null,
+    "year": 2002
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "bandgap",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 3",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "Area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 4e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.4 mm²",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e9",
+        "e10"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.0014,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "1.4 mW",
+      "conditions": "a 3.7-V supply",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e10",
+        "e11"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Peak-to-Peak Output Voltage Variation",
+      "metric_id": "output_variation",
+      "operator": "=",
+      "value": 0.0094,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "9.4 mV",
+      "conditions": "0 to 70°C",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e4",
+        "e13"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Supply Rejection",
+      "metric_id": "psrr",
+      "operator": "=",
+      "value": -45.1,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "-45.1 dB",
+      "conditions": "10 Hz, 25°C",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e14",
+        "e15"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Noise Density",
+      "metric_id": "output_noise",
+      "operator": "=",
+      "value": 1.1500000000000001e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/√Hz",
+      "raw": "115 nV/√Hz",
+      "conditions": "10 kHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e16"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 5e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.5-µm",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "technology",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "vdd",
+      "operator": "=",
+      "value": 3.7,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "3.7 V",
+      "status": "stated",
+      "evidence_ids": [
+        "e10",
+        "e11",
+        "e12"
+      ]
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "main",
+      "name": "M1",
+      "kind": "transistor_W_L",
+      "component_ref": "M1",
+      "value": {
+        "W": 8e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "80 | 15",
+      "status": "stated",
+      "evidence_ids": [
+        "e17"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M2",
+      "kind": "transistor_W_L",
+      "component_ref": "M2",
+      "value": {
+        "W": 2e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "20 | 15",
+      "status": "stated",
+      "evidence_ids": [
+        "e18"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M3a",
+      "kind": "transistor_W_L",
+      "component_ref": "M3a",
+      "value": {
+        "W": 8e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "80 | 15",
+      "status": "stated",
+      "evidence_ids": [
+        "e19"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M3b",
+      "kind": "transistor_W_L",
+      "component_ref": "M3b",
+      "value": {
+        "W": 4e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "40 | 15",
+      "status": "stated",
+      "evidence_ids": [
+        "e20"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M3c",
+      "kind": "transistor_W_L",
+      "component_ref": "M3c",
+      "value": {
+        "W": 2e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "20 | 15",
+      "status": "stated",
+      "evidence_ids": [
+        "e21"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M3d",
+      "kind": "transistor_W_L",
+      "component_ref": "M3d",
+      "value": {
+        "W": 1e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "10 | 15",
+      "status": "stated",
+      "evidence_ids": [
+        "e22"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M3e",
+      "kind": "transistor_W_L",
+      "component_ref": "M3e",
+      "value": {
+        "W": 5e-06,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "5 | 15",
+      "status": "stated",
+      "evidence_ids": [
+        "e23"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M4a",
+      "kind": "transistor_W_L",
+      "component_ref": "M4a",
+      "value": {
+        "W": 0.00032,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "320 | 15",
+      "status": "stated",
+      "evidence_ids": [
+        "e24"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M4b",
+      "kind": "transistor_W_L",
+      "component_ref": "M4b",
+      "value": {
+        "W": 0.00016,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "160 | 15",
+      "status": "stated",
+      "evidence_ids": [
+        "e25"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M4c",
+      "kind": "transistor_W_L",
+      "component_ref": "M4c",
+      "value": {
+        "W": 8e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "80 | 15",
+      "status": "stated",
+      "evidence_ids": [
+        "e26"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M4d",
+      "kind": "transistor_W_L",
+      "component_ref": "M4d",
+      "value": {
+        "W": 4e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "40 | 15",
+      "status": "stated",
+      "evidence_ids": [
+        "e27"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M4e",
+      "kind": "transistor_W_L",
+      "component_ref": "M4e",
+      "value": {
+        "W": 2e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "20 | 15",
+      "status": "stated",
+      "evidence_ids": [
+        "e28"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M4f",
+      "kind": "transistor_W_L",
+      "component_ref": "M4f",
+      "value": {
+        "W": 1e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "10 | 15",
+      "status": "stated",
+      "evidence_ids": [
+        "e29"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M49",
+      "kind": "transistor_W_L",
+      "component_ref": "M49",
+      "value": {
+        "W": 5e-06,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "5 | 15",
+      "status": "stated",
+      "evidence_ids": [
+        "e30"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M5",
+      "kind": "transistor_W_L",
+      "component_ref": "M5",
+      "value": {
+        "W": 0.00015,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "150 | 4",
+      "status": "stated",
+      "evidence_ids": [
+        "e31"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M7",
+      "kind": "transistor_W_L",
+      "component_ref": "M7",
+      "value": {
+        "W": 2.5e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "25 | 4",
+      "status": "stated",
+      "evidence_ids": [
+        "e32"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M22",
+      "kind": "transistor_W_L",
+      "component_ref": "M22",
+      "value": {
+        "W": 0.00012,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "120 | 15",
+      "status": "stated",
+      "evidence_ids": [
+        "e33"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M23",
+      "kind": "transistor_W_L",
+      "component_ref": "M23",
+      "value": {
+        "W": 2e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "20 | 15",
+      "status": "stated",
+      "evidence_ids": [
+        "e34"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M24",
+      "kind": "transistor_W_L",
+      "component_ref": "M24",
+      "value": {
+        "W": 3.3e-06,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "3.3 | 15",
+      "status": "stated",
+      "evidence_ids": [
+        "e35"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M26",
+      "kind": "transistor_W_L",
+      "component_ref": "M26",
+      "value": {
+        "W": 2e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "20 | 15",
+      "status": "stated",
+      "evidence_ids": [
+        "e36"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M27",
+      "kind": "transistor_W_L",
+      "component_ref": "M27",
+      "value": {
+        "W": 0.0002,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "200 | 15",
+      "status": "stated",
+      "evidence_ids": [
+        "e37"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M71",
+      "kind": "transistor_W_L",
+      "component_ref": "M71",
+      "value": {
+        "W": 0.000175,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "175 | 4",
+      "status": "stated",
+      "evidence_ids": [
+        "e38"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M72",
+      "kind": "transistor_W_L",
+      "component_ref": "M72",
+      "value": {
+        "W": 7.5e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "75 | 4",
+      "status": "stated",
+      "evidence_ids": [
+        "e39"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M81",
+      "kind": "transistor_W_L",
+      "component_ref": "M81",
+      "value": {
+        "W": 1.2e-06,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "1.2 | 4",
+      "status": "stated",
+      "evidence_ids": [
+        "e40"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M82",
+      "kind": "transistor_W_L",
+      "component_ref": "M82",
+      "value": {
+        "W": 2.5e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "25 | 4",
+      "status": "stated",
+      "evidence_ids": [
+        "e41"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M83",
+      "kind": "transistor_W_L",
+      "component_ref": "M83",
+      "value": {
+        "W": 2e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "20 | 4",
+      "status": "stated",
+      "evidence_ids": [
+        "e42"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M84",
+      "kind": "transistor_W_L",
+      "component_ref": "M84",
+      "value": {
+        "W": 2e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "20 | 4",
+      "status": "stated",
+      "evidence_ids": [
+        "e43"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "M85",
+      "kind": "transistor_W_L",
+      "component_ref": "M85",
+      "value": {
+        "W": 2.5e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "25 | 4",
+      "status": "stated",
+      "evidence_ids": [
+        "e44"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "MD1",
+      "kind": "transistor_W_L",
+      "component_ref": "MD1",
+      "value": {
+        "W": 0.0048,
+        "L": 1e-05
+      },
+      "unit": "m",
+      "raw": "4800 | 10",
+      "status": "stated",
+      "evidence_ids": [
+        "e45"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "MD2",
+      "kind": "transistor_W_L",
+      "component_ref": "MD2",
+      "value": {
+        "W": 0.0006,
+        "L": 1e-05
+      },
+      "unit": "m",
+      "raw": "600 | 10",
+      "status": "stated",
+      "evidence_ids": [
+        "e46"
+      ]
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": "measured",
+    "corner": null,
+    "temperature_C": {
+      "min": 0.0,
+      "max": 70.0
+    },
+    "analysis": [],
+    "other": [],
+    "evidence_ids": [
+      "e4",
+      "e5",
+      "e6",
+      "e7",
+      "e8"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE II",
+      "quote": "Technology | 0.5-µm CMOS"
+    },
+    {
+      "id": "e2",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "This paper describes a bandgap reference fabricated in a 0.5-µ m digital CMOS technology without resistors."
+    },
+    {
+      "id": "e3",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "The circuit was fabricated in a MOSIS 0.5- µm n-well CMOS process."
+    },
+    {
+      "id": "e4",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "After trimming, the peak-to-peak output voltage change is 9.4 mV from 0 °C to 70 °C."
+    },
+    {
+      "id": "e5",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "Twenty-five parts were fabricated and tested at 25 °C before trimming."
+    },
+    {
+      "id": "e6",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "Fig. 5 shows a plot of the output voltage versus temperature for the trimmed refer- ence with the lowest output variation from 0 °C."
+    },
+    {
+      "id": "e7",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "The difference between the maximum voltage exhibited by any C. °C. of these references and the minimum exhibited by any of these references between 0 °C is 11.4 mV peak to peak."
+    },
+    {
+      "id": "e8",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "Fig. 6 shows a similar plot in which four references are each trimmed to set the output at 45 °C equal to the same target voltage (1.1195 V ± 0.5 mV)."
+    },
+    {
+      "id": "e9",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE II",
+      "quote": "Area | 0.4 mm²"
+    },
+    {
+      "id": "e10",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "It occupies 0.4 mm2 and dissipates 1.4 mW from a 3.7-V supply."
+    },
+    {
+      "id": "e11",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "The power dissipation is 1.4 mW from a 3.7-V supply."
+    },
+    {
+      "id": "e12",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE II",
+      "quote": "Supply Voltage | 3.7 V"
+    },
+    {
+      "id": "e13",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE II",
+      "quote": "Peak-to-Peak Output Voltage Variation (0 to 70°C) | 9.4 mV"
+    },
+    {
+      "id": "e14",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE II",
+      "quote": "Supply Rejection (10 Hz, 25°C) | -45.1 dB"
+    },
+    {
+      "id": "e15",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "The supply rejection is − 45.1 dB at 10 Hz."
+    },
+    {
+      "id": "e16",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE II",
+      "quote": "Noise Density (10 kHz) | 115 nV/√Hz"
+    },
+    {
+      "id": "e17",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M1 | 80 | 15"
+    },
+    {
+      "id": "e18",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M2 | 20 | 15"
+    },
+    {
+      "id": "e19",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M3a | 80 | 15"
+    },
+    {
+      "id": "e20",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M3b | 40 | 15"
+    },
+    {
+      "id": "e21",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M3c | 20 | 15"
+    },
+    {
+      "id": "e22",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M3d | 10 | 15"
+    },
+    {
+      "id": "e23",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M3e | 5 | 15"
+    },
+    {
+      "id": "e24",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M4a | 320 | 15"
+    },
+    {
+      "id": "e25",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M4b | 160 | 15"
+    },
+    {
+      "id": "e26",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M4c | 80 | 15"
+    },
+    {
+      "id": "e27",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M4d | 40 | 15"
+    },
+    {
+      "id": "e28",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M4e | 20 | 15"
+    },
+    {
+      "id": "e29",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M4f | 10 | 15"
+    },
+    {
+      "id": "e30",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M49 | 5 | 15"
+    },
+    {
+      "id": "e31",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M5 | 150 | 4"
+    },
+    {
+      "id": "e32",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M7 | 25 | 4"
+    },
+    {
+      "id": "e33",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M22 | 120 | 15"
+    },
+    {
+      "id": "e34",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M23 | 20 | 15"
+    },
+    {
+      "id": "e35",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M24 | 3.3 | 15"
+    },
+    {
+      "id": "e36",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M26 | 20 | 15"
+    },
+    {
+      "id": "e37",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M27 | 200 | 15"
+    },
+    {
+      "id": "e38",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M71 | 175 | 4"
+    },
+    {
+      "id": "e39",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M72 | 75 | 4"
+    },
+    {
+      "id": "e40",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M81 | 1.2 | 4"
+    },
+    {
+      "id": "e41",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M82 | 25 | 4"
+    },
+    {
+      "id": "e42",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M83 | 20 | 4"
+    },
+    {
+      "id": "e43",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M84 | 20 | 4"
+    },
+    {
+      "id": "e44",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | M85 | 25 | 4"
+    },
+    {
+      "id": "e45",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | MD1 | 4800 | 10"
+    },
+    {
+      "id": "e46",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "W (µm) | L (µm) | MD2 | 600 | 10"
+    },
+    {
+      "id": "e0",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 caption",
+      "quote": "Fig. 3."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.reference_voltage",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.temperature_coefficient",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.line_regulation|supply_dependence",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

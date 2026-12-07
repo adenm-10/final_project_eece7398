@@ -1,0 +1,3477 @@
+{
+  "source": {
+    "paper_id": "974548",
+    "title": "A CMOS Bandgap Reference Without Resistors",
+    "doi": null,
+    "year": 2002
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": "Main resistorless bandgap, Fig. 3. Digital trim settings and measured sample groups are configurations of the same design, not separate proposed circuit variants.",
+      "circuit_type": "bandgap",
+      "function": "Temperature-insensitive reference compatible with a digital CMOS process without resistor models or an added silicide-block mask.",
+      "topology_ref": {
+        "value": "Resistorless bandgap using ratioed strong-inversion MOS transistors and inverse-function technique to scale the PTAT voltage.",
+        "structures": "M3/M4 transconductance; M7/M5 current-mirror scaling; M1/M2 inverse transresistance; self-bias and M81–M85 startup; digitally selected binary-width M3/M4 arrays. D1/D2 implemented with PMOS junctions.",
+        "figure": "Fig. 3",
+        "evidence_ids": [
+          "E01",
+          "E02",
+          "E03",
+          "E10",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E19",
+          "E20",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32",
+          "E33",
+          "E34",
+          "E83",
+          "E9"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "resistor count (not in list)",
+      "metric_id": null,
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Eliminate resistors and reliance on resistor models",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "resistor count (not in list)",
+        "printed_value": "minimize",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'resistor count (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "resistor-model dependence (not in list)",
+      "metric_id": null,
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Eliminate resistors and reliance on resistor models",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 1,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "resistor-model dependence (not in list)",
+        "printed_value": "minimize",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'resistor-model dependence (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "output temperature sensitivity (not in list)",
+      "metric_id": null,
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Use temperature-insensitive PTAT gain to obtain temperature-insensitive output",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E02",
+        "E83"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "output temperature sensitivity (not in list)",
+        "printed_value": "minimize",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'output temperature sensitivity (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "reference voltage",
+      "metric_id": "reference_voltage",
+      "operator": "=",
+      "value": 1.1219,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "1.1219 V",
+      "conditions": "25 parts, 25 °C, before trimming; source metric: Mean untrimmed output",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E77",
+        "E78",
+        "E79",
+        "E80",
+        "E81",
+        "E82"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "reference voltage",
+        "printed_value": "1.1219",
+        "metric_match": "reference voltage"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "output variation",
+      "metric_id": "output_variation",
+      "operator": "=",
+      "value": 0.0088,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "8.8 mV",
+      "conditions": "Same 25 parts, 25 °C; source metric: Untrimmed standard deviation",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E77",
+        "E78",
+        "E79",
+        "E80",
+        "E81",
+        "E82"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "output variation",
+        "printed_value": "8.8",
+        "metric_match": "output variation"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "output variation",
+      "metric_id": "output_variation",
+      "operator": "=",
+      "value": 0.0094,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "9.4 mV",
+      "conditions": "Lowest-variation prototype, 0–70 °C; Fig. 5; source metric: Best trimmed peak-to-peak output variation",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E77",
+        "E78",
+        "E79",
+        "E80",
+        "E81",
+        "E82",
+        "E05",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "output variation",
+        "printed_value": "9.4",
+        "metric_match": "output variation"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "output variation",
+      "metric_id": "output_variation",
+      "operator": "=",
+      "value": 0.0114,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "11.4 mV",
+      "conditions": "Four references trimmed to same target at 45 °C; 0– 70 °C; peak-to-peak; source metric: Four-sample combined output envelope",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E77",
+        "E78",
+        "E79",
+        "E80",
+        "E81",
+        "E82"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 3,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "output variation",
+        "printed_value": "11.4",
+        "metric_match": "output variation"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "PSRR",
+      "metric_id": "psrr",
+      "operator": "=",
+      "value": -45.1,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "-45.1 dB",
+      "conditions": "10 Hz, 25 °C; original Vout/Vdd sign retained; source metric: Supply rejection",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 4,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "PSRR",
+        "printed_value": "-45.1",
+        "metric_match": "psrr"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "output noise",
+      "metric_id": "output_noise",
+      "operator": "=",
+      "value": 1.15e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/√Hz",
+      "raw": "115 nV/√Hz",
+      "conditions": "10 kHz; Table II",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 5,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "output noise",
+        "printed_value": "115",
+        "metric_match": "output noise"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.0014,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "1.4 mW",
+      "conditions": "3.7-V supply; source metric: Power dissipation",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E77",
+        "E78",
+        "E79",
+        "E80",
+        "E81",
+        "E82"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 6,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power",
+        "printed_value": "1.4",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 4e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.4 mm²",
+      "conditions": "Main circuit; excludes pads; fabricated layout; no area calculated; source metric: Circuit area",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74",
+        "E07"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 7,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "area",
+        "printed_value": "0.4",
+        "metric_match": "area"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "process",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E77",
+        "E78",
+        "E79",
+        "E80",
+        "E81",
+        "E82"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "process",
+        "printed_value": "CMOS"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'CMOS' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 5e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.5 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E77",
+        "E78",
+        "E79",
+        "E80",
+        "E81",
+        "E82"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "0.5"
+      }
+    },
+    {
+      "variant": "main",
+      "parameter": "supply voltage",
+      "operator": "=",
+      "value": 3.7,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "3.7 V",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "supply voltage",
+        "printed_value": "3.7"
+      }
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M1",
+      "value": {
+        "W": 8e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "80/15 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "80/15"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M2",
+      "value": {
+        "W": 2e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "20/15 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "20/15"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M5",
+      "value": {
+        "W": 0.00015,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "150/4 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "150/4"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M7",
+      "value": {
+        "W": 2.5e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "25/4 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "25/4"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M22",
+      "value": {
+        "W": 0.00012,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "120/15 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 4,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "120/15"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M23",
+      "value": {
+        "W": 2e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "20/15 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 5,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "20/15"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M24",
+      "value": {
+        "W": 3.3e-06,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "3.3/15 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 6,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "3.3/15"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M26",
+      "value": {
+        "W": 2e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "20/15 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 7,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "20/15"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M27",
+      "value": {
+        "W": 0.0002,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "200/15 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 8,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "200/15"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M71",
+      "value": {
+        "W": 0.000175,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "175/4 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 9,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "175/4"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M72",
+      "value": {
+        "W": 7.5e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "75/4 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 10,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "75/4"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M81",
+      "value": {
+        "W": 1.2e-06,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "1.2/4 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 11,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "1.2/4"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M82",
+      "value": {
+        "W": 2.5e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "25/4 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 12,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "25/4"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M83",
+      "value": {
+        "W": 2e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "20/4 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 13,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "20/4"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M84",
+      "value": {
+        "W": 2e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "20/4 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 14,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "20/4"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M85",
+      "value": {
+        "W": 2.5e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "25/4 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 15,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "25/4"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "MD1",
+      "value": {
+        "W": 0.0048,
+        "L": 1e-05
+      },
+      "unit": "m",
+      "raw": "4800/10 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 16,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "4800/10"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "MD2",
+      "value": {
+        "W": 0.0006,
+        "L": 1e-05
+      },
+      "unit": "m",
+      "raw": "600/10 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 17,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "600/10"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M3a",
+      "value": {
+        "W": 8e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "80/15 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 18,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "80/15"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M3b",
+      "value": {
+        "W": 4e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "40/15 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 19,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "40/15"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M3c",
+      "value": {
+        "W": 2e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "20/15 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 20,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "20/15"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M3d",
+      "value": {
+        "W": 1e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "10/15 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 21,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "10/15"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M3e",
+      "value": {
+        "W": 5e-06,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "5/15 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 22,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "5/15"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M4a",
+      "value": {
+        "W": 0.00032,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "320/15 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 23,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "320/15"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M4b",
+      "value": {
+        "W": 0.00016,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "160/15 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 24,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "160/15"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M4c",
+      "value": {
+        "W": 8e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "80/15 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 25,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "80/15"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M4d",
+      "value": {
+        "W": 4e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "40/15 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 26,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "40/15"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M4e",
+      "value": {
+        "W": 2e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "20/15 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 27,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "20/15"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M4f",
+      "value": {
+        "W": 1e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "10/15 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 28,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "10/15"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M4g",
+      "value": {
+        "W": 5e-06,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "raw": "5/15 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 29,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "5/15"
+      }
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": null,
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [
+      "noise"
+    ],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Source Type: Measured for reported electrical results. Simulation discussed for trim-range design, without numerical performance results.",
+        "evidence_ids": [
+          "E04",
+          "E77",
+          "E78",
+          "E79",
+          "E80",
+          "E81",
+          "E82",
+          "E05",
+          "E70",
+          "E71",
+          "E72",
+          "E73",
+          "E74"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Temperature: 25 °C for 25-part untrimmed distribution and supply rejection; 0–70 °C for trimmed variation; four samples trimmed at 45 °C.",
+        "evidence_ids": [
+          "E04",
+          "E77",
+          "E78",
+          "E79",
+          "E80",
+          "E81",
+          "E82",
+          "E05",
+          "E70",
+          "E71",
+          "E72",
+          "E73",
+          "E74"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Process Corner: Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Analysis Type: Temperature sweep; untrimmed sample statistics; frequency-domain supply rejection and noise-density measurement.",
+        "evidence_ids": [
+          "E04",
+          "E77",
+          "E78",
+          "E79",
+          "E80",
+          "E81",
+          "E82",
+          "E05",
+          "E70",
+          "E71",
+          "E72",
+          "E73",
+          "E74"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Other Conditions: Supply 3.7 V. Lowest-variation trimmed sample and four samples trimmed to 1.1195 V ±0.5 mV at 45 °C are distinct measurement populations.",
+        "evidence_ids": [
+          "E04",
+          "E77",
+          "E78",
+          "E79",
+          "E80",
+          "E81",
+          "E82",
+          "E05",
+          "E70",
+          "E71",
+          "E72",
+          "E73",
+          "E74"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Additional topology references: Fig. 3 complete schematic (p.2); Fig. 1 core (p.1); Fig. 2 M3 trim array (p.2).",
+        "evidence_ids": [
+          "E02",
+          "E83",
+          "E03",
+          "E9",
+          "E10",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E19",
+          "E20",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32",
+          "E33",
+          "E34"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Digital trim ratio — A: M3/M4 vs M2/M1 differential pairs: Trimmed; numerical A not stated ratio",
+        "evidence_ids": [
+          "E02",
+          "E83"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Source metadata — DOI: No confirmed DOI in local CSV/PDF; publisher item identifier not converted to DOI.",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Selectable effective width: M3 array, five elements; 5 to 155; nominal 80; µm",
+        "evidence_ids": [
+          "E03",
+          "E9",
+          "E10",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E19",
+          "E20",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32",
+          "E33",
+          "E34"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Selectable effective width: M4 array, seven elements; 5 to 635; nominal 320; µm",
+        "evidence_ids": [
+          "E03",
+          "E9",
+          "E10",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E19",
+          "E20",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32",
+          "E33",
+          "E34"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Array channel length: M3a–M3e; M4a–M4g; 15; µm",
+        "evidence_ids": [
+          "E03",
+          "E9",
+          "E10",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E19",
+          "E20",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32",
+          "E33",
+          "E34"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Binary element widths: M3a,b,c,d,e; 80,40,20,10,5 respectively; µm",
+        "evidence_ids": [
+          "E03",
+          "E9",
+          "E10",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E19",
+          "E20",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32",
+          "E33",
+          "E34"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Binary element widths: M4a,b,c,d,e,f,g; 320,160,80,40,20,10,5 respectively; µm",
+        "evidence_ids": [
+          "E03",
+          "E9",
+          "E10",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E19",
+          "E20",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32",
+          "E33",
+          "E34"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "E28",
+      "E29",
+      "E30",
+      "E31",
+      "E32",
+      "E33",
+      "E34",
+      "E70",
+      "E71",
+      "E72",
+      "E73",
+      "E74",
+      "E77",
+      "E78",
+      "E79",
+      "E80",
+      "E81",
+      "E82",
+      "E83",
+      "E9"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The circuit uses ratioed transistors biased in strong inversion together with the inverse-function technique to produce a temperature-insensitive gain applied to the proportional to absolute temperature (PTAT) term in the reference."
+    },
+    {
+      "id": "E02",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. III",
+      "quote": "On the prototype, G is held constant while A is trimmed by adjusting the aspect ratios of M3 and M4 under digital control."
+    },
+    {
+      "id": "E83",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 caption",
+      "quote": "Complete schematic."
+    },
+    {
+      "id": "E03",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M3a W (µm) | 80"
+    },
+    {
+      "id": "E9",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M3b W (µm) | 40"
+    },
+    {
+      "id": "E10",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M3c W (µm) | 20"
+    },
+    {
+      "id": "E11",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M3d W (µm) | 10"
+    },
+    {
+      "id": "E12",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M3e W (µm) | 5"
+    },
+    {
+      "id": "E13",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M4a W (µm) | 320"
+    },
+    {
+      "id": "E14",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M4b W (µm) | 160"
+    },
+    {
+      "id": "E15",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M4c W (µm) | 80"
+    },
+    {
+      "id": "E16",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M4d W (µm) | 40"
+    },
+    {
+      "id": "E17",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M4e W (µm) | 20"
+    },
+    {
+      "id": "E18",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M4f W (µm) | 10"
+    },
+    {
+      "id": "E19",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M4g W (µm) | 5"
+    },
+    {
+      "id": "E20",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M3a L (µm) | 15"
+    },
+    {
+      "id": "E21",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M3b L (µm) | 15"
+    },
+    {
+      "id": "E22",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M3c L (µm) | 15"
+    },
+    {
+      "id": "E23",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M3d L (µm) | 15"
+    },
+    {
+      "id": "E24",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M3e L (µm) | 15"
+    },
+    {
+      "id": "E25",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M4a L (µm) | 15"
+    },
+    {
+      "id": "E26",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M4b L (µm) | 15"
+    },
+    {
+      "id": "E27",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M4c L (µm) | 15"
+    },
+    {
+      "id": "E28",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M4d L (µm) | 15"
+    },
+    {
+      "id": "E29",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M4e L (µm) | 15"
+    },
+    {
+      "id": "E30",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M4f L (µm) | 15"
+    },
+    {
+      "id": "E31",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M4g L (µm) | 15"
+    },
+    {
+      "id": "E32",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. III",
+      "quote": "The width of transistor M3 can vary from 5 to 155 µm, and the nominal width is 80 µm."
+    },
+    {
+      "id": "E33",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. III",
+      "quote": "Similarly, M4 represents the components of a similar array of transistors M4a to M4g that are connected to diode D2."
+    },
+    {
+      "id": "E34",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. III",
+      "quote": "The width of transistor M4 can vary from 5 to 635 µm, and the nominal width is 320 µm."
+    },
+    {
+      "id": "E04",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "The circuit was fabricated in a MOSIS 0.5-µm n-well CMOS process."
+    },
+    {
+      "id": "E77",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "Twenty-five parts were fabricated and tested at 25 °C before trimming."
+    },
+    {
+      "id": "E78",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "The average output voltage is 1.1219 V, and the standard deviation is 8.8 mV."
+    },
+    {
+      "id": "E79",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "The peak-to-peak variation is 9.4 mV."
+    },
+    {
+      "id": "E80",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "Fig. 6 shows a similar plot in which four references are each trimmed to set the output at 45 °C equal to the same target voltage (1.1195 V ± 0.5 mV)."
+    },
+    {
+      "id": "E81",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "The difference between the maximum voltage exhibited by any of these references and the minimum exhibited by any of these references between 0 °C and 70 °C is 11.4 mV peak to peak."
+    },
+    {
+      "id": "E82",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "The power dissipation is 1.4 mW from a 3.7-V supply."
+    },
+    {
+      "id": "E05",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE II",
+      "quote": "Technology | 0.5-µm CMOS"
+    },
+    {
+      "id": "E70",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE II",
+      "quote": "Area | 0.4 mm²"
+    },
+    {
+      "id": "E71",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE II",
+      "quote": "Supply Voltage | 3.7 V"
+    },
+    {
+      "id": "E72",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE II",
+      "quote": "Peak-to-Peak Output Voltage Variation (0 to 70°C) | 9.4 mV"
+    },
+    {
+      "id": "E73",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE II",
+      "quote": "Supply Rejection (10 Hz, 25°C) | −45.1 dB"
+    },
+    {
+      "id": "E74",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE II",
+      "quote": "Noise Density (10 kHz) | 115 nV/√Hz"
+    },
+    {
+      "id": "E06",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M1 W (µm) | 80"
+    },
+    {
+      "id": "E35",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M1 L (µm) | 15"
+    },
+    {
+      "id": "E36",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M2 W (µm) | 20"
+    },
+    {
+      "id": "E37",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M2 L (µm) | 15"
+    },
+    {
+      "id": "E38",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M5 W (µm) | 150"
+    },
+    {
+      "id": "E39",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M5 L (µm) | 4"
+    },
+    {
+      "id": "E40",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M7 W (µm) | 25"
+    },
+    {
+      "id": "E41",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M7 L (µm) | 4"
+    },
+    {
+      "id": "E42",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M22 W (µm) | 120"
+    },
+    {
+      "id": "E43",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M22 L (µm) | 15"
+    },
+    {
+      "id": "E44",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M23 W (µm) | 20"
+    },
+    {
+      "id": "E45",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M23 L (µm) | 15"
+    },
+    {
+      "id": "E46",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M24 W (µm) | 3.3"
+    },
+    {
+      "id": "E47",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M24 L (µm) | 15"
+    },
+    {
+      "id": "E48",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M26 W (µm) | 20"
+    },
+    {
+      "id": "E49",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M26 L (µm) | 15"
+    },
+    {
+      "id": "E50",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M27 W (µm) | 200"
+    },
+    {
+      "id": "E51",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M27 L (µm) | 15"
+    },
+    {
+      "id": "E52",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M71 W (µm) | 175"
+    },
+    {
+      "id": "E53",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M71 L (µm) | 4"
+    },
+    {
+      "id": "E54",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M72 W (µm) | 75"
+    },
+    {
+      "id": "E55",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M72 L (µm) | 4"
+    },
+    {
+      "id": "E56",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M81 W (µm) | 1.2"
+    },
+    {
+      "id": "E57",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M81 L (µm) | 4"
+    },
+    {
+      "id": "E58",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M82 W (µm) | 25"
+    },
+    {
+      "id": "E59",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M82 L (µm) | 4"
+    },
+    {
+      "id": "E60",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M83 W (µm) | 20"
+    },
+    {
+      "id": "E61",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M83 L (µm) | 4"
+    },
+    {
+      "id": "E62",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M84 W (µm) | 20"
+    },
+    {
+      "id": "E63",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M84 L (µm) | 4"
+    },
+    {
+      "id": "E64",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M85 W (µm) | 25"
+    },
+    {
+      "id": "E65",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "M85 L (µm) | 4"
+    },
+    {
+      "id": "E66",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "MD1 W (µm) | 4800"
+    },
+    {
+      "id": "E67",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "MD1 L (µm) | 10"
+    },
+    {
+      "id": "E68",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "MD2 W (µm) | 600"
+    },
+    {
+      "id": "E69",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "TABLE I",
+      "quote": "MD2 L (µm) | 10"
+    },
+    {
+      "id": "E07",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "The area is 0.4 mm² without pads."
+    },
+    {
+      "id": "E08",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "This approach was selected because MOSIS provided models for these junctions but not for substrate p-n-p transistors."
+    },
+    {
+      "id": "E75",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "However, these models may not be accurate in part because BSIM3 models the source–drain diode behavior adequately only when the diodes are reverse biased [6]."
+    },
+    {
+      "id": "E76",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "To compensate for the possibility that the diode models are inaccurate with only one fabrication cycle, the trim range of the prototype was intentionally designed to be much larger than simulations showed to be necessary."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "No named process corner in full source."
+    },
+    {
+      "field": "constraints: output load",
+      "reason": "not_stated",
+      "note": "No explicit output-load condition identified."
+    },
+    {
+      "field": "test conditions: temperature",
+      "reason": "not_stated",
+      "note": "Temperature voltage excursions and AC supply rejection are printed; no ppm/°C TC or DC line-regulation slope given."
+    },
+    {
+      "field": "constraints: performance.minimum_supply",
+      "reason": "not_stated",
+      "note": "3.7 V is test supply; no measured minimum operating supply identified."
+    },
+    {
+      "field": "design variables: simulation.forward_biased_diode _model_accuracy",
+      "reason": "ambiguous",
+      "note": "The authors describe possible forward-biased junction-model inaccuracy and a wide trimming range to accommodate it (E08, E75, E76). Annotation decision: retain this model-validity caveat; no numerical model error or measured circuit failure is reported, so neither is added as a performance result."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/974548.pdf",
+    "annotator": "AI-assisted reference extraction / 2026-11-24; First Pass completion and review checkboxes confirmed by user / 2026-11-27",
+    "verification": {
+      "Manual extraction completed": false,
+      "Values, units and classification checked": false,
+      "Evidence and missing information checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'resistor count (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 0,
+          "page": 1,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "resistor count (not in list)",
+          "printed_value": "minimize",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'resistor-model dependence (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 1,
+          "page": 1,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "resistor-model dependence (not in list)",
+          "printed_value": "minimize",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'output temperature sensitivity (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 2,
+          "page": 2,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "output temperature sensitivity (not in list)",
+          "printed_value": "minimize",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'CMOS' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 0,
+          "page": 2,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "process",
+          "printed_value": "CMOS"
+        }
+      }
+    ],
+    "features": [
+      "long_worksheet",
+      "no_metric_id",
+      "qualitative",
+      "single_design",
+      "text_value",
+      "w_l_value"
+    ],
+    "corrections": []
+  }
+}

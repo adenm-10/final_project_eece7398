@@ -1,0 +1,202 @@
+{
+  "source": {
+    "paper": "987089",
+    "title": "A CMOS Transconductor With 80-dB SFDR up to 10 MHz"
+  },
+  "circuit_type": "ota",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 4",
+    "evidence": [
+      "p. 3, Fig. 4 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "thd",
+      "operator": "=",
+      "value": -79.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 5, TABLE II",
+        "p. 5, TABLE II",
+        "p. 1, Abstract",
+        "p. 4, Sec. V",
+        "p. 5, TABLE II",
+        "p. 5, Sec. V"
+      ]
+    },
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 0.01056,
+      "unit": "W",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 4, Sec. V",
+        "p. 5, Sec. VI"
+      ]
+    },
+    {
+      "metric": "area",
+      "operator": "=",
+      "value": 4e-07,
+      "unit": "m²",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 5, TABLE I"
+      ]
+    },
+    {
+      "metric": "thd",
+      "operator": "=",
+      "value": -75.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 1, Sec. II"
+      ]
+    },
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 0.0528,
+      "unit": "W",
+      "evidence": [
+        "p. 4, Sec. V"
+      ]
+    },
+    {
+      "metric": "input_range",
+      "operator": "<=",
+      "value": 1.8,
+      "unit": "V",
+      "evidence": [
+        "p. 5, Sec. V"
+      ]
+    },
+    {
+      "metric": "dynamic_range",
+      "operator": "=",
+      "value": 80.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 5, Sec. VI"
+      ]
+    },
+    {
+      "metric": "sample_rate",
+      "operator": "=",
+      "value": 20000000.0,
+      "unit": "S/s",
+      "evidence": [
+        "p. 5, Sec. VI"
+      ]
+    },
+    {
+      "metric": "sfdr",
+      "operator": "=",
+      "value": 80.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 4, Sec. V",
+        "p. 5, Sec. V",
+        "p. 5, TABLE I",
+        "p. 5, Sec. VI",
+        "p. 5, Sec. V",
+        "p. 3, Sec. IV"
+      ]
+    },
+    {
+      "metric": "sfdr",
+      "operator": "=",
+      "value": 79.5,
+      "unit": "dB",
+      "evidence": [
+        "p. 5, TABLE I"
+      ]
+    },
+    {
+      "metric": "sfdr",
+      "operator": "=",
+      "value": 65.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 5, TABLE I"
+      ]
+    },
+    {
+      "metric": "im3",
+      "operator": "=",
+      "value": -79.4,
+      "unit": "dBc",
+      "evidence": [
+        "p. 5, TABLE I"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "parameter": "vdd",
+      "value": 3.3,
+      "unit": "V",
+      "evidence": [
+        "p. 5, TABLE I",
+        "p. 5, TABLE II",
+        "p. 1, Abstract",
+        "p. 1, Abstract",
+        "p. 1, Sec. II",
+        "p. 2, Sec. III",
+        "p. 4, Sec. V",
+        "p. 5, Sec. VI",
+        "p. 1, Sec. II"
+      ]
+    },
+    {
+      "parameter": "feature_size",
+      "value": 3.5e-07,
+      "unit": "m",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 5, Sec. VI",
+        "p. 5, TABLE I",
+        "p. 4, Sec. V"
+      ]
+    },
+    {
+      "parameter": "technology",
+      "value": "CMOS",
+      "unit": null,
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 5, Sec. VI",
+        "p. 5, TABLE I",
+        "p. 4, Sec. V"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 5, TABLE I",
+    "p. 5, TABLE II",
+    "p. 1, Abstract",
+    "p. 1, Sec. II",
+    "p. 2, Sec. III",
+    "p. 4, Sec. V",
+    "p. 5, Sec. VI",
+    "p. 5, Sec. V",
+    "p. 3, Sec. IV",
+    "p. 3, Fig. 4 caption"
+  ],
+  "missing_information": [
+    "simulation_conditions.temperature_C: not_stated",
+    "simulation_conditions.corner: not_stated",
+    "objectives.transconductance: not_stated",
+    "objectives.bandwidth_3db: not_stated",
+    "objectives.input_noise: not_stated"
+  ]
+}

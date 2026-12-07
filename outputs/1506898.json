@@ -1,0 +1,429 @@
+{
+  "source": {
+    "paper_id": "1506898",
+    "title": "A 5-GHz Fully Integrated Full PMOS Low-Phase-Noise LC VCO",
+    "doi": "10.1109/jssc.2005.854601",
+    "year": 2005
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "vco",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 1",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "Power Consumption",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.0135,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "13.5",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e6",
+        "e9",
+        "e10"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Tuning Range",
+      "metric_id": "tuning_range",
+      "operator": "=",
+      "value": 550000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "550",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e11",
+        "e12",
+        "e13",
+        "e14"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "oscillation frequency",
+      "metric_id": "oscillation_frequency",
+      "operator": "=",
+      "value": 34000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "34 MHz",
+      "conditions": "a supply voltage varying from 2.5 to 3.3 V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e8"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "offset",
+      "metric_id": "offset",
+      "operator": "=",
+      "value": 0.5,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "0.5 V",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e15"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "current consumption",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 0.005,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "5-mA",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e7"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "F0",
+      "metric_id": "oscillation_frequency",
+      "operator": "=",
+      "value": 5400000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "5.4",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e16"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Phase Noise",
+      "metric_id": "phase_noise",
+      "operator": "=",
+      "value": -97.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBc/Hz",
+      "raw": "-97",
+      "conditions": "100 kHz at 5.6 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e6",
+        "e7",
+        "e17",
+        "e18"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Phase Noise",
+      "metric_id": "phase_noise",
+      "operator": "=",
+      "value": -117.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBc/Hz",
+      "raw": "-117",
+      "conditions": "1 MHz at 5.6 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e6",
+        "e7",
+        "e18",
+        "e19"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 3.5e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.35-µm",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "technology",
+      "operator": null,
+      "value": "BiCMOS SiGe",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "BiCMOS SiGe",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "vdd",
+      "operator": "=",
+      "value": 2.7,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "2.7",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e5",
+        "e6",
+        "e7",
+        "e8"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "both",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "This circuit is implemented in a 0.35-µ m four-metal BiCMOS SiGe process."
+    },
+    {
+      "id": "e2",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "In this context, this work presents the design of an original 5-GHz, full PMOS, low-phase-noise and low-power differential voltage-controlled oscillator (VCO) using a 0.35-µ m BiCMOS SiGe process of Jazz Semiconductor."
+    },
+    {
+      "id": "e3",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "A 0.35- µm BiCMOS SiGe process, which provides four metal layers with a 3-µ m-thick top metal, is used to imple- ment the oscillator."
+    },
+    {
+      "id": "e4",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "(this work) | Tech. | BiCMOS SiGe 0.35"
+    },
+    {
+      "id": "e5",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE II",
+      "quote": "Supply Voltage (V) | 2.7"
+    },
+    {
+      "id": "e6",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "At 2.7-V power supply voltage and a total power dissipation of only 13.5 mW, the proposed VCO features a worst case phase noise of −97 dBc/Hz and −117 dBc/Hz at 100 kHz and 1 MHz frequency offset, respectively."
+    },
+    {
+      "id": "e7",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "Measured worst case phase noise is − 97 dBc/Hz −117 dBc/Hz at 100 kHz and 1 MHz frequency offset, respectively, under 2.7-V power supply voltage with only 5-mA current consumption."
+    },
+    {
+      "id": "e8",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "As shown in this ﬁgure, for a tuning voltage of 1 V, the maximum variation of the oscillation frequency is only 34 MHz for a supply voltage varying from 2.5 to 3.3 V."
+    },
+    {
+      "id": "e9",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE II",
+      "quote": "Power Consumption (mW) | 13.5"
+    },
+    {
+      "id": "e10",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "(this work) | Power [mW] | 13.5"
+    },
+    {
+      "id": "e11",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE II",
+      "quote": "Tuning Range (MHz) | 550"
+    },
+    {
+      "id": "e12",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The oscillator is tuned from 5.13 to 5.68 GHz with a tuning voltage varying from 0 to 2.7 V."
+    },
+    {
+      "id": "e13",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "As expected in simulations, the VCO is tuned from roughly 5.13 to 5.68 GHz with a tuning voltage varying from 0 to 2.7 V."
+    },
+    {
+      "id": "e14",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "The fabricated VCO is tuned from 5.13 to 5.68 GHz with a tuning voltage varying from 0 to 2.7 V."
+    },
+    {
+      "id": "e15",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "Fig. 8 shows the plot of the measured phase noise at 100 kHz frequency offset versus the tuning voltage and Fig. 9 shows the plot of the phase noise versus offset frequency for a tuning voltage of 0.5 V."
+    },
+    {
+      "id": "e16",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE II",
+      "quote": "F0 (GHz) | 5.4"
+    },
+    {
+      "id": "e17",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE II",
+      "quote": "Phase Noise @ 100 kHz (dBc/Hz) at 5.6 GHz | -97"
+    },
+    {
+      "id": "e18",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "As shown in those two ﬁgures, the VCO features a worst case phase noise of − 97 dBc/Hz and −117 dBc/Hz at 100 kHz and 1 MHz frequency offset, respectively."
+    },
+    {
+      "id": "e19",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE II",
+      "quote": "Phase Noise @ 1 MHz (dBc/Hz) at 5.6 GHz | -117"
+    },
+    {
+      "id": "e0",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 1 caption",
+      "quote": "Fig. 1."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

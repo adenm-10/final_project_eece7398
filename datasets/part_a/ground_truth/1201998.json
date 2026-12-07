@@ -1,0 +1,5589 @@
+{
+  "source": {
+    "paper_id": "1201998",
+    "title": "A Low-Power Low-Noise CMOS Amplifier for Neural Recording Applications",
+    "doi": "10.1109/JSSC.2003.811979",
+    "year": 2003
+  },
+  "designs": [
+    {
+      "variant": "NEURAL",
+      "role": "proposed",
+      "description": "Neural amplifier implementations, with the alternate single-pseudoresistor case identified by its row conditions",
+      "circuit_type": "other",
+      "function": "Fully integrated neural recording and EEG amplification with DC offset rejection.",
+      "topology_ref": {
+        "value": "Capacitively coupled amplifier with MOS-bipolar pseudoresistive feedback and current-mirror OTA (Fig. 4).",
+        "structures": null,
+        "figure": "Fig. 4",
+        "evidence_ids": [
+          "E01"
+        ]
+      }
+    },
+    {
+      "variant": "EEG",
+      "role": "proposed",
+      "description": "Redesigned EEG amplifier. The source reports six neural die variants; no additional identifiable design is invented",
+      "circuit_type": "other",
+      "function": "Fully integrated neural recording and EEG amplification with DC offset rejection.",
+      "topology_ref": {
+        "value": "Capacitively coupled amplifier with MOS-bipolar pseudoresistive feedback and current-mirror OTA (Fig. 4).",
+        "structures": null,
+        "figure": "Fig. 4",
+        "evidence_ids": [
+          "E01"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "NEURAL",
+      "metric": "gain",
+      "metric_id": "gain",
+      "operator": "=",
+      "value": 100.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/V",
+      "raw": "100 V/V",
+      "conditions": "Source also prints 40 dB; both representations retained without calculating a conversion.",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E121",
+        "E122",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL gain",
+        "printed_value": "100",
+        "metric_match": "gain"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "metric": "gain",
+      "metric_id": "gain",
+      "operator": "=",
+      "value": 40.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "40 dB",
+      "conditions": "Source also prints 100 V/V; both representations retained without calculating a conversion.",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E121",
+        "E122",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 1,
+        "page": 1,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL gain",
+        "printed_value": "40",
+        "metric_match": "gain"
+      }
+    },
+    {
+      "variant": "EEG",
+      "metric": "cutoff frequency",
+      "metric_id": "cutoff_frequency",
+      "operator": "<=",
+      "value": 1.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "<1 Hz",
+      "conditions": "Design intent; original lower-to-upper bandwidth wording retained in evidence.",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG cutoff frequency",
+        "printed_value": "<1",
+        "metric_match": "cutoff frequency"
+      }
+    },
+    {
+      "variant": "EEG",
+      "metric": "cutoff frequency",
+      "metric_id": "cutoff_frequency",
+      "operator": "=",
+      "value": 30.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "30 Hz",
+      "conditions": "Design intent; distinct from measured bandwidth.",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG cutoff frequency",
+        "printed_value": "30",
+        "metric_match": "cutoff frequency"
+      }
+    },
+    {
+      "variant": "EEG",
+      "metric": "gain",
+      "metric_id": "gain",
+      "operator": "=",
+      "value": 40.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "40 dB",
+      "conditions": "Stated design intent; distinct from measured 39.8 dB.",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 4,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG gain",
+        "printed_value": "40",
+        "metric_match": "gain"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "metric": "phase margin",
+      "metric_id": "phase_margin",
+      "operator": "=",
+      "value": 52.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "deg",
+      "raw": "52 deg",
+      "conditions": "Explicitly adopted design target; no EEG phase-margin target inferred.",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E06"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 5,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL phase margin",
+        "printed_value": "52",
+        "metric_match": "phase margin"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "metric": "gain",
+      "metric_id": "gain",
+      "operator": "=",
+      "value": 40.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "40 dB",
+      "conditions": "Simulation / measurement, respectively; simulated entry",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E123",
+        "E124",
+        "E125",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL gain",
+        "printed_value": "40",
+        "metric_match": "gain"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "metric": "gain",
+      "metric_id": "gain",
+      "operator": "=",
+      "value": 39.5,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "39.5 dB",
+      "conditions": "Simulation / measurement, respectively; measured entry",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E123",
+        "E124",
+        "E125",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL gain",
+        "printed_value": "39.5",
+        "metric_match": "gain"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "metric": "cutoff frequency",
+      "metric_id": "cutoff_frequency",
+      "operator": "=",
+      "value": 7500.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "7.5 kHz",
+      "conditions": "Simulation / measurement; simulated entry; source metric: Neural upper cutoff",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E123",
+        "E124",
+        "E125",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL cutoff frequency",
+        "printed_value": "7.5",
+        "metric_match": "cutoff frequency"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "metric": "cutoff frequency",
+      "metric_id": "cutoff_frequency",
+      "operator": "=",
+      "value": 7200.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "7.2 kHz",
+      "conditions": "Simulation / measurement; measured entry; source metric: Neural upper cutoff",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E123",
+        "E124",
+        "E125",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 3,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL cutoff frequency",
+        "printed_value": "7.2",
+        "metric_match": "cutoff frequency"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "metric": "cutoff frequency",
+      "metric_id": "cutoff_frequency",
+      "operator": "=",
+      "value": 0.13,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "0.130 Hz",
+      "conditions": "Simulation / measurement; simulated entry; source metric: Neural lower cutoff",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E123",
+        "E124",
+        "E125",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 4,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL cutoff frequency",
+        "printed_value": "0.130",
+        "metric_match": "cutoff frequency"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "metric": "cutoff frequency",
+      "metric_id": "cutoff_frequency",
+      "operator": "=",
+      "value": 0.025,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "0.025 Hz",
+      "conditions": "Simulation / measurement; measured entry; source metric: Neural lower cutoff",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E123",
+        "E124",
+        "E125",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 5,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL cutoff frequency",
+        "printed_value": "0.025",
+        "metric_match": "cutoff frequency"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "metric": "input noise",
+      "metric_id": "input_noise",
+      "operator": "=",
+      "value": 2.1e-06,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "2.1 µV",
+      "conditions": "Simulation / measurement; measured integration 0.5 Hz–50 kHz; simulated entry; rms",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E123",
+        "E124",
+        "E125",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 6,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL input noise",
+        "printed_value": "2.1",
+        "metric_match": "input noise"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "metric": "input noise",
+      "metric_id": "input_noise",
+      "operator": "=",
+      "value": 2.2e-06,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "2.2 µV",
+      "conditions": "Simulation / measurement; measured integration 0.5 Hz–50 kHz; measured entry; rms",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E123",
+        "E124",
+        "E125",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 7,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL input noise",
+        "printed_value": "2.2",
+        "metric_match": "input noise"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "metric": "NEF",
+      "metric_id": "nef",
+      "operator": "=",
+      "value": 3.8,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "3.8",
+      "conditions": "Simulation / measurement; simulated entry",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E123",
+        "E124",
+        "E125",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 8,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL NEF",
+        "printed_value": "3.8",
+        "metric_match": "nef"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "metric": "NEF",
+      "metric_id": "nef",
+      "operator": "=",
+      "value": 4.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "4.0",
+      "conditions": "Simulation / measurement; measured entry",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E123",
+        "E124",
+        "E125",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 9,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL NEF",
+        "printed_value": "4.0",
+        "metric_match": "nef"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "metric": "supply current",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 1.6e-05,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "16 µA",
+      "conditions": "Simulation and measurement; simulated entry; source metric: Neural current",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E123",
+        "E124",
+        "E125",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 10,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL supply current",
+        "printed_value": "16",
+        "metric_match": "supply current"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "metric": "supply current",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 1.6e-05,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "16 µA",
+      "conditions": "Simulation and measurement; measured entry; source metric: Neural current",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E123",
+        "E124",
+        "E125",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 11,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL supply current",
+        "printed_value": "16",
+        "metric_match": "supply current"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "metric": "CMRR",
+      "metric_id": "cmrr",
+      "operator": ">=",
+      "value": 83.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "≥83 dB",
+      "conditions": "10 Hz–5 kHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E123",
+        "E124",
+        "E125",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 12,
+        "page": 6,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL CMRR",
+        "printed_value": "≥83",
+        "metric_match": "cmrr"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "metric": "PSRR",
+      "metric_id": "psrr",
+      "operator": ">=",
+      "value": 85.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "≥85 dB",
+      "conditions": "10 Hz–5 kHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E123",
+        "E124",
+        "E125",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 13,
+        "page": 6,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL PSRR",
+        "printed_value": "≥85",
+        "metric_match": "psrr"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "metric": "crosstalk",
+      "metric_id": "crosstalk",
+      "operator": "=",
+      "value": -64.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "-64 dB",
+      "conditions": "1 kHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E123",
+        "E124",
+        "E125",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 14,
+        "page": 6,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL crosstalk",
+        "printed_value": "-64",
+        "metric_match": "crosstalk"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "metric": "offset",
+      "metric_id": "offset",
+      "operator": "range",
+      "value": {
+        "min": 0.00018,
+        "max": 0.00055
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "180 to 550 µV",
+      "conditions": "Four amplifiers",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E123",
+        "E124",
+        "E125",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 15,
+        "page": 6,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL offset",
+        "printed_value": "180 to 550",
+        "metric_match": "offset"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "metric": "dynamic range",
+      "metric_id": "dynamic_range",
+      "operator": "=",
+      "value": 69.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "69 dB",
+      "conditions": "1% THD, 16.7 mVpp input",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E123",
+        "E124",
+        "E125",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 16,
+        "page": 6,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL dynamic range",
+        "printed_value": "69",
+        "metric_match": "dynamic range"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 1.6e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.16 mm²",
+      "conditions": "One amplifier, capacitors occupy 67%; fabricated layout; no area calculated; source metric: Neural cell area",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E123",
+        "E124",
+        "E125",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 17,
+        "page": 6,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL area",
+        "printed_value": "0.16",
+        "metric_match": "area"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "metric": "dynamic range",
+      "metric_id": "dynamic_range",
+      "operator": "=",
+      "value": 66.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "66 dB",
+      "conditions": "Single pseudoresistor, 1% THD at 12.0 mVpp",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E123",
+        "E124",
+        "E125",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 18,
+        "page": 6,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL dynamic range",
+        "printed_value": "66",
+        "metric_match": "dynamic range"
+      }
+    },
+    {
+      "variant": "EEG",
+      "metric": "gain",
+      "metric_id": "gain",
+      "operator": "=",
+      "value": 40.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "40 dB",
+      "conditions": "Simulation / measurement; simulated entry",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 19,
+        "page": 6,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG gain",
+        "printed_value": "40",
+        "metric_match": "gain"
+      }
+    },
+    {
+      "variant": "EEG",
+      "metric": "gain",
+      "metric_id": "gain",
+      "operator": "=",
+      "value": 39.8,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "39.8 dB",
+      "conditions": "Simulation / measurement; measured entry",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 20,
+        "page": 6,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG gain",
+        "printed_value": "39.8",
+        "metric_match": "gain"
+      }
+    },
+    {
+      "variant": "EEG",
+      "metric": "cutoff frequency",
+      "metric_id": "cutoff_frequency",
+      "operator": "=",
+      "value": 2.2,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "2.2 Hz",
+      "conditions": "Simulation / measurement; simulated entry; source metric: EEG lower cutoff",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 21,
+        "page": 6,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG cutoff frequency",
+        "printed_value": "2.2",
+        "metric_match": "cutoff frequency"
+      }
+    },
+    {
+      "variant": "EEG",
+      "metric": "cutoff frequency",
+      "metric_id": "cutoff_frequency",
+      "operator": "=",
+      "value": 0.014,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "0.014 Hz",
+      "conditions": "Simulation / measurement; measured entry; source metric: EEG lower cutoff",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 22,
+        "page": 6,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG cutoff frequency",
+        "printed_value": "0.014",
+        "metric_match": "cutoff frequency"
+      }
+    },
+    {
+      "variant": "EEG",
+      "metric": "bandwidth (not in list)",
+      "metric_id": "bandwidth_3db",
+      "operator": "=",
+      "value": 30.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "30 Hz",
+      "conditions": "Both origins; simulated entry; source metric: EEG bandwidth",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 23,
+        "page": 6,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG bandwidth (not in list)",
+        "printed_value": "30",
+        "metric_match": "bandwidth"
+      }
+    },
+    {
+      "variant": "EEG",
+      "metric": "bandwidth (not in list)",
+      "metric_id": "bandwidth_3db",
+      "operator": "=",
+      "value": 30.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "30 Hz",
+      "conditions": "Both origins; measured entry; source metric: EEG bandwidth",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 24,
+        "page": 6,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG bandwidth (not in list)",
+        "printed_value": "30",
+        "metric_match": "bandwidth"
+      }
+    },
+    {
+      "variant": "EEG",
+      "metric": "input noise",
+      "metric_id": "input_noise",
+      "operator": "=",
+      "value": 2.4e-06,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "2.4 µV",
+      "conditions": "Simulation / measurement; simulated entry; rms; source metric: EEG noise",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 25,
+        "page": 6,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG input noise",
+        "printed_value": "2.4",
+        "metric_match": "input noise"
+      }
+    },
+    {
+      "variant": "EEG",
+      "metric": "input noise",
+      "metric_id": "input_noise",
+      "operator": "=",
+      "value": 1.6e-06,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "1.6 µV",
+      "conditions": "Simulation / measurement; measured entry; rms; source metric: EEG noise",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 26,
+        "page": 6,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG input noise",
+        "printed_value": "1.6",
+        "metric_match": "input noise"
+      }
+    },
+    {
+      "variant": "EEG",
+      "metric": "supply current",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 1.28e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "128 nA",
+      "conditions": "Simulation / measurement; simulated entry; source metric: EEG current",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 27,
+        "page": 6,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG supply current",
+        "printed_value": "128",
+        "metric_match": "supply current"
+      }
+    },
+    {
+      "variant": "EEG",
+      "metric": "supply current",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 1.8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "180 nA",
+      "conditions": "Simulation / measurement; measured entry; source metric: EEG current",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 28,
+        "page": 7,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG supply current",
+        "printed_value": "180",
+        "metric_match": "supply current"
+      }
+    },
+    {
+      "variant": "EEG",
+      "metric": "NEF",
+      "metric_id": "nef",
+      "operator": "=",
+      "value": 6.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "6.0",
+      "conditions": "Simulation / measurement; simulated entry",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 29,
+        "page": 7,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG NEF",
+        "printed_value": "6.0",
+        "metric_match": "nef"
+      }
+    },
+    {
+      "variant": "EEG",
+      "metric": "NEF",
+      "metric_id": "nef",
+      "operator": "=",
+      "value": 4.8,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "4.8",
+      "conditions": "Simulation / measurement; measured entry",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 30,
+        "page": 7,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG NEF",
+        "printed_value": "4.8",
+        "metric_match": "nef"
+      }
+    },
+    {
+      "variant": "EEG",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 9e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "0.9 µW",
+      "conditions": "Measured implementation",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 31,
+        "page": 7,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG power",
+        "printed_value": "0.9",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "EEG",
+      "metric": "CMRR",
+      "metric_id": "cmrr",
+      "operator": ">=",
+      "value": 86.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "≥86 dB",
+      "conditions": "1–100 Hz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 32,
+        "page": 7,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG CMRR",
+        "printed_value": "≥86",
+        "metric_match": "cmrr"
+      }
+    },
+    {
+      "variant": "EEG",
+      "metric": "PSRR",
+      "metric_id": "psrr",
+      "operator": ">=",
+      "value": 80.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "≥80 dB",
+      "conditions": "1–100 Hz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 33,
+        "page": 7,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG PSRR",
+        "printed_value": "≥80",
+        "metric_match": "psrr"
+      }
+    },
+    {
+      "variant": "EEG",
+      "metric": "dynamic range",
+      "metric_id": "dynamic_range",
+      "operator": "=",
+      "value": 69.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "69 dB",
+      "conditions": "1% THD, 12.4 mVpp input",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 34,
+        "page": 7,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG dynamic range",
+        "printed_value": "69",
+        "metric_match": "dynamic range"
+      }
+    },
+    {
+      "variant": "EEG",
+      "metric": "offset",
+      "metric_id": "offset",
+      "operator": "range",
+      "value": {
+        "min": 0.00011,
+        "max": 0.00038
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "110 to 380 µV",
+      "conditions": "Four amplifiers",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 35,
+        "page": 7,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG offset",
+        "printed_value": "110 to 380",
+        "metric_match": "offset"
+      }
+    },
+    {
+      "variant": "EEG",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 2.2e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.22 mm²",
+      "conditions": "One amplifier, pad boundary unspecified; fabricated layout; no area calculated",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 36,
+        "page": 7,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG area",
+        "printed_value": "0.22",
+        "metric_match": "area"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 8e-05,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "80 µW",
+      "conditions": "Main neural amplifier, shared bias excluded",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 37,
+        "page": 7,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL power",
+        "printed_value": "80",
+        "metric_match": "power"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "all",
+      "parameter": "process",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E121",
+        "E122",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "process",
+        "printed_value": "CMOS"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'CMOS' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "all",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 1.5e-06,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "1.5 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E121",
+        "E122",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "1.5"
+      }
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "NEURAL",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M1",
+      "value": {
+        "W": 0.0008,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "800.0/4.0 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E121",
+        "E122",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL transistor size",
+        "printed_value": "800.0/4.0"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M2",
+      "value": {
+        "W": 0.0008,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "800.0/4.0 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E121",
+        "E122",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL transistor size",
+        "printed_value": "800.0/4.0"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M3",
+      "value": {
+        "W": 1.2e-05,
+        "L": 4.48e-05
+      },
+      "unit": "m",
+      "raw": "12.0/44.8 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E121",
+        "E122",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL transistor size",
+        "printed_value": "12.0/44.8"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M4",
+      "value": {
+        "W": 1.2e-05,
+        "L": 4.48e-05
+      },
+      "unit": "m",
+      "raw": "12.0/44.8 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E121",
+        "E122",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL transistor size",
+        "printed_value": "12.0/44.8"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M5",
+      "value": {
+        "W": 1.2e-05,
+        "L": 4.48e-05
+      },
+      "unit": "m",
+      "raw": "12.0/44.8 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E121",
+        "E122",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 4,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL transistor size",
+        "printed_value": "12.0/44.8"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M6",
+      "value": {
+        "W": 1.2e-05,
+        "L": 4.48e-05
+      },
+      "unit": "m",
+      "raw": "12.0/44.8 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E121",
+        "E122",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 5,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL transistor size",
+        "printed_value": "12.0/44.8"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M7",
+      "value": {
+        "W": 6.4e-06,
+        "L": 1.28e-05
+      },
+      "unit": "m",
+      "raw": "6.4/12.8 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E121",
+        "E122",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 6,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL transistor size",
+        "printed_value": "6.4/12.8"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M8",
+      "value": {
+        "W": 6.4e-06,
+        "L": 1.28e-05
+      },
+      "unit": "m",
+      "raw": "6.4/12.8 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E121",
+        "E122",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 7,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL transistor size",
+        "printed_value": "6.4/12.8"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M9",
+      "value": {
+        "W": 2e-05,
+        "L": 2e-05
+      },
+      "unit": "m",
+      "raw": "20.0/20.0 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E121",
+        "E122",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 8,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL transistor size",
+        "printed_value": "20.0/20.0"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M10",
+      "value": {
+        "W": 2e-05,
+        "L": 2e-05
+      },
+      "unit": "m",
+      "raw": "20.0/20.0 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E121",
+        "E122",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 9,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL transistor size",
+        "printed_value": "20.0/20.0"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "McascN",
+      "value": {
+        "W": 1.2e-05,
+        "L": 3.2e-06
+      },
+      "unit": "m",
+      "raw": "12.0/3.2 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E121",
+        "E122",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 10,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL transistor size",
+        "printed_value": "12.0/3.2"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "McascP",
+      "value": {
+        "W": 6.4e-06,
+        "L": 3.2e-06
+      },
+      "unit": "m",
+      "raw": "6.4/3.2 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E121",
+        "E122",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 11,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL transistor size",
+        "printed_value": "6.4/3.2"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "C1",
+      "value": 2e-11,
+      "unit": "F",
+      "raw": "20 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E121",
+        "E122",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 12,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL capacitance",
+        "printed_value": "20"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "C2",
+      "value": 2e-13,
+      "unit": "F",
+      "raw": "200 fF",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E121",
+        "E122",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 13,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL capacitance",
+        "printed_value": "200"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "CL",
+      "value": 1.7e-11,
+      "unit": "F",
+      "raw": "17 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E121",
+        "E122",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 14,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL capacitance",
+        "printed_value": "17"
+      }
+    },
+    {
+      "variant": "NEURAL",
+      "name": "bias current",
+      "kind": "bias_current",
+      "component_ref": "Ibias",
+      "value": 8e-06,
+      "unit": "A",
+      "raw": "8 µA",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E121",
+        "E122",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 15,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "NEURAL bias current",
+        "printed_value": "8"
+      }
+    },
+    {
+      "variant": "EEG",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M1",
+      "value": {
+        "W": 0.0008,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "800.0/4.0 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 16,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG transistor size",
+        "printed_value": "800.0/4.0"
+      }
+    },
+    {
+      "variant": "EEG",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M2",
+      "value": {
+        "W": 0.0008,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "800.0/4.0 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 17,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG transistor size",
+        "printed_value": "800.0/4.0"
+      }
+    },
+    {
+      "variant": "EEG",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M3",
+      "value": {
+        "W": 6.4e-06,
+        "L": 0.00047
+      },
+      "unit": "m",
+      "raw": "6.4/470.0 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 18,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG transistor size",
+        "printed_value": "6.4/470.0"
+      }
+    },
+    {
+      "variant": "EEG",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M4",
+      "value": {
+        "W": 6.4e-06,
+        "L": 0.00047
+      },
+      "unit": "m",
+      "raw": "6.4/470.0 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 19,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG transistor size",
+        "printed_value": "6.4/470.0"
+      }
+    },
+    {
+      "variant": "EEG",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M5",
+      "value": {
+        "W": 6.4e-06,
+        "L": 0.00047
+      },
+      "unit": "m",
+      "raw": "6.4/470.0 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 20,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG transistor size",
+        "printed_value": "6.4/470.0"
+      }
+    },
+    {
+      "variant": "EEG",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M6",
+      "value": {
+        "W": 6.4e-06,
+        "L": 0.00047
+      },
+      "unit": "m",
+      "raw": "6.4/470.0 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 21,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG transistor size",
+        "printed_value": "6.4/470.0"
+      }
+    },
+    {
+      "variant": "EEG",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M7",
+      "value": {
+        "W": 6.4e-06,
+        "L": 0.000104
+      },
+      "unit": "m",
+      "raw": "6.4/104.0 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 22,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG transistor size",
+        "printed_value": "6.4/104.0"
+      }
+    },
+    {
+      "variant": "EEG",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M8",
+      "value": {
+        "W": 6.4e-06,
+        "L": 0.000104
+      },
+      "unit": "m",
+      "raw": "6.4/104.0 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 23,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG transistor size",
+        "printed_value": "6.4/104.0"
+      }
+    },
+    {
+      "variant": "EEG",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M9",
+      "value": {
+        "W": 2e-05,
+        "L": 2e-05
+      },
+      "unit": "m",
+      "raw": "20.0/20.0 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 24,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG transistor size",
+        "printed_value": "20.0/20.0"
+      }
+    },
+    {
+      "variant": "EEG",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M10",
+      "value": {
+        "W": 2e-05,
+        "L": 2e-05
+      },
+      "unit": "m",
+      "raw": "20.0/20.0 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 25,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG transistor size",
+        "printed_value": "20.0/20.0"
+      }
+    },
+    {
+      "variant": "EEG",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "McascN",
+      "value": {
+        "W": 1.2e-05,
+        "L": 3.2e-06
+      },
+      "unit": "m",
+      "raw": "12.0/3.2 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 26,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG transistor size",
+        "printed_value": "12.0/3.2"
+      }
+    },
+    {
+      "variant": "EEG",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "McascP",
+      "value": {
+        "W": 6.4e-06,
+        "L": 3.2e-06
+      },
+      "unit": "m",
+      "raw": "6.4/3.2 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 27,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG transistor size",
+        "printed_value": "6.4/3.2"
+      }
+    },
+    {
+      "variant": "EEG",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "CL",
+      "value": 5e-11,
+      "unit": "F",
+      "raw": "50 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E126",
+        "E127",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E61",
+        "E62",
+        "E63",
+        "E64",
+        "E65",
+        "E66",
+        "E67",
+        "E68",
+        "E69",
+        "E70",
+        "E71",
+        "E72",
+        "E73",
+        "E74"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 28,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "EEG capacitance",
+        "printed_value": "50"
+      }
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": null,
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Analysis Type",
+        "value": "Not stated",
+        "evidence_ids": [
+          "E02",
+          "E121",
+          "E122",
+          "E9",
+          "E10",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E03",
+          "E123",
+          "E124",
+          "E125",
+          "E18",
+          "E19",
+          "E20",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32",
+          "E33",
+          "E34",
+          "E35",
+          "E36",
+          "E37",
+          "E38",
+          "E39",
+          "E40",
+          "E41",
+          "E42",
+          "E07",
+          "E75",
+          "E76",
+          "E77",
+          "E78",
+          "E79",
+          "E80",
+          "E81",
+          "E82",
+          "E83",
+          "E84",
+          "E85",
+          "E86",
+          "E87",
+          "E88",
+          "E89",
+          "E90",
+          "E91",
+          "E92",
+          "E93",
+          "E94",
+          "E95",
+          "E96",
+          "E97",
+          "E08",
+          "E98",
+          "E99",
+          "E100",
+          "E101",
+          "E102",
+          "E103",
+          "E104",
+          "E105",
+          "E106",
+          "E107",
+          "E108",
+          "E109",
+          "E110",
+          "E111",
+          "E112",
+          "E113",
+          "E114",
+          "E115",
+          "E116",
+          "E117",
+          "E118",
+          "E119",
+          "E120"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Power boundary: Shared bias-generator consumption excluded from amplifier measurements.",
+        "evidence_ids": [
+          "E02",
+          "E121",
+          "E122",
+          "E9",
+          "E10",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Source and supply: Both simulation and measurement, ±2.5 V rails.",
+        "evidence_ids": [
+          "E03",
+          "E123",
+          "E124",
+          "E125",
+          "E18",
+          "E19",
+          "E20",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32",
+          "E33",
+          "E34",
+          "E35",
+          "E36",
+          "E37",
+          "E38",
+          "E39",
+          "E40",
+          "E41",
+          "E42"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Auxiliary device operating points: Author-reported design operating points for neural and EEG OTAs; ID, IC, gm/ID and VEFF are descriptors, not separate independent design variables or measured sweeps.",
+        "evidence_ids": [
+          "E07",
+          "E75",
+          "E76",
+          "E77",
+          "E78",
+          "E79",
+          "E80",
+          "E81",
+          "E82",
+          "E83",
+          "E84",
+          "E85",
+          "E86",
+          "E87",
+          "E88",
+          "E89",
+          "E90",
+          "E91",
+          "E92",
+          "E93",
+          "E94",
+          "E95",
+          "E96",
+          "E97",
+          "E08",
+          "E98",
+          "E99",
+          "E100",
+          "E101",
+          "E102",
+          "E103",
+          "E104",
+          "E105",
+          "E106",
+          "E107",
+          "E108",
+          "E109",
+          "E110",
+          "E111",
+          "E112",
+          "E113",
+          "E114",
+          "E115",
+          "E116",
+          "E117",
+          "E118",
+          "E119",
+          "E120"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "NEURAL pseudoresistor size: Each device; 4 × 4; µm × µm",
+        "evidence_ids": [
+          "E02",
+          "E121",
+          "E122",
+          "E9",
+          "E10",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "EEG differential pair: Drain current per input device; 32; nA",
+        "evidence_ids": [
+          "E04",
+          "E126",
+          "E127",
+          "E43",
+          "E44",
+          "E45",
+          "E46",
+          "E47",
+          "E48",
+          "E49",
+          "E50",
+          "E51",
+          "E52",
+          "E53",
+          "E54",
+          "E55",
+          "E56",
+          "E57",
+          "E58",
+          "E59",
+          "E60",
+          "E61",
+          "E62",
+          "E63",
+          "E64",
+          "E65",
+          "E66",
+          "E67",
+          "E68",
+          "E69",
+          "E70",
+          "E71",
+          "E72",
+          "E73",
+          "E74"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "E02",
+      "E03",
+      "E04",
+      "E07",
+      "E08",
+      "E10",
+      "E100",
+      "E101",
+      "E102",
+      "E103",
+      "E104",
+      "E105",
+      "E106",
+      "E107",
+      "E108",
+      "E109",
+      "E11",
+      "E110",
+      "E111",
+      "E112",
+      "E113",
+      "E114",
+      "E115",
+      "E116",
+      "E117",
+      "E118",
+      "E119",
+      "E12",
+      "E120",
+      "E121",
+      "E122",
+      "E123",
+      "E124",
+      "E125",
+      "E126",
+      "E127",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "E28",
+      "E29",
+      "E30",
+      "E31",
+      "E32",
+      "E33",
+      "E34",
+      "E35",
+      "E36",
+      "E37",
+      "E38",
+      "E39",
+      "E40",
+      "E41",
+      "E42",
+      "E43",
+      "E44",
+      "E45",
+      "E46",
+      "E47",
+      "E48",
+      "E49",
+      "E50",
+      "E51",
+      "E52",
+      "E53",
+      "E54",
+      "E55",
+      "E56",
+      "E57",
+      "E58",
+      "E59",
+      "E60",
+      "E61",
+      "E62",
+      "E63",
+      "E64",
+      "E65",
+      "E66",
+      "E67",
+      "E68",
+      "E69",
+      "E70",
+      "E71",
+      "E72",
+      "E73",
+      "E74",
+      "E75",
+      "E76",
+      "E77",
+      "E78",
+      "E79",
+      "E80",
+      "E81",
+      "E82",
+      "E83",
+      "E84",
+      "E85",
+      "E86",
+      "E87",
+      "E88",
+      "E89",
+      "E9",
+      "E90",
+      "E91",
+      "E92",
+      "E93",
+      "E94",
+      "E95",
+      "E96",
+      "E97",
+      "E98",
+      "E99"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "We designed and tested a novel bioamplifier that uses a MOS-bipolar pseudoresistor element to amplify low-frequency signals down to the millihertz range while rejecting large dc offsets."
+    },
+    {
+      "id": "E02",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "M1, M2 W/L (µm) | 800.0/4.0"
+    },
+    {
+      "id": "E121",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "We fabricated the amplifier in the AMI ABN 1.5-µm two-metal two-poly CMOS process."
+    },
+    {
+      "id": "E122",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III-A",
+      "quote": "The midband gain is 39.5 dB, which is slightly lower than our design specification of 40 dB."
+    },
+    {
+      "id": "E9",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "M3, M4, M5, M6 W/L (µm) | 12.0/44.8"
+    },
+    {
+      "id": "E10",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "M7, M8 W/L (µm) | 6.4/12.8"
+    },
+    {
+      "id": "E11",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "M9, M10 W/L (µm) | 20.0/20.0"
+    },
+    {
+      "id": "E12",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "McascN W/L (µm) | 12.0/3.2"
+    },
+    {
+      "id": "E13",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "McascP W/L (µm) | 6.4/3.2"
+    },
+    {
+      "id": "E14",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "We designed the amplifier for a gain of 100, setting C1 to 20 pF and C2 to 200 fF."
+    },
+    {
+      "id": "E15",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "The bandwidth-limiting load capacitor CL was built as an nMOS capacitor with a value of 17 pF."
+    },
+    {
+      "id": "E16",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II-A",
+      "quote": "Each transistor was sized 4 µm × 4 µm."
+    },
+    {
+      "id": "E17",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II-B",
+      "quote": "The bias current Ibias is set to 8 µA, giving devices M1–M8 drain currents of 4 µA."
+    },
+    {
+      "id": "E03",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "Supply voltage Simulation | ±2.5 V"
+    },
+    {
+      "id": "E123",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. III-A",
+      "quote": "The input-referred offset voltage was measured for four amplifiers and varied between 180 and 550 µV."
+    },
+    {
+      "id": "E124",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. III-A",
+      "quote": "We also fabricated an alternate circuit using only single MOS-bipolar pseudoresistor elements instead of two elements in series (see Fig. 2)."
+    },
+    {
+      "id": "E125",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. III-A",
+      "quote": "This amplifier exhibited 1% THD for a 12.0-mV peak-to-peak input, resulting in a dynamic range of 66 dB."
+    },
+    {
+      "id": "E18",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "Supply voltage Measured | ±2.5 V"
+    },
+    {
+      "id": "E19",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "Supply current Simulation | 16 µA"
+    },
+    {
+      "id": "E20",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "Supply current Measured | 16 µA"
+    },
+    {
+      "id": "E21",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "Gain Simulation | 40 dB"
+    },
+    {
+      "id": "E22",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "Gain Measured | 39.5 dB"
+    },
+    {
+      "id": "E23",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "Bandwidth Simulation | 7.5 kHz"
+    },
+    {
+      "id": "E24",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "Bandwidth Measured | 7.2 kHz"
+    },
+    {
+      "id": "E25",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "Low-frequency cutoff Simulation | 0.130 Hz"
+    },
+    {
+      "id": "E26",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "Low-frequency cutoff Measured | 0.025 Hz"
+    },
+    {
+      "id": "E27",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "Input-referred noise Simulation | 2.1 µVrms"
+    },
+    {
+      "id": "E28",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "Input-referred noise Measured | 2.2 µVrms"
+    },
+    {
+      "id": "E29",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "Noise efficiency factor Simulation | 3.8"
+    },
+    {
+      "id": "E30",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "Noise efficiency factor Measured | 4.0"
+    },
+    {
+      "id": "E31",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "THD (16.7 mVpp input) Simulation | not simulated"
+    },
+    {
+      "id": "E32",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "THD (16.7 mVpp input) Measured | 1.0%"
+    },
+    {
+      "id": "E33",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "Dynamic range (1% THD) Simulation | not simulated"
+    },
+    {
+      "id": "E34",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "Dynamic range (1% THD) Measured | 69 dB"
+    },
+    {
+      "id": "E35",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "CMRR (10 Hz – 5 kHz) Simulation | ≥ 42 dB"
+    },
+    {
+      "id": "E36",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "CMRR (10 Hz – 5 kHz) Measured | ≥ 83 dB"
+    },
+    {
+      "id": "E37",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "PSRR (10 Hz – 5 kHz) Simulation | ≥ 42 dB"
+    },
+    {
+      "id": "E38",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "PSRR (10 Hz – 5 kHz) Measured | ≥ 85 dB"
+    },
+    {
+      "id": "E39",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "Crosstalk (f = 1 kHz) Simulation | not simulated"
+    },
+    {
+      "id": "E40",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "Crosstalk (f = 1 kHz) Measured | −64 dB"
+    },
+    {
+      "id": "E41",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "Area (in 1.5-µm CMOS) Simulation | n/a"
+    },
+    {
+      "id": "E42",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "Area (in 1.5-µm CMOS) Measured | 0.16 mm²"
+    },
+    {
+      "id": "E04",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "M1, M2 W/L (µm) | 800.0/4.0"
+    },
+    {
+      "id": "E126",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "The EEG amplifier exhibited a bandwidth of 30 Hz at a power dissipation of 0.9 µW and an input-referred rms noise voltage of 1.6 µVrms."
+    },
+    {
+      "id": "E127",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "The input-referred offset voltage was measured for four amplifiers and varied between 110 and 380 µV."
+    },
+    {
+      "id": "E43",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "M3, M4, M5, M6 W/L (µm) | 6.4/470.0"
+    },
+    {
+      "id": "E44",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "M7, M8 W/L (µm) | 6.4/104.0"
+    },
+    {
+      "id": "E45",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "M9, M10 W/L (µm) | 20.0/20.0"
+    },
+    {
+      "id": "E46",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "McascN W/L (µm) | 12.0/3.2"
+    },
+    {
+      "id": "E47",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "McascP W/L (µm) | 6.4/3.2"
+    },
+    {
+      "id": "E48",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "Supply voltage Simulation | ±2.5 V"
+    },
+    {
+      "id": "E49",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "Supply voltage Measured | ±2.5 V"
+    },
+    {
+      "id": "E50",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "Supply current Simulation | 128 nA"
+    },
+    {
+      "id": "E51",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "Supply current Measured | 180 nA"
+    },
+    {
+      "id": "E52",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "Gain Simulation | 40 dB"
+    },
+    {
+      "id": "E53",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "Gain Measured | 39.8 dB"
+    },
+    {
+      "id": "E54",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "Bandwidth Simulation | 30 Hz"
+    },
+    {
+      "id": "E55",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "Bandwidth Measured | 30 Hz"
+    },
+    {
+      "id": "E56",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "Low-frequency cutoff Simulation | 2.2 Hz"
+    },
+    {
+      "id": "E57",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "Low-frequency cutoff Measured | 0.014 Hz"
+    },
+    {
+      "id": "E58",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "Input-referred noise Simulation | 2.4 µVrms"
+    },
+    {
+      "id": "E59",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "Input-referred noise Measured | 1.6 µVrms"
+    },
+    {
+      "id": "E60",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "Noise efficiency factor Simulation | 6.0"
+    },
+    {
+      "id": "E61",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "Noise efficiency factor Measured | 4.8"
+    },
+    {
+      "id": "E62",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "THD (12.4 mVpp input) Simulation | not simulated"
+    },
+    {
+      "id": "E63",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "THD (12.4 mVpp input) Measured | 1.0%"
+    },
+    {
+      "id": "E64",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "Dynamic range (1% THD) Simulation | not simulated"
+    },
+    {
+      "id": "E65",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "Dynamic range (1% THD) Measured | 69 dB"
+    },
+    {
+      "id": "E66",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "CMRR (1 Hz – 100 Hz) Simulation | ≥ 88 dB"
+    },
+    {
+      "id": "E67",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "CMRR (1 Hz – 100 Hz) Measured | ≥ 86 dB"
+    },
+    {
+      "id": "E68",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "PSRR (1 Hz – 100 Hz) Simulation | ≥ 80 dB"
+    },
+    {
+      "id": "E69",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "PSRR (1 Hz – 100 Hz) Measured | ≥ 80 dB"
+    },
+    {
+      "id": "E70",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "Area (in 1.5-µm CMOS) Simulation | n/a"
+    },
+    {
+      "id": "E71",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE IV",
+      "quote": "Area (in 1.5-µm CMOS) Measured | 0.22 mm²"
+    },
+    {
+      "id": "E72",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "We modified our previous amplifier design to achieve a bandwidth extending from below 1 Hz to 30 Hz while maintaining a low NEF and a gain of 40 dB."
+    },
+    {
+      "id": "E73",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "In order to lower the amplifier bandwidth, we increased the load capacitance CL from 17 to 50 pF."
+    },
+    {
+      "id": "E74",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "The low value of gm required to produce a 30-Hz bandwidth dictated a bias current of 32 nA for the differential pair transistors."
+    },
+    {
+      "id": "E05",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "An 80-µW fully integrated CMOS biosignal amplifier with an input-referred noise of 2.2 µVrms over a 7.2-kHz bandwidth has been demonstrated."
+    },
+    {
+      "id": "E06",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. II-B",
+      "quote": "We designed our amplifier to have a phase margin of 52°."
+    },
+    {
+      "id": "E07",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "M1, M2 ID (µA) | 4.0"
+    },
+    {
+      "id": "E75",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "M1, M2 Inversion Coefficient | 0.43"
+    },
+    {
+      "id": "E76",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "M1, M2 gm/ID (V⁻¹) | 20.6"
+    },
+    {
+      "id": "E77",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "M1, M2 VEFF = VGS − Vt (V) | −0.076"
+    },
+    {
+      "id": "E78",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "M3, M4, M5, M6 ID (µA) | 4.0"
+    },
+    {
+      "id": "E79",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "M3, M4, M5, M6 Inversion Coefficient | 110"
+    },
+    {
+      "id": "E80",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "M3, M4, M5, M6 gm/ID (V⁻¹) | 2.5"
+    },
+    {
+      "id": "E81",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "M3, M4, M5, M6 VEFF = VGS − Vt (V) | +0.770"
+    },
+    {
+      "id": "E82",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "M7, M8 ID (µA) | 4.0"
+    },
+    {
+      "id": "E83",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "M7, M8 Inversion Coefficient | 171"
+    },
+    {
+      "id": "E84",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "M7, M8 gm/ID (V⁻¹) | 2.0"
+    },
+    {
+      "id": "E85",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "M7, M8 VEFF = VGS − Vt (V) | +0.960"
+    },
+    {
+      "id": "E86",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "M9, M10 ID (µA) | 8.0"
+    },
+    {
+      "id": "E87",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "M9, M10 Inversion Coefficient | 171"
+    },
+    {
+      "id": "E88",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "M9, M10 gm/ID (V⁻¹) | 2.0"
+    },
+    {
+      "id": "E89",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "M9, M10 VEFF = VGS − Vt (V) | +0.960"
+    },
+    {
+      "id": "E90",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "McascN ID (µA) | 4.0"
+    },
+    {
+      "id": "E91",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "McascN Inversion Coefficient | 7.8"
+    },
+    {
+      "id": "E92",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "McascN gm/ID (V⁻¹) | 8.1"
+    },
+    {
+      "id": "E93",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "McascN VEFF = VGS − Vt (V) | +0.200"
+    },
+    {
+      "id": "E94",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "McascP ID (µA) | 4.0"
+    },
+    {
+      "id": "E95",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "McascP Inversion Coefficient | 43"
+    },
+    {
+      "id": "E96",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "McascP gm/ID (V⁻¹) | 3.9"
+    },
+    {
+      "id": "E97",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "McascP VEFF = VGS − Vt (V) | +0.481"
+    },
+    {
+      "id": "E08",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "M1, M2 ID (µA) | 0.032"
+    },
+    {
+      "id": "E98",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "M1, M2 Inversion Coefficient | 0.0034"
+    },
+    {
+      "id": "E99",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "M1, M2 gm/ID (V⁻¹) | 27.1"
+    },
+    {
+      "id": "E100",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "M1, M2 VEFF = VGS − Vt (V) | −0.206"
+    },
+    {
+      "id": "E101",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "M3, M4, M5, M6 ID (µA) | 0.032"
+    },
+    {
+      "id": "E102",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "M3, M4, M5, M6 Inversion Coefficient | 17"
+    },
+    {
+      "id": "E103",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "M3, M4, M5, M6 gm/ID (V⁻¹) | 5.8"
+    },
+    {
+      "id": "E104",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "M3, M4, M5, M6 VEFF = VGS − Vt (V) | +0.304"
+    },
+    {
+      "id": "E105",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "M7, M8 ID (µA) | 0.032"
+    },
+    {
+      "id": "E106",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "M7, M8 Inversion Coefficient | 11"
+    },
+    {
+      "id": "E107",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "M7, M8 gm/ID (V⁻¹) | 7.0"
+    },
+    {
+      "id": "E108",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "M7, M8 VEFF = VGS − Vt (V) | +0.242"
+    },
+    {
+      "id": "E109",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "M9, M10 ID (µA) | 0.064"
+    },
+    {
+      "id": "E110",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "M9, M10 Inversion Coefficient | 1.4"
+    },
+    {
+      "id": "E111",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "M9, M10 gm/ID (V⁻¹) | 15.4"
+    },
+    {
+      "id": "E112",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "M9, M10 VEFF = VGS − Vt (V) | +0.059"
+    },
+    {
+      "id": "E113",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "McascN ID (µA) | 0.032"
+    },
+    {
+      "id": "E114",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "McascN Inversion Coefficient | 0.063"
+    },
+    {
+      "id": "E115",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "McascN gm/ID (V⁻¹) | 25.7"
+    },
+    {
+      "id": "E116",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "McascN VEFF = VGS − Vt (V) | −0.092"
+    },
+    {
+      "id": "E117",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "McascP ID (µA) | 0.032"
+    },
+    {
+      "id": "E118",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "McascP Inversion Coefficient | 0.34"
+    },
+    {
+      "id": "E119",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "McascP gm/ID (V⁻¹) | 21.5"
+    },
+    {
+      "id": "E120",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE III",
+      "quote": "McascP VEFF = VGS − Vt (V) | −0.017"
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "test conditions: temperature",
+      "reason": "not_stated",
+      "note": "No nominal bench temperature or named corner identified for the reported tables."
+    },
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "No nominal bench temperature or named corner identified for the reported tables."
+    },
+    {
+      "field": "design variables: pseudoresistor part reference",
+      "reason": "not_stated",
+      "note": "Each 4 × 4 µm device is stated, but this grouped description supplies no individual printed part reference."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/1201998.pdf",
+    "annotator": "AI-assisted reference extraction / 2026-11-25; First Pass completion and review checkboxes confirmed by user / 2026-11-29",
+    "verification": {
+      "Manual extraction completed": false,
+      "Values, units and classification checked": false,
+      "Evidence and missing information checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'CMOS' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 0,
+          "page": 2,
+          "rules": [
+            "shared_row"
+          ],
+          "name_as_written": "process",
+          "printed_value": "CMOS"
+        }
+      }
+    ],
+    "features": [
+      "inequality",
+      "long_worksheet",
+      "name_prefix",
+      "range",
+      "shared_row",
+      "text_value",
+      "variant_labels",
+      "w_l_value"
+    ],
+    "corrections": []
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "source": {
+    "paper": "987079",
+    "title": "A 0.9-V 0.5-µA Rail-to-Rail CMOS Operational Amplifier"
+  },
+  "circuit_type": "op_amp",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 8",
+    "evidence": [
+      "p. 6, Fig. 8 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "supply_current",
+      "operator": "range",
+      "value": {
+        "min": 3.6e-07,
+        "max": 5e-07
+      },
+      "unit": "A",
+      "evidence": [
+        "p. 6, TABLE I",
+        "p. 4, Sec. III",
+        "p. 6, Sec. V"
+      ]
+    },
+    {
+      "metric": "gbw",
+      "operator": "=",
+      "value": 10000.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 5, Sec. III"
+      ]
+    },
+    {
+      "metric": "cmrr",
+      "operator": ">=",
+      "value": 50.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 6, Sec. V"
+      ]
+    },
+    {
+      "metric": "quiescent_current",
+      "operator": "<=",
+      "value": 5e-07,
+      "unit": "A",
+      "evidence": [
+        "p. 6, Sec. V"
+      ]
+    },
+    {
+      "metric": "dc_gain",
+      "operator": "=",
+      "value": 70.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 7, Sec. VI"
+      ]
+    },
+    {
+      "metric": "offset",
+      "operator": "<=",
+      "value": 0.0026,
+      "unit": "V",
+      "evidence": [
+        "p. 6, TABLE I"
+      ]
+    },
+    {
+      "metric": "output_current",
+      "operator": "range",
+      "value": {
+        "min": 3.2e-05,
+        "max": 0.000105
+      },
+      "unit": "A",
+      "evidence": [
+        "p. 6, TABLE I"
+      ]
+    },
+    {
+      "metric": "output_current",
+      "operator": "range",
+      "value": {
+        "min": 3.1e-05,
+        "max": 8.8e-05
+      },
+      "unit": "A",
+      "evidence": [
+        "p. 6, TABLE I"
+      ]
+    },
+    {
+      "metric": "dc_gain",
+      "operator": "range",
+      "value": {
+        "min": 70.0,
+        "max": 79.0
+      },
+      "unit": "dB",
+      "evidence": [
+        "p. 6, TABLE I"
+      ]
+    },
+    {
+      "metric": "cmrr",
+      "operator": "range",
+      "value": {
+        "min": 26.0,
+        "max": 59.0
+      },
+      "unit": "dB",
+      "evidence": [
+        "p. 6, TABLE I"
+      ]
+    },
+    {
+      "metric": "gbw",
+      "operator": "=",
+      "value": 5600.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 6, TABLE I"
+      ]
+    },
+    {
+      "metric": "phase_margin",
+      "operator": "=",
+      "value": 62.0,
+      "unit": "deg",
+      "evidence": [
+        "p. 6, TABLE I"
+      ]
+    }
+  ],
+  "constraints": [],
+  "design_variables": [],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 7, Sec. VI",
+    "p. 6, Sec. V",
+    "p. 6, TABLE I",
+    "p. 4, Sec. III",
+    "p. 5, Sec. III",
+    "p. 6, Fig. 8 caption"
+  ],
+  "missing_information": [
+    "constraints.process: not_stated",
+    "constraints.vdd: not_stated",
+    "simulation_conditions.temperature_C: not_stated",
+    "simulation_conditions.corner: not_stated",
+    "objectives.power: not_stated",
+    "objectives.slew_rate: not_stated",
+    "objectives.input_noise: not_stated"
+  ]
+}

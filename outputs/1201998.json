@@ -1,0 +1,504 @@
+{
+  "source": {
+    "paper_id": "1201998",
+    "title": "A Low-Power Low-Noise CMOS Amplifier for Neural Recording Applications",
+    "doi": "10.1109/JSSC.2003.811979",
+    "year": 2003
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "other",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 1",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "power dissipation",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 7.999999999999999e-05,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "80 µW",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 1.6e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.16 mm2",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e1"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "=",
+      "value": 30.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "30 Hz",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e2",
+        "e3",
+        "e8",
+        "e9",
+        "e10"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "phase margin",
+      "metric_id": "phase_margin",
+      "operator": "=",
+      "value": 52.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "deg",
+      "raw": "52 °",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e11"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "cutoff",
+      "metric_id": "cutoff_frequency",
+      "operator": "=",
+      "value": 0.025,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "approximately 0.025 Hz",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e14"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "dynamic range",
+      "metric_id": "dynamic_range",
+      "operator": "=",
+      "value": 69.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "69 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e15",
+        "e16",
+        "e17"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "THD",
+      "metric_id": "thd",
+      "operator": "=",
+      "value": 1.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "%",
+      "raw": "1%",
+      "conditions": "a 12.0-mV peak-to-peak input",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e17"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "PSRR",
+      "metric_id": "psrr",
+      "operator": "=",
+      "value": 80.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "80 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e16",
+        "e18"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Crosstalk",
+      "metric_id": "crosstalk",
+      "operator": "=",
+      "value": -64.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "− 64 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e19"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "offset",
+      "metric_id": "offset",
+      "operator": "range",
+      "value": {
+        "min": 0.00017999999999999998,
+        "max": 0.0005499999999999999
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "180 and 550 µV",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e20",
+        "e21"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "gain",
+      "metric_id": "gain",
+      "operator": "=",
+      "value": 40.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "40 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e9"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 1.5e-06,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "1.5-µm",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e6",
+        "e7"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "technology",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e1",
+        "e6",
+        "e7"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "load_capacitance",
+      "operator": "=",
+      "value": 1.7e-11,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "F",
+      "raw": "17 pF",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e12",
+        "e13"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "both",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The resulting amplifier, built in a standard 1.5-µ m CMOS process, passes signals from 0.025 Hz to 7.2 kHz with an input-referred noise of 2.2 µVrms and a power dissipation of 80 µW while consuming 0.16 mm2 of chip area."
+    },
+    {
+      "id": "e2",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "Our design technique was also used to develop an electroencephalogram amplifier having a bandwidth of 30 Hz and a power dissipation of 0.9 µW while maintaining a similar noise–power tradeoff."
+    },
+    {
+      "id": "e3",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. III",
+      "quote": "The EEG amplifier exhibited a bandwidth of 30 Hz at a power dissipation of 0.9 µ W and an input-referred rms noise voltage of 1.6 µ Vrms."
+    },
+    {
+      "id": "e4",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "For a 1000-elec- trode system, this results in a maximum power dissipation much less than 1 mW per amplifier, and this does not include power required by other components in the implanted system such as telemetry."
+    },
+    {
+      "id": "e5",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "A 1000-channel amplifier would consume only 80 mW and fit on a 13-mm × 13-mm silicon die in a 1.5- µm process (pads excluded), allowing for large-scale implantable neural recording systems."
+    },
+    {
+      "id": "e6",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "We fabricated the amplifier in the AMI ABN 1.5- µm two- metal two-poly CMOS process."
+    },
+    {
+      "id": "e7",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. III",
+      "quote": "This amplifier was fabricated in the same 1.5-µ m CMOS process described in Section III."
+    },
+    {
+      "id": "e8",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. III",
+      "quote": "The low value of gm required to produce a 30-Hz bandwidth dic- tated a bias current of 32 nA for the differential pair transistors."
+    },
+    {
+      "id": "e9",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. III",
+      "quote": "We modified our previous amplifier design to achieve a bandwidth extending from below 1 Hz to 30 Hz while maintaining a low NEF and a gain of 40 dB."
+    },
+    {
+      "id": "e10",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "µW fully integrated CMOS biosignal amplifier with an input-referred noise of 2.2 µ Vrms over a 7.2-kHz bandwidth has been demonstrated."
+    },
+    {
+      "id": "e11",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. II",
+      "quote": "We designed our amplifier to have a phase margin of 52 °."
+    },
+    {
+      "id": "e12",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "The bandwidth-limiting load capacitor C� was built as an nMOS capacitor with a value of 17 pF."
+    },
+    {
+      "id": "e13",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. III",
+      "quote": "In order to lower the amplifier bandwidth, we increased the load capacitance C� from 17 to 50 pF."
+    },
+    {
+      "id": "e14",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "The low-frequency cutoff �� is approximately 0.025 Hz."
+    },
+    {
+      "id": "e15",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. III",
+      "quote": "If we calculate dynamic range as- suming a distortion limit of 1% (a conservative definition), our dynamic range is 69 dB."
+    },
+    {
+      "id": "e16",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. III",
+      "quote": "The measured dynamic range of 69 dB matches the performance of the neural amplifier, and the CMRR and PSRR exceeded 80 dB."
+    },
+    {
+      "id": "e17",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. III",
+      "quote": "This amplifier exhibited 1% THD for a 12.0-mV peak-to-peak input, resulting in a lower dynamic range of 66 dB."
+    },
+    {
+      "id": "e18",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. III",
+      "quote": "The common-mode rejection ratio (CMRR) and the power- supply rejection ratio (PSRR) were measured and both exceeded 80 dB."
+    },
+    {
+      "id": "e19",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. III",
+      "quote": "Crosstalk was measured between amplifiers adjacent on the chip, and was − 64 dB or less."
+    },
+    {
+      "id": "e20",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. III",
+      "quote": "The input-referred offset voltage was measured for four amplifiers and varied between 180 and 550 µ V."
+    },
+    {
+      "id": "e21",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. III",
+      "quote": "The input-referred offset voltage was measured for four amplifiers and varied between 110 and 380 µ V."
+    },
+    {
+      "id": "e0",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Fig. 1 caption",
+      "quote": "Fig. 1."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "constraints.vdd",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

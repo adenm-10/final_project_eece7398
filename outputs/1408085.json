@@ -1,0 +1,586 @@
+{
+  "source": {
+    "paper_id": "1408085",
+    "title": "Ultra-Low-Voltage High-Performance CMOS VCOs Using Transformer Feedback",
+    "doi": "10.1109/JSSC.2005.843614",
+    "year": 2005
+  },
+  "designs": [
+    {
+      "variant": "Design 1",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "vco",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 3",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    },
+    {
+      "variant": "Design 2",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "vco",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 3",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "all",
+      "metric": "power consumption",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.00146,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "1.46 mW",
+      "conditions": null,
+      "origin": null,
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e6",
+        "e14",
+        "e15",
+        "e16",
+        "e17",
+        "e18",
+        "e19",
+        "e20"
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "phase noise",
+      "metric_id": "phase_noise",
+      "operator": "=",
+      "value": -128.6,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBc/Hz",
+      "raw": "− 128.6 dBc/Hz",
+      "conditions": "1-MHz frequency offset",
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e6",
+        "e14",
+        "e21",
+        "e22"
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "phase noise",
+      "metric_id": "phase_noise",
+      "operator": "=",
+      "value": -128.6,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBc/Hz",
+      "raw": "− 128.6 dBc/Hz",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e24"
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "range",
+      "value": {
+        "min": 4000000000.0,
+        "max": 8000000000.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "4 to 8 GHz",
+      "conditions": null,
+      "origin": null,
+      "status": "stated",
+      "evidence_ids": [
+        "e25"
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "VCO gain",
+      "metric_id": "vco_gain",
+      "operator": "=",
+      "value": 285000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz/V",
+      "raw": "285 MHz/V",
+      "conditions": null,
+      "origin": null,
+      "status": "stated",
+      "evidence_ids": [
+        "e26"
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "gain",
+      "metric_id": "gain",
+      "operator": "=",
+      "value": 6.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "6 dB",
+      "conditions": null,
+      "origin": null,
+      "status": "stated",
+      "evidence_ids": [
+        "e27"
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "supply sensitivity",
+      "metric_id": "supply_pushing",
+      "operator": "=",
+      "value": -273000000.0,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "Hz/V",
+      "raw": "around −273 MHz/V",
+      "conditions": null,
+      "origin": null,
+      "status": "stated",
+      "evidence_ids": [
+        "e28"
+      ]
+    },
+    {
+      "variant": "Design 1",
+      "metric": "Tuning range",
+      "metric_id": "tuning_range",
+      "operator": "=",
+      "value": 0.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "%",
+      "raw": "0",
+      "conditions": null,
+      "origin": null,
+      "status": "stated",
+      "evidence_ids": [
+        "e29"
+      ]
+    },
+    {
+      "variant": "Design 2",
+      "metric": "Tuning range",
+      "metric_id": "tuning_range",
+      "operator": "=",
+      "value": 8.4,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "%",
+      "raw": "8.4",
+      "conditions": null,
+      "origin": null,
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e30",
+        "e31",
+        "e32"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "all",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 1.8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.18-µm",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "variant": "all",
+      "parameter": "technology",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "variant": "all",
+      "parameter": "vdd",
+      "operator": "=",
+      "value": 0.35,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "0.35-V",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9",
+        "e10",
+        "e11",
+        "e12",
+        "e13"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "simulated",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "Two pro- totypes using the proposed TF-VCO techniques are demonstrated in a standard 0.18-µ m CMOS process."
+    },
+    {
+      "id": "e2",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "The idea was demonstrated with two VCO prototypes using a standard 0.18-µ m CMOS process."
+    },
+    {
+      "id": "e3",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. V",
+      "quote": "The proposed TF-VCO was demonstrated with two designs using a standard 0.18-µ m CMOS process."
+    },
+    {
+      "id": "e4",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. VI",
+      "quote": "Two prototypes using the TF-VCO techniques are demonstrated in a standard 0.18-µ m CMOS process at supply voltages of 0.35 and 0.5 V with ﬁgures of merit comparable or better to that of other state-of-the-art VCO designs operating at much higher supply voltage."
+    },
+    {
+      "id": "e5",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The ﬁrst design using two single-ended transformers is operated at 1.4 GHz at a 0.35-V supply using PMOS transistors whose threshold voltage is around 0.52 V."
+    },
+    {
+      "id": "e6",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "Using an optimum differential transformer to maximize quality factor and to minimize the chip area, the second design is operated at 3.8 GHz at a 0.5-V supply with power consumption of 570 µ W and a measured phase noise of −119 dBc/Hz at 1-MHz frequency offset."
+    },
+    {
+      "id": "e7",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "Using a silicon-on-insulator (SOI) process with undoped channel MOSFETs, the threshold voltages of nFET and pFET are reduced to − 0.22 and +0.16 V, respectively, and a VCO was demonstrated at 0.5-V supply [3]."
+    },
+    {
+      "id": "e8",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "Because the resonant frequency of the secondary tankω�e��n�n�e of the proposed TF-VCO is far above the oscillation frequency ωo, the unloaded parallel quality factor �p�����e� of the sec- ondary inductor at and thus �s � �d and (8) could be approximated as of the TF-VCO and the conventional differential LC-type VCO as a function of bias cur- rent with ﬁxed 0.5-V supply."
+    },
+    {
+      "id": "e9",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "The TF-VCO consumes 4.2 mA at 0.5-V supply voltage while the conventional VCO has the same current consumption but at a higher supply voltage of 0.9 V."
+    },
+    {
+      "id": "e10",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The measured phase noise performance has less improvement compared to the sim- ulated value, especially at the supply higher than 0.5 V."
+    },
+    {
+      "id": "e11",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "With some special processing steps, an oscillator using bulk dynamic threshold voltage MOS- FETs with controllable body diode was implemented at a supply of 0.3 V [4]."
+    },
+    {
+      "id": "e12",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The measured and simulated fre- quency sensitivities to the supply voltage are given in Fig. 17 at a ﬁxed tuning voltage at 0.9 V."
+    },
+    {
+      "id": "e13",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The simulated peak gate–drain voltage increases from 1.75 V at 0.6-V supply to 2.52 V at 0.8-V supply."
+    },
+    {
+      "id": "e14",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The power consumption is 1.46 mW while the measured phase noise is − 128.6 dBc/Hz at 1-MHz frequency offset."
+    },
+    {
+      "id": "e15",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "The ﬁrst version is a 0.35-V 1.46-mW 1.4-GHz oscillator using PMOS transistors and two single-ended transformers [8]."
+    },
+    {
+      "id": "e16",
+      "page": 5,
+      "pages": [
+        5,
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The ﬁrst design is a 0.35-V 1.46-mW 1.4-GHz oscillator using PMOS transistors and two single-ended transformers with the NMOS in Fig. 3(a) being replaced with PMOS transistors."
+    },
+    {
+      "id": "e17",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "The second version is a 0.5-V 570-µ W 3.8-GHz VCO using NMOS transistors and a single differential transformer."
+    },
+    {
+      "id": "e18",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The second design is a 0.5-V 570-µ W 3.8-GHz VCO using NMOS transistors and a single differential transformer."
+    },
+    {
+      "id": "e19",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "With micro-electro-mechanical (MEM) technology, a 1-V 300-µ W oscillator was designed using a thin-ﬁlm acoustic wave resonator (FBAR) with an 187-nH inductor with quality factor of 1200 [6]."
+    },
+    {
+      "id": "e20",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "By replacing the lossy silicon substrate with glass in a novel silicon-on-anything (SOA) process, a 1-mW fully integrated VCO was reported [7]."
+    },
+    {
+      "id": "e21",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The phase noise at 1-MHz frequency offset is − 119 dBc/Hz at a 0.2-V tuning voltage."
+    },
+    {
+      "id": "e22",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "The phase noise simu- lation results of the TF-VCO and of a conventional VCO are −105.6 and −101.5 dBc/Hz at 1-MHz frequency offset, respec- tively."
+    },
+    {
+      "id": "e24",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The output spectrum is given in Fig. 11 and the phase noise is measured to be − 128.6 dBc/Hz at 1-MHz frequency offset from a center frequency of 1.38 GHz."
+    },
+    {
+      "id": "e25",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "Due to the bandwidth limitation of the ampliﬁer used (from 4 to 8 GHz), the second harmonic component experiences a higher gain compared to the fundamental and the third harmonic."
+    },
+    {
+      "id": "e26",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The peak VCO gain is 285 MHz/V, which is not small for a LC-type VCO designs."
+    },
+    {
+      "id": "e27",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "Phase noise performance across the tuning range is also given in Fig. 16 and it gives the highest value at the high gain region which is degraded by 6 dB."
+    },
+    {
+      "id": "e28",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The supply sensitivity is around −273 MHz/V."
+    },
+    {
+      "id": "e29",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Design 1 | Tuning range (%) | 0"
+    },
+    {
+      "id": "e30",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Design 2 | Tuning range (%) | 8.4"
+    },
+    {
+      "id": "e31",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "With a full tuning voltage of 1.8 V, the tuning range increases to 8.4%."
+    },
+    {
+      "id": "e32",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The frequency is tuned from 3.65 to 3.76 GHz by a 0–0.5-V tuning voltage which corre- sponds to a tuning range of 3.0%."
+    },
+    {
+      "id": "e0",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Fig. 3 caption",
+      "quote": "Fig. 3."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.oscillation_frequency",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

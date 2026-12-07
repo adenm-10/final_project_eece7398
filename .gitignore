@@ -1,0 +1,21 @@
+# Python caches and local environments: never committed
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv*/
+venv/
+
+# Kept locally, not published (see docs/REPO_LAYOUT.md, "Not in this repo").
+# cache/: LLM replies (published as the GitHub release llm_cache.zip) and RoCktNet's scratch files
+cache/
+# per-arm outputs of each experiment: rebuilt by rerunning it from cache/llm (no LLM calls).
+# The summary.* and compare.* files next to them are kept.
+experiments/out/*/*/
+# hand-filled annotation worksheets (annotated copies of the papers)
+datasets/part_a/annotations/
+# copyrighted papers: links are in datasets/part_a/papers.csv
+datasets/*/pdfs/
+*.pdf
+# L1 runs of python -m partA.run --classifier <model>
+outputs/l1_*/
+!docs/partA_slides.pdf

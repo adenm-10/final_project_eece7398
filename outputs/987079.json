@@ -1,0 +1,423 @@
+{
+  "source": {
+    "paper_id": "987079",
+    "title": "A 0.9-V 0.5-µA Rail-to-Rail CMOS Operational Amplifier",
+    "doi": null,
+    "year": 2002
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "op_amp",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 8",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "Supply Current",
+      "metric_id": "supply_current",
+      "operator": "range",
+      "value": {
+        "min": 3.6e-07,
+        "max": 5e-07
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "0.36μA min./0.50μA max.",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e14",
+        "e15",
+        "e16"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "unity gain bandwidth",
+      "metric_id": "gbw",
+      "operator": "=",
+      "value": 10000.0,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "approximately 10 kHz",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e17"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "CMRR",
+      "metric_id": "cmrr",
+      "operator": ">=",
+      "value": 50.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "over 50-dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e11"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "quiescent current",
+      "metric_id": "quiescent_current",
+      "operator": "<=",
+      "value": 5.000000000000001e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "less than 500 nA",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e16"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "dc gain",
+      "metric_id": "dc_gain",
+      "operator": "=",
+      "value": 70.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "70 dB",
+      "conditions": "a 1-MΩ load",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e9"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Input Offset",
+      "metric_id": "offset",
+      "operator": "<=",
+      "value": 0.0026000000000000003,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "< 2.6mV",
+      "conditions": "Voltage; trimmed",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e18"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Output Source Current",
+      "metric_id": "output_current",
+      "operator": "range",
+      "value": {
+        "min": 3.2e-05,
+        "max": 0.00010499999999999999
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "32μA min./105μA max.",
+      "conditions": "Vin = 10mV, Vout = Vcc- 0.1V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e19"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Output Sink Current",
+      "metric_id": "output_current",
+      "operator": "range",
+      "value": {
+        "min": 3.1e-05,
+        "max": 8.8e-05
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "31μA min./88μA max.",
+      "conditions": "Vin = 10mV, Vout = VEE+0.1V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e20"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "DC Gain",
+      "metric_id": "dc_gain",
+      "operator": "range",
+      "value": {
+        "min": 70.0,
+        "max": 79.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "70dB min./79dB max.",
+      "conditions": "RL=1MΩ",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e21"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "CMRR",
+      "metric_id": "cmrr",
+      "operator": "range",
+      "value": {
+        "min": 26.0,
+        "max": 59.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "26dB min./59dB max.",
+      "conditions": "VEE < VIN < V CC",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e22"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Unity Gain Bandwidth",
+      "metric_id": "gbw",
+      "operator": "=",
+      "value": 5600.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "5.6kHz",
+      "conditions": "VIN = 0.45V, ZL = 1MΩ//12pF",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e23"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Phase Margin",
+      "metric_id": "phase_margin",
+      "operator": "=",
+      "value": 62.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "deg",
+      "raw": "62 degrees",
+      "conditions": "VIN = 0.45V, ZL = 1MΩ//12pF",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e24"
+      ]
+    }
+  ],
+  "constraints": [],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "measured",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e9",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. VI",
+      "quote": "The amplifier has a dc gain of 70 dB with a 1-MΩ load, and drives over 30 µA from a 0.9-V supply."
+    },
+    {
+      "id": "e11",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "CMRR improves to over 50-dB worst case with a supply voltage of 3 V, since a larger change in common-mode voltage causes a larger threshold voltage change in the depletion-mode nMOS input transistors as the common-mode voltage nears V�� ."
+    },
+    {
+      "id": "e14",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "Supply Current | 0.36μA min./0.50μA max."
+    },
+    {
+      "id": "e15",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "Assuming weak inversion operation in the transistors, the current in MN8 is given by is the unit current of 20 nA."
+    },
+    {
+      "id": "e16",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The amplifier is capable of a large output drive current of over 30 µ A compared to its low quiescent current of less than 500 nA, due to the drive capability of the class-AB output stage."
+    },
+    {
+      "id": "e17",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. III",
+      "quote": "Since this amplifier had a low unity gain bandwidth of approximately 10 kHz, this restric- tion on the frequency response due to the translinear network was easily met."
+    },
+    {
+      "id": "e18",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "Input Offset Voltage (trimmed) | < 2.6mV"
+    },
+    {
+      "id": "e19",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "Output Source Current (Vin = 10mV, Vout = Vcc- 0.1V) | 32μA min./105μA max."
+    },
+    {
+      "id": "e20",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "Output Sink Current (Vin = 10mV, Vout = VEE+0.1V) | 31μA min./88μA max."
+    },
+    {
+      "id": "e21",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "DC Gain (RL=1MΩ) | 70dB min./79dB max."
+    },
+    {
+      "id": "e22",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "CMRR (VEE < VIN < V CC) | 26dB min./59dB max."
+    },
+    {
+      "id": "e23",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "Unity Gain Bandwidth (VIN = 0.45V, ZL = 1MΩ//12pF) | 5.6kHz"
+    },
+    {
+      "id": "e24",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "Phase Margin (VIN = 0.45V, ZL = 1MΩ//12pF) | 62 degrees"
+    },
+    {
+      "id": "e0",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 8 caption",
+      "quote": "Fig. 8."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "constraints.process",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "constraints.vdd",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.power",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.slew_rate",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.input_noise",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

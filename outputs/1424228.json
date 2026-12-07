@@ -1,0 +1,709 @@
+{
+  "source": {
+    "paper_id": "1424228",
+    "title": "A 0.9-V 12-mW 5-MSPS Algorithmic ADC With 77-dB SFDR",
+    "doi": "10.1109/JSSC.2004.842866",
+    "year": 2005
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "adc",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 10",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "Power Consumption",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.012,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "12mW",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9",
+        "e10"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "die area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 1.4e-06,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "1.4 mm2",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e7"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Conversion Rate",
+      "metric_id": "sample_rate",
+      "operator": "=",
+      "value": 5000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "S/s",
+      "raw": "5MSPS",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e9",
+        "e10",
+        "e11",
+        "e12",
+        "e13",
+        "e14",
+        "e15",
+        "e16",
+        "e17",
+        "e18",
+        "e19"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "current consumption",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 9.999999999999999e-05,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "about 100 µA",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e24"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "SNR",
+      "metric_id": "snr",
+      "operator": "=",
+      "value": 58.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "58 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e18"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Resolution",
+      "metric_id": "resolution",
+      "operator": "=",
+      "value": 12.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "bit",
+      "raw": "12 bits",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e25"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "DNL",
+      "metric_id": "dnl",
+      "operator": "=",
+      "value": 1.1,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "LSB",
+      "raw": "1.1LSB/19LSB (before cal.)",
+      "conditions": "before cal.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e26",
+        "e27"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "INL",
+      "metric_id": "inl",
+      "operator": "=",
+      "value": 19.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "LSB",
+      "raw": "1.1LSB/19LSB (before cal.)",
+      "conditions": "before cal.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e26",
+        "e27"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "DNL",
+      "metric_id": "dnl",
+      "operator": "=",
+      "value": 0.6,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "LSB",
+      "raw": "0.6LSB/1.4LSB (after cal.)",
+      "conditions": "after cal.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e28",
+        "e29",
+        "e30"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "INL",
+      "metric_id": "inl",
+      "operator": "=",
+      "value": 1.4,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "LSB",
+      "raw": "0.6LSB/1.4LSB (after cal.)",
+      "conditions": "after cal.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e28",
+        "e29",
+        "e30"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "SFDR",
+      "metric_id": "sfdr",
+      "operator": "=",
+      "value": 48.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "48dB/47dB/44dB (before cal.)",
+      "conditions": "before cal.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e31",
+        "e32"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "SNR",
+      "metric_id": "snr",
+      "operator": "=",
+      "value": 47.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "48dB/47dB/44dB (before cal.)",
+      "conditions": "before cal.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e31",
+        "e32"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "SNDR",
+      "metric_id": "sndr",
+      "operator": "=",
+      "value": 44.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "48dB/47dB/44dB (before cal.)",
+      "conditions": "before cal.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e31",
+        "e32"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "SFDR",
+      "metric_id": "sfdr",
+      "operator": "=",
+      "value": 77.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "77dB/50dB/50dB (after cal.)",
+      "conditions": "after cal.",
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e2",
+        "e9",
+        "e14",
+        "e16",
+        "e33",
+        "e34"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "SNR",
+      "metric_id": "snr",
+      "operator": "=",
+      "value": 50.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "77dB/50dB/50dB (after cal.)",
+      "conditions": "after cal.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e29",
+        "e33",
+        "e34"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "SNDR",
+      "metric_id": "sndr",
+      "operator": "=",
+      "value": 50.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "77dB/50dB/50dB (after cal.)",
+      "conditions": "after cal.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e29",
+        "e33",
+        "e34"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 1.8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.18µm",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "technology",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "vdd",
+      "operator": "=",
+      "value": 0.9,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "0.9V",
+      "status": "stated",
+      "evidence_ids": [
+        "e5",
+        "e8",
+        "e9",
+        "e10",
+        "e20",
+        "e21"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "both",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "Technology | 0.18µm CMOS"
+    },
+    {
+      "id": "e2",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The prototype ADC, fabricated in a 0.18 µm CMOS process, achieves 77-dB SFDR at 0.9 V and 5 MSPS (30 MHz clocking) after calibration."
+    },
+    {
+      "id": "e3",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. III",
+      "quote": "A prototype two-channel algorithm ADC as shown in Fig. 6 was designed in a 0.18 µ m CMOS technology."
+    },
+    {
+      "id": "e4",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. IV",
+      "quote": "The prototype ADC was fabricated in a 0.18 µ m CMOS process."
+    },
+    {
+      "id": "e5",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. V",
+      "quote": "The prototype IC was fabricated in a 0.18 µ m CMOS process, and the ADC occupying 1.4 mm 2 of active die area dissipates 12 mW at 0.9-V power supply."
+    },
+    {
+      "id": "e6",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "Power Consumption | 12mW"
+    },
+    {
+      "id": "e7",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The total power consumption is 12 mW, and the active die area is 1.4 mm2."
+    },
+    {
+      "id": "e8",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. IV",
+      "quote": "The total power consumption is 12 mW at 0.9-V supply and 5 MHz sampling frequency (30 MHz clock frequency)."
+    },
+    {
+      "id": "e9",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "The prototype two-stage algorithmic ADC (design details to follow) demonstrates a 77-dB SFDR performance at 5 MSPS (30 MHz clocking) operation, while consuming only 12 mW at 0.9-V supply."
+    },
+    {
+      "id": "e10",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. V",
+      "quote": "It would be reasonable to assume that this design can be migrated to a straight pipeline ADC design operating at 30 MSPS (same 30 MHz clock) with about 30-mW power consumption (with bias current scaling down the pipeline) at 0.9 V power supply."
+    },
+    {
+      "id": "e11",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "Conversion Rate | 5MSPS"
+    },
+    {
+      "id": "e12",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. II",
+      "quote": "This implies that the overall cold convergence time (e.g., at power-up) is about 0.1 second for this ADC when operating at the sampling rate of 5 MSPS."
+    },
+    {
+      "id": "e13",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. IV",
+      "quote": "Fig. 17 shows a typical mea- sured frequency spectrum with 80 kHz input and 30 MHz clock (5 MSPS)."
+    },
+    {
+      "id": "e14",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. IV",
+      "quote": "The SFDR remains better than 80 dB up to 3.2 MSPS and degrades to 77 dB at 5 MSPS."
+    },
+    {
+      "id": "e15",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. IV",
+      "quote": "The measured ADC performance is summarized in Table II for 5 MSPS operation."
+    },
+    {
+      "id": "e16",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. V",
+      "quote": "The CMOS design of a 0.9-V 5-MSPS (30 MHz clock) algorithmic ADC demonstrating 77-dB SFDR was presented."
+    },
+    {
+      "id": "e17",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "We anticipate that this design can easily be mi- grated to a straight pipeline ADC design producing a similar performance at 30 MSPS (same 30 MHz clocking with bias cur- rent scaling) with about 30-mW power consumption at 0.9 V."
+    },
+    {
+      "id": "e18",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. IV",
+      "quote": "The best SNDR/SNR of 58 dB is achieved at 1-MSPS operation."
+    },
+    {
+      "id": "e19",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. IV",
+      "quote": "Fig. 19 shows the dynamic performance versus power supply voltage (measured at 2 MSPS)."
+    },
+    {
+      "id": "e20",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "Supply Voltage | 0.9V"
+    },
+    {
+      "id": "e21",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. III",
+      "quote": "First, the effective ref- erence voltages can also be scaled to V���� = V���� = 0 in 0.9-V supply operation (absolute signal voltage is from 225 mV to 675 mV)."
+    },
+    {
+      "id": "e24",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. III",
+      "quote": "The static current consumption is about 100 µA."
+    },
+    {
+      "id": "e25",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "Resolution | 12 bits"
+    },
+    {
+      "id": "e26",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "DNL/INL | 1.1LSB/19LSB (before cal.)"
+    },
+    {
+      "id": "e27",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. IV",
+      "quote": "Before calibration, the measured DNL and INL are 1.1 LSB and 19 LSB at 12-bit level as shown in Fig. 15."
+    },
+    {
+      "id": "e28",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "DNL/INL | 0.6LSB/1.4LSB (after cal.)"
+    },
+    {
+      "id": "e29",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The measured SNR, SNDR, DNL, and INL at 80 kHz input are 50 dB, 50 dB, 0.6 LSB, and 1.4 LSB, respectively."
+    },
+    {
+      "id": "e30",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. IV",
+      "quote": "After calibra- tion, the DNL and INL are reduced to 0.6 LSB and 1.4 LSB, respectively, as shown in Fig. 16."
+    },
+    {
+      "id": "e31",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "SFDR/SNR/SNDR | 48dB/47dB/44dB (before cal.)"
+    },
+    {
+      "id": "e32",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. IV",
+      "quote": "Before calibration, the measured SFDR, SNR, and SNDR were 48 dB, 47 dB, and 44 dB, respectively."
+    },
+    {
+      "id": "e33",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "SFDR/SNR/SNDR | 77dB/50dB/50dB (after cal.)"
+    },
+    {
+      "id": "e34",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. IV",
+      "quote": "After cal- ibration, the SFDR, SNR and SNDR are improved to 77 dB, 50 dB, and 50 dB, respectively."
+    },
+    {
+      "id": "e0",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 10 caption",
+      "quote": "Fig. 10."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

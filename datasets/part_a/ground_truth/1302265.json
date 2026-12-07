@@ -1,0 +1,1593 @@
+{
+  "source": {
+    "paper_id": "1302265",
+    "title": "A Low-Power 20-GHz 52-dB Transimpedance Amplifier in 80-nm CMOS",
+    "doi": "10.1109/JSSC.2004.827807",
+    "year": 2004
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": "single-ended common-gate feedforward TIA, Fig. 4(b). Fig. 2 classical shunt-feedback TIA and Fig. 4(a) conventional RGC are explanatory comparisons, not reported fabricated variants.",
+      "circuit_type": "tia",
+      "function": "Low-power short-distance high-density fiber-optic interconnect receiver; convert photodiode current to voltage.",
+      "topology_ref": {
+        "value": "Common-gate TIA with gain-enhancing feedforward path and input-impedance-reducing feedback; modified regulated cascode.",
+        "structures": "M1 main common-gate device; M2 inserted pass transistor; M2/M3 feedforward path; M1 feedback; M4 current source. Resistive-inductive load admittances y1/y2/y3 with shunt peaking.",
+        "figure": "Fig. 4(b)",
+        "evidence_ids": [
+          "E02",
+          "E03",
+          "E12",
+          "E13",
+          "E14",
+          "E17",
+          "E18",
+          "E19",
+          "E20"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "3-dB bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "maximize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "maximize",
+      "conditions": "Qualitative target; High bandwidth and minimal power consumption",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E11"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "3-dB bandwidth",
+        "printed_value": "maximize",
+        "metric_match": "3-db bandwidth"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; High bandwidth and minimal power consumption",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E11"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 1,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power",
+        "printed_value": "minimize",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "transimpedance gain",
+      "metric_id": "transimpedance_gain",
+      "operator": "=",
+      "value": 52.8,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBΩ",
+      "raw": "52.8 dBΩ",
+      "conditions": "Table II typical measured; abstract rounded to 52",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transimpedance gain",
+        "printed_value": "52.8",
+        "metric_match": "transimpedance gain"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "input impedance",
+      "metric_id": "input_impedance",
+      "operator": "=",
+      "value": 58.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Ω",
+      "raw": "58 Ω",
+      "conditions": "Table II measured; source metric: DC input impedance",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "input impedance",
+        "printed_value": "58",
+        "metric_match": "input impedance"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "3-dB bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "=",
+      "value": 22600000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "22.6 GHz",
+      "conditions": "Output-pad de-embedded; next-stage 5 fF not included; source metric: Bandwidth without PD",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E06",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "3-dB bandwidth",
+        "printed_value": "22.6",
+        "metric_match": "3-db bandwidth"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "3-dB bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "=",
+      "value": 13400000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "13.4 GHz",
+      "conditions": "220-fF PD + 100-fF input pad; source metric: Bandwidth with PD model",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E06",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 3,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "3-dB bandwidth",
+        "printed_value": "13.4",
+        "metric_match": "3-db bandwidth"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.0022,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "2.2 mW",
+      "conditions": "1-V supply; source metric: Power consumption",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 4,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power",
+        "printed_value": "2.2",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "Input-referred noise at 3 GHz (not in list)",
+      "metric_id": "input_noise",
+      "operator": "=",
+      "value": 2.8e-11,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A/√Hz",
+      "raw": "28 pA/√Hz",
+      "conditions": "Table II measured; source metric: Input-referred noise at 3 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 5,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "Input-referred noise at 3 GHz (not in list)",
+        "printed_value": "28",
+        "metric_match": "input-referred noise"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "input noise",
+      "metric_id": "input_noise",
+      "operator": "<=",
+      "value": 5e-11,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A/√Hz",
+      "raw": "< 50 pA/√Hz",
+      "conditions": "Sec. V reports all frequencies up to 20 GHz; source metric: Input-noise density bound",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 6,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "input noise",
+        "printed_value": "< 50",
+        "metric_match": "input noise"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "group delay variation",
+      "metric_id": "group_delay_variation",
+      "operator": null,
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "s",
+      "raw": "±20 ps",
+      "conditions": "Up to 25 GHz; Fig. 8 caption; source metric: Group-delay ripple; Maximum ripple; up to 25 GHz.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E07"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 7,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "group delay variation",
+        "printed_value": "±20",
+        "metric_match": "group delay variation"
+      },
+      "review": [
+        {
+          "code": "unparsed_value",
+          "blocking": false,
+          "message": "value '±20' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "phase margin",
+      "metric_id": "phase_margin",
+      "operator": "=",
+      "value": 55.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "deg",
+      "raw": "55 deg",
+      "conditions": "All-corner stability simulation; names absent; source metric: Worst-case phase margin",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 8,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "phase margin",
+        "printed_value": "55",
+        "metric_match": "phase margin"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 1e-08,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.01 mm²",
+      "conditions": "Main circuit; pad inclusion not stated; fabricated layout; no area calculated; source metric: Total circuit area",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 9,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "area",
+        "printed_value": "0.01",
+        "metric_match": "area"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "process",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E11",
+        "E02",
+        "E17",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "process",
+        "printed_value": "CMOS"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'CMOS' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 8e-08,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "80 nm",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E11",
+        "E02",
+        "E17",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "80"
+      }
+    },
+    {
+      "variant": "main",
+      "parameter": "supply voltage",
+      "operator": "=",
+      "value": 1.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "1 V",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E11",
+        "E06",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "supply voltage",
+        "printed_value": "1"
+      }
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "main",
+      "name": "transistor width",
+      "kind": "other",
+      "component_ref": "M1",
+      "value": 1e-05,
+      "unit": "m",
+      "raw": "10 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E17",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor width",
+        "printed_value": "10"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "other: channel length",
+      "kind": "other",
+      "component_ref": "M1",
+      "value": 8e-08,
+      "unit": "m",
+      "raw": "80 nm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E17",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "other: channel length",
+        "printed_value": "80"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor width",
+      "kind": "other",
+      "component_ref": "M2",
+      "value": 1e-05,
+      "unit": "m",
+      "raw": "10 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E17",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor width",
+        "printed_value": "10"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "other: channel length",
+      "kind": "other",
+      "component_ref": "M2",
+      "value": 8e-08,
+      "unit": "m",
+      "raw": "80 nm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E17",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "other: channel length",
+        "printed_value": "80"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor width",
+      "kind": "other",
+      "component_ref": "M3",
+      "value": 4e-06,
+      "unit": "m",
+      "raw": "4 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E17",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 4,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor width",
+        "printed_value": "4"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "other: channel length",
+      "kind": "other",
+      "component_ref": "M3",
+      "value": 8e-08,
+      "unit": "m",
+      "raw": "80 nm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E17",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 5,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "other: channel length",
+        "printed_value": "80"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor width",
+      "kind": "other",
+      "component_ref": "M4",
+      "value": 1.5e-05,
+      "unit": "m",
+      "raw": "15 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E17",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 6,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor width",
+        "printed_value": "15"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "other: channel length",
+      "kind": "other",
+      "component_ref": "M4",
+      "value": 8e-08,
+      "unit": "m",
+      "raw": "80 nm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E17",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 7,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "other: channel length",
+        "printed_value": "80"
+      }
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": null,
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [
+      "ac",
+      "noise"
+    ],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Analyzer power −15 dBm; output pad de-embedded; input pad ≈100 fF retained. Figs. 5–8 exclude photodiode capacitance and 5-fF next-stage load. Fig. 11 includes 220-fF PD model (total pad+PD 320 fF).",
+        "evidence_ids": [
+          "E05",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "D06 annotation decision — model coefficient γ is not consistently specified:Fig.10 prints4/3, while the adjacent SectionIV-D prose prints3/4;δ=4 in both. Preserve both readings, without a selected scalar γ. The authors also state that short-channel coefficients were unavailable when the design was done. This is a retained source limitation, not a pending approval.",
+        "evidence_ids": [
+          "E10",
+          "E43",
+          "E46"
+        ]
+      },
+      {
+        "parameter": "Additional topology references",
+        "value": "Fig. 4(b), PDF p.4 (proposed); Fig. 4(a) conventional RGC; Fig. 2 classical shunt-feedback example is not proposed implementation.",
+        "evidence_ids": [
+          "E02",
+          "E17",
+          "E18",
+          "E19",
+          "E20"
+        ]
+      },
+      {
+        "parameter": "Integrated load resistance — Real part of y1/y2/y3",
+        "value": "Not stated Ω",
+        "evidence_ids": [
+          "E03",
+          "E12",
+          "E13",
+          "E14"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Chip dimensions (not in list): 140 × 70; µm; Main circuit; pad inclusion not stated; fabricated layout; no area calculated; source metric: Chip dimensions; measured",
+        "evidence_ids": [
+          "E08"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Peaking inductor layout: Spirals in y1/y2/y3; 8 turns; 18×18 footprint; turns / µm×µm",
+        "evidence_ids": [
+          "E03",
+          "E12",
+          "E13",
+          "E14"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Source Type source scope: Both: measured silicon and simulated corner stability; analytical Model column kept distinct from measurements.",
+        "evidence_ids": [
+          "E05",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E06",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32",
+          "E33",
+          "E34",
+          "E35",
+          "E36",
+          "E37",
+          "E38",
+          "E39",
+          "E40",
+          "E41",
+          "E42"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Process Corner source scope: All corner cases checked by simulation; individual corner names not stated.",
+        "evidence_ids": [
+          "E05",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Analysis Type source scope: Small-signal S-parameter/frequency, impedance, group-delay and noise; simulated stability.",
+        "evidence_ids": [
+          "E05",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E06",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32",
+          "E33",
+          "E34",
+          "E35",
+          "E36",
+          "E37",
+          "E38",
+          "E39",
+          "E40",
+          "E41",
+          "E42"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Peaking-inductor series inductance (test structure): Separate inductor test structure; 2.2; nH",
+        "evidence_ids": [
+          "E09",
+          "E16"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Peaking-inductor series resistance (test structure): Separate inductor test structure; 75; Ω",
+        "evidence_ids": [
+          "E09",
+          "E16"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "D04 annotation decision — conditional link-budget noise limit:13 pA/√Hz, calculated under the SectionII link-budget assumptions. Explicit adoption as the implemented TIA numerical noise target is not established. Retained as conditional application guidance; not a measured result or a confirmed Section3 numeric target. input noise 13 pA/√Hz source metric: Conditional upper amplifier-noise design limit E04, E15",
+        "evidence_ids": [
+          "E04",
+          "E15",
+          "E44",
+          "E45"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E08",
+      "E09",
+      "E10",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "E28",
+      "E29",
+      "E30",
+      "E31",
+      "E32",
+      "E33",
+      "E34",
+      "E35",
+      "E36",
+      "E37",
+      "E38",
+      "E39",
+      "E40",
+      "E41",
+      "E42",
+      "E43",
+      "E44",
+      "E45",
+      "E46"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The single-ended circuit has been designed in an 80-nm digital CMOS process and consumes only 2.2 mW from a 1-V supply."
+    },
+    {
+      "id": "E11",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "The major design goals of this work were a high bandwidth and minimal power consumption."
+    },
+    {
+      "id": "E02",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV-A",
+      "quote": "The implemented TIA is a common-gate topology with a gain-enhancing feedforward path and an input-impedance reducing feedback."
+    },
+    {
+      "id": "E17",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Fig. 4(b) printed label",
+      "quote": "M1 (10 µm/80 nm)"
+    },
+    {
+      "id": "E18",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Fig. 4(b) printed label",
+      "quote": "M2 (10 µm/80 nm)"
+    },
+    {
+      "id": "E19",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Fig. 4(b) printed label",
+      "quote": "M3 (4 µm/80 nm)"
+    },
+    {
+      "id": "E20",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Fig. 4(b) printed label",
+      "quote": "M4 (15 µm/80 nm)"
+    },
+    {
+      "id": "E03",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV-C",
+      "quote": "The spiral inductors use the top two metal layers of a 6-metal layer process in series."
+    },
+    {
+      "id": "E12",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV-C",
+      "quote": "Each inductor has eight turns and occupies a chip area of only 18 µm × 18 µm."
+    },
+    {
+      "id": "E13",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV-B",
+      "quote": "The degrees of freedom for the design of this TIA are limited."
+    },
+    {
+      "id": "E14",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV-B",
+      "quote": "Similarly, as seen in the example of the shunt-feedback TIA in Section III, the input impedance is predetermined for a desired bandwidth and a given photoreceiver capacitance."
+    },
+    {
+      "id": "E04",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "Using (3), a root mean square (rms) shot-noise current spectral density of 13 pA/√Hz is obtained."
+    },
+    {
+      "id": "E15",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "This can be defined as an upper design limit for the allowed amplifier noise."
+    },
+    {
+      "id": "E05",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The network analyzer input and output power levels have been set to −15 dBm, in order not to saturate the signal."
+    },
+    {
+      "id": "E21",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The large capacitance associated with the output pad needs to be de-embedded."
+    },
+    {
+      "id": "E22",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The input pad is included in the measurement and accommodates approximately 100 fF of parasitic capacitance."
+    },
+    {
+      "id": "E23",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "From the de-embedded set of S-parameters, the voltage gain, the input impedance, the transimpedance gain, and the group delay can be calculated and are shown in Figs. 5–8, respectively (the photodiode capacitance is not included)."
+    },
+    {
+      "id": "E24",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The capacitive load of 5 fF has not been included in any of the measurements and simulations."
+    },
+    {
+      "id": "E25",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "The implemented TIA circuit was checked for stability by simulation for all corner cases."
+    },
+    {
+      "id": "E26",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "The worst case phase margin was 55°."
+    },
+    {
+      "id": "E27",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "The input-referred rms noise-current spectral density is less than 50 pA/√Hz for all frequencies up to 20 GHz, as shown in Fig. 10."
+    },
+    {
+      "id": "E06",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II, Model",
+      "quote": "Transimpedance gain [dBΩ] | 53.2"
+    },
+    {
+      "id": "E28",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II, Meas.",
+      "quote": "Transimpedance gain [dBΩ] | 52.8"
+    },
+    {
+      "id": "E29",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II, Model",
+      "quote": "DC input impedance [Ω] | 61"
+    },
+    {
+      "id": "E30",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II, Meas.",
+      "quote": "DC input impedance [Ω] | 58"
+    },
+    {
+      "id": "E31",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II, Model",
+      "quote": "TIA bandwidth without PD [GHz] | 27.2"
+    },
+    {
+      "id": "E32",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II, Meas.",
+      "quote": "TIA bandwidth without PD [GHz] | 22.6"
+    },
+    {
+      "id": "E33",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II, Model",
+      "quote": "TIA bandwidth with PD [GHz] | —"
+    },
+    {
+      "id": "E34",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II, Meas.",
+      "quote": "TIA bandwidth with PD [GHz] | 13.4"
+    },
+    {
+      "id": "E35",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II, Model",
+      "quote": "Power @ 1V [mW] | 2.0"
+    },
+    {
+      "id": "E36",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II, Meas.",
+      "quote": "Power @ 1V [mW] | 2.2"
+    },
+    {
+      "id": "E37",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II, Model",
+      "quote": "Input-referred noise @ 3GHz [pA/√Hz] | 27"
+    },
+    {
+      "id": "E38",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II, Meas.",
+      "quote": "Input-referred noise @ 3GHz [pA/√Hz] | 28"
+    },
+    {
+      "id": "E39",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II, Model",
+      "quote": "Sensitivity @ 20GHz [dBm] | —"
+    },
+    {
+      "id": "E40",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II, Meas.",
+      "quote": "Sensitivity @ 20GHz [dBm] | <−8.0"
+    },
+    {
+      "id": "E41",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II, Model",
+      "quote": "Total circuit area [mm²] | —"
+    },
+    {
+      "id": "E42",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II, Meas.",
+      "quote": "Total circuit area [mm²] | 0.01"
+    },
+    {
+      "id": "E07",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Fig. 8 caption",
+      "quote": "The measurement shows a maximum group delay ripple of ±20 ps up to 25 GHz."
+    },
+    {
+      "id": "E08",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "The circuit occupies a chip area of 140 µm × 70 µm, and is therefore compatible with the 250-µm pitch typically found in optical receiver arrays."
+    },
+    {
+      "id": "E09",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV-C",
+      "quote": "The peaking inductors have been implemented separately on a test structure in order to verify the field-solver simulation."
+    },
+    {
+      "id": "E16",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV-C",
+      "quote": "Measurements of the inductor reveal a series inductance of 2.2 nH and a series resistance of 75 Ω versus a simulated inductance of 2.7 nH and a simulated series resistance of 73 Ω by the field solver."
+    },
+    {
+      "id": "E10",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Fig. 10 printed legend",
+      "quote": "Simulation: γ = 4/3, δ = 4"
+    },
+    {
+      "id": "E43",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. IV-D",
+      "quote": "The dashed line is computed with noise-coefficient values of γ = 3/4 and δ = 4."
+    },
+    {
+      "id": "E44",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. IV-D",
+      "quote": "In this design, the TIA has mainly been optimized for gain, bandwidth, and low power consumption."
+    },
+    {
+      "id": "E45",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. IV-D",
+      "quote": "The noise performance has been found to be sufficient for the target application, assuming a worst case value for γ = 2 [16]."
+    },
+    {
+      "id": "E46",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. IV-D",
+      "quote": "The short-channel values for the noise coefficients γ and δ were not available when the design was done."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "test conditions: temperature",
+      "reason": "not_stated",
+      "note": "No temperature or individual process-corner names; generic all-corner claim retained."
+    },
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "No temperature or individual process-corner names; generic all-corner claim retained."
+    },
+    {
+      "field": "design variables: load_resistors",
+      "reason": "not_stated",
+      "note": "No numerical load resistor or Vbias values found."
+    },
+    {
+      "field": "design variables: bias_voltage",
+      "reason": "not_stated",
+      "note": "No numerical load resistor or Vbias values found."
+    },
+    {
+      "field": "objectives: sensitivity.direct_measurement",
+      "reason": "unsupported",
+      "note": "Sensitivity is calculated from noise and assumed responsivity despite Table II column placement."
+    },
+    {
+      "field": "objectives: frequency_curves",
+      "reason": "only_in_plot",
+      "note": "No numerical samples estimated from Figs. 5–7,10–12 beyond printed summary/prose."
+    },
+    {
+      "field": "test conditions: channel-noise coefficient γ",
+      "reason": "ambiguous",
+      "note": "Fig.10 givesγ=4/3 and adjacent prose givesγ=3/4, withδ=4 in both (E10,E43). The authors state the short-channel coefficients were unavailable during design (E46). Annotation decision: keep both printed readings and leave the actual model coefficient unassigned; no correction to the curve or measured noise is inferred."
+    },
+    {
+      "field": "design variables: real part of y1",
+      "reason": "not_stated",
+      "note": "No numerical value stated in the reviewed source; original description retained in S6."
+    },
+    {
+      "field": "design variables: real part of y2",
+      "reason": "not_stated",
+      "note": "No numerical value stated in the reviewed source; original description retained in S6."
+    },
+    {
+      "field": "design variables: real part of y3",
+      "reason": "not_stated",
+      "note": "No numerical value stated in the reviewed source; original description retained in S6."
+    },
+    {
+      "field": "objectives: adopted numeric input noise target",
+      "reason": "not_stated",
+      "note": "Annotation decision: SectionII provides a conditional13-pA/√Hz link-budget limit; explicit adoption as the implemented TIA numerical target is not established. Keep it in Section6 with E04/E15 and E44, E45. Section3 retains the clearly stated optimization goals."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/1302265.pdf",
+    "annotator": "AI-assisted reference extraction / 2026-11-24; First Pass completion and review checkboxes confirmed by user / 2026-11-27",
+    "verification": {
+      "Manual extraction completed": false,
+      "Values, units and classification checked": false,
+      "Evidence and missing information checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "unparsed_value",
+        "blocking": false,
+        "message": "value '±20' is not a single number; kept in raw",
+        "trace": {
+          "section": 7,
+          "row": 7,
+          "page": 4,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "group delay variation",
+          "printed_value": "±20",
+          "metric_match": "group delay variation"
+        }
+      },
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'CMOS' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 0,
+          "page": 2,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "process",
+          "printed_value": "CMOS"
+        }
+      }
+    ],
+    "features": [
+      "inequality",
+      "long_worksheet",
+      "qualitative",
+      "single_design",
+      "text_value",
+      "unparsed_value"
+    ],
+    "corrections": []
+  }
+}

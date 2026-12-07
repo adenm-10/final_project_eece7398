@@ -1,0 +1,302 @@
+{
+  "source": {
+    "paper_id": "1158795",
+    "title": "A Low-Voltage Low-Power Voltage Reference Based on Subthreshold MOSFETs",
+    "doi": "10.1109/JSSC.2002.806266",
+    "year": 2003
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "voltage_reference",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 1",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "temperature coefficient",
+      "metric_id": "temperature_coefficient",
+      "operator": "=",
+      "value": 119.0,
+      "approximate": false,
+      "tolerance": 35.7,
+      "unit": "ppm/°C",
+      "raw": "119± 35.7 ppm/°C",
+      "conditions": null,
+      "origin": null,
+      "status": "stated",
+      "evidence_ids": [
+        "e8"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 1.2e-06,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "1.2-µm",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "technology",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "main",
+      "name": "MP1",
+      "kind": "transistor_W_L",
+      "component_ref": "MP1",
+      "value": {
+        "W": 3e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "30/4",
+      "status": "stated",
+      "evidence_ids": [
+        "e9"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "MP2",
+      "kind": "transistor_W_L",
+      "component_ref": "MP2",
+      "value": {
+        "W": 4.5e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "45/4",
+      "status": "stated",
+      "evidence_ids": [
+        "e10"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "MP5",
+      "kind": "transistor_W_L",
+      "component_ref": "MP5",
+      "value": {
+        "W": 4e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "40/4",
+      "status": "stated",
+      "evidence_ids": [
+        "e11"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "MP6",
+      "kind": "transistor_W_L",
+      "component_ref": "MP6",
+      "value": {
+        "W": 4e-06,
+        "L": 1e-05
+      },
+      "unit": "m",
+      "raw": "4/10",
+      "status": "stated",
+      "evidence_ids": [
+        "e12"
+      ]
+    },
+    {
+      "variant": "main",
+      "name": "MP7",
+      "kind": "transistor_W_L",
+      "component_ref": "MP7",
+      "value": {
+        "W": 2e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "20/4",
+      "status": "stated",
+      "evidence_ids": [
+        "e13"
+      ]
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": null,
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The circuit, designed with a standard 1.2-µ m CMOS technology, exhibits an average voltage of about 295 mV with an average temperature coefficient of 119 ppm ° / C in the range [ −25� +125] °C."
+    },
+    {
+      "id": "e2",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "The VR was implemented in 1.2- µm standard CMOS tech- nology supplied by STMicroelectronics, whose process main parameters were VT� = 0·�� V, VTp = −1·0� V, �� = �0 µA/V2 , and �p = 2� ."
+    },
+    {
+      "id": "e3",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. I",
+      "quote": "The simulation was done in a 0.35-µ m CMOS tech- nology which exhibits VT� = ��0 mV and �� = 1�� for nMOS transistors."
+    },
+    {
+      "id": "e8",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. V",
+      "quote": "Measurements carried out on ten prototypes reported an output voltage of 295.3 ± 10.8 mV with a temperature coefficient of 119± 35.7 ppm/° C in the range [−2�, +12�] °C, which demonstrates that a gate–source voltage can be used in voltage references instead of the classic solutions based on the base–emitter voltage."
+    },
+    {
+      "id": "e9",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE II",
+      "quote": " | MP1 | 30/4"
+    },
+    {
+      "id": "e10",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE II",
+      "quote": " | MP2 | 45/4"
+    },
+    {
+      "id": "e11",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE II",
+      "quote": " | MP5 | 40/4"
+    },
+    {
+      "id": "e12",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE II",
+      "quote": " | MP6 | 4/10"
+    },
+    {
+      "id": "e13",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE II",
+      "quote": " | MP7 | 20/4"
+    },
+    {
+      "id": "e0",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 1 caption",
+      "quote": "Fig. 1."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "constraints.vdd",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.power",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.reference_voltage",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.line_regulation|supply_dependence",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.psrr",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.output_noise",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

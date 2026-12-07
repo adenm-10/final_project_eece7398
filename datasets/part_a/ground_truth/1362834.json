@@ -1,0 +1,2837 @@
+{
+  "source": {
+    "paper_id": "1362834",
+    "title": "An Ultrawideband CMOS Low-Noise Amplifier for 3.1–10.6-GHz Wireless Receivers",
+    "doi": "10.1109/JSSC.2004.836338",
+    "year": 2004
+  },
+  "designs": [
+    {
+      "variant": "STD",
+      "role": "proposed",
+      "description": "standard-device LNA",
+      "circuit_type": "lna",
+      "function": "UWB receiver front-end, intended 3.1–10.6-GHz band and 50-Ω antenna matching.",
+      "topology_ref": {
+        "value": "Inductively degenerated common-source cascode, with a three-section Chebyshev reactive input matching network and shunt-peaked load.",
+        "structures": "M1 input; M2 cascode; M3 source-follower measurement buffer. L1/C1/L2/C2 matching; Lg gate, Ls source, Cp gate-source; LL/RL load. TW changes M1 bulk connection using triple well and 1-kΩ isolation.",
+        "figure": "Fig. 3",
+        "evidence_ids": [
+          "E02",
+          "E03",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E19",
+          "E20",
+          "E21",
+          "E52",
+          "E53"
+        ]
+      }
+    },
+    {
+      "variant": "TW",
+      "role": "proposed",
+      "description": "triple-well-device LNA with M1 bulk tied to source and well isolation. Both designed and fabricated; shared design parameters are stated in Sec. IV, not inferred from prior work",
+      "circuit_type": "lna",
+      "function": "UWB receiver front-end, intended 3.1–10.6-GHz band and 50-Ω antenna matching.",
+      "topology_ref": {
+        "value": "Inductively degenerated common-source cascode, with a three-section Chebyshev reactive input matching network and shunt-peaked load.",
+        "structures": "M1 input; M2 cascode; M3 source-follower measurement buffer. L1/C1/L2/C2 matching; Lg gate, Ls source, Cp gate-source; LL/RL load. TW changes M1 bulk connection using triple well and 1-kΩ isolation.",
+        "figure": "Fig. 3",
+        "evidence_ids": [
+          "E02",
+          "E03",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E19",
+          "E20",
+          "E21",
+          "E52",
+          "E53"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "all",
+      "metric": "S11",
+      "metric_id": "s11",
+      "operator": "<=",
+      "value": -10.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "< -10 dB",
+      "conditions": "source metric: Target input reflection coefficient",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "S11",
+        "printed_value": "< -10",
+        "metric_match": "s11"
+      }
+    },
+    {
+      "variant": "all",
+      "metric": "input matching band (not in list)",
+      "metric_id": null,
+      "operator": "range",
+      "value": {
+        "min": 3100000000.0,
+        "max": 10600000000.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "3.1–10.6 GHz",
+      "conditions": "source metric: Input matching design band",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E03",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 1,
+        "page": 1,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "input matching band (not in list)",
+        "printed_value": "3.1–10.6",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'input matching band (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "gain variation (not in list)",
+      "metric_id": null,
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Flat gain, good linearity, minimum possible NF and low power; optimize in-band average NF",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E03",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "gain variation (not in list)",
+        "printed_value": "minimize",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'gain variation (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "linearity (not in list)",
+      "metric_id": null,
+      "operator": "maximize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "maximize",
+      "conditions": "Qualitative target; Flat gain, good linearity, minimum possible NF and low power; optimize in-band average NF",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E03",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "linearity (not in list)",
+        "printed_value": "maximize",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'linearity (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "noise figure",
+      "metric_id": "noise_figure",
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Flat gain, good linearity, minimum possible NF and low power; optimize in-band average NF",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E03",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 4,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "noise figure",
+        "printed_value": "minimize",
+        "metric_match": "noise figure"
+      }
+    },
+    {
+      "variant": "all",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Flat gain, good linearity, minimum possible NF and low power; optimize in-band average NF",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E03",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 5,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "power",
+        "printed_value": "minimize",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "STD",
+      "metric": "power gain",
+      "metric_id": "power_gain",
+      "operator": "=",
+      "value": 9.3,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "9.3 dB",
+      "conditions": "S21/power gain, measurement buffer present; source metric: STD max power gain",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E06",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "STD power gain",
+        "printed_value": "9.3",
+        "metric_match": "power gain"
+      }
+    },
+    {
+      "variant": "TW",
+      "metric": "power gain",
+      "metric_id": "power_gain",
+      "operator": "=",
+      "value": 10.4,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "10.4 dB",
+      "conditions": "S21/power gain, measurement buffer present; source metric: TW max power gain",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E06",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "TW power gain",
+        "printed_value": "10.4",
+        "metric_match": "power gain"
+      }
+    },
+    {
+      "variant": "STD",
+      "metric": "3-dB bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "range",
+      "value": {
+        "min": 2300000000.0,
+        "max": 9200000000.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "2.3 to 9.2 GHz",
+      "conditions": "Do not replace with intended 3.1–10.6-GHz matching band; source metric: STD −3-dB band",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E06",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "STD 3-dB bandwidth",
+        "printed_value": "2.3 to 9.2",
+        "metric_match": "3-db bandwidth"
+      }
+    },
+    {
+      "variant": "TW",
+      "metric": "3-dB bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "range",
+      "value": {
+        "min": 2400000000.0,
+        "max": 9500000000.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "2.4 to 9.5 GHz",
+      "conditions": "Do not replace with intended 3.1–10.6-GHz matching band; source metric: TW −3-dB band",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60",
+        "E06",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 3,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "TW 3-dB bandwidth",
+        "printed_value": "2.4 to 9.5",
+        "metric_match": "3-db bandwidth"
+      }
+    },
+    {
+      "variant": "STD",
+      "metric": "S11",
+      "metric_id": "s11",
+      "operator": "<=",
+      "value": -9.9,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "<-9.9 dB",
+      "conditions": "2.6–11.7 GHz; source metric: STD input match S11",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 4,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "STD S11",
+        "printed_value": "<-9.9",
+        "metric_match": "s11"
+      }
+    },
+    {
+      "variant": "TW",
+      "metric": "S11",
+      "metric_id": "s11",
+      "operator": "<=",
+      "value": -9.4,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "<-9.4 dB",
+      "conditions": "2.6–11.5 GHz; source metric: TW input match S11",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 5,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "TW S11",
+        "printed_value": "<-9.4",
+        "metric_match": "s11"
+      }
+    },
+    {
+      "variant": "STD",
+      "metric": "minimum noise figure",
+      "metric_id": "noise_figure_min",
+      "operator": "=",
+      "value": 4.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "4.0 dB",
+      "conditions": "Minimum spot NF; source metric: STD minimum NF",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E06",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 6,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "STD minimum noise figure",
+        "printed_value": "4.0",
+        "metric_match": "minimum noise figure"
+      }
+    },
+    {
+      "variant": "TW",
+      "metric": "minimum noise figure",
+      "metric_id": "noise_figure_min",
+      "operator": "=",
+      "value": 4.2,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "4.2 dB",
+      "conditions": "Minimum spot NF; source metric: TW minimum NF",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E06",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 7,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "TW minimum noise figure",
+        "printed_value": "4.2",
+        "metric_match": "minimum noise figure"
+      }
+    },
+    {
+      "variant": "STD",
+      "metric": "average NF (not in list)",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 5.2,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "5.2 dB",
+      "conditions": "In-band average, distinct from minimum; source metric: STD average NF",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 8,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "STD average NF (not in list)",
+        "printed_value": "5.2",
+        "metric_match": "nf"
+      }
+    },
+    {
+      "variant": "TW",
+      "metric": "average NF (not in list)",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 5.3,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "5.3 dB",
+      "conditions": "In-band average, distinct from minimum; source metric: TW average NF",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 9,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "TW average NF (not in list)",
+        "printed_value": "5.3",
+        "metric_match": "nf"
+      }
+    },
+    {
+      "variant": "STD",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": "=",
+      "value": -6.7,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "-6.7 dBm",
+      "conditions": "6 GHz, 1-MHz tone spacing; Table II",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E06",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 10,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "STD IIP3",
+        "printed_value": "-6.7",
+        "metric_match": "iip3"
+      }
+    },
+    {
+      "variant": "TW",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": "=",
+      "value": -8.8,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "-8.8 dBm",
+      "conditions": "6 GHz, 1-MHz tone spacing; Table II",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E06",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 11,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "TW IIP3",
+        "printed_value": "-8.8",
+        "metric_match": "iip3"
+      }
+    },
+    {
+      "variant": "STD",
+      "metric": "input 1-dB compression point",
+      "metric_id": "p1db_in",
+      "operator": "=",
+      "value": -15.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "-15 dBm",
+      "conditions": "6 GHz; Table II; source metric: STD input 1-dB compression",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 12,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "STD input 1-dB compression point",
+        "printed_value": "-15",
+        "metric_match": "input 1-db compression point"
+      }
+    },
+    {
+      "variant": "TW",
+      "metric": "input 1-dB compression point",
+      "metric_id": "p1db_in",
+      "operator": "=",
+      "value": -18.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "-18 dBm",
+      "conditions": "6 GHz; Table II; source metric: TW input 1-dB compression",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 13,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "TW input 1-dB compression point",
+        "printed_value": "-18",
+        "metric_match": "input 1-db compression point"
+      }
+    },
+    {
+      "variant": "STD",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": ">=",
+      "value": -8.2,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": ">-8.2 dBm",
+      "conditions": "4–8 GHz; prose bound; source metric: STD IIP3 lower bound",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 14,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "STD IIP3",
+        "printed_value": ">-8.2",
+        "metric_match": "iip3"
+      }
+    },
+    {
+      "variant": "TW",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": ">=",
+      "value": -10.8,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": ">-10.8 dBm",
+      "conditions": "4–8 GHz; prose bound; source metric: TW IIP3 lower bound",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 15,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "TW IIP3",
+        "printed_value": ">-10.8",
+        "metric_match": "iip3"
+      }
+    },
+    {
+      "variant": "STD",
+      "metric": "IIP2",
+      "metric_id": "iip2",
+      "operator": ">=",
+      "value": -3.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": ">-3 dBm",
+      "conditions": "4–8 GHz; prose bound; source metric: STD IIP2 lower bound",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 16,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "STD IIP2",
+        "printed_value": ">-3",
+        "metric_match": "iip2"
+      }
+    },
+    {
+      "variant": "TW",
+      "metric": "IIP2",
+      "metric_id": "iip2",
+      "operator": ">=",
+      "value": -10.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": ">-10 dBm",
+      "conditions": "4–8 GHz; prose bound; source metric: TW IIP2 lower bound",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 17,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "TW IIP2",
+        "printed_value": ">-10",
+        "metric_match": "iip2"
+      }
+    },
+    {
+      "variant": "STD",
+      "metric": "reverse isolation",
+      "metric_id": "reverse_isolation",
+      "operator": "<=",
+      "value": -43.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "<-43 dB",
+      "conditions": "S12; Sec. V / Fig. 16 discussion",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 18,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "STD reverse isolation",
+        "printed_value": "<-43",
+        "metric_match": "reverse isolation"
+      }
+    },
+    {
+      "variant": "TW",
+      "metric": "reverse isolation",
+      "metric_id": "reverse_isolation",
+      "operator": "<=",
+      "value": -35.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "<-35 dB",
+      "conditions": "S12; Sec. V / Fig. 16 discussion",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E54",
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59",
+        "E60"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 19,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "TW reverse isolation",
+        "printed_value": "<-35",
+        "metric_match": "reverse isolation"
+      }
+    },
+    {
+      "variant": "all",
+      "metric": "group delay",
+      "metric_id": "group_delay",
+      "operator": "=",
+      "value": 2e-10,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "s",
+      "raw": "200 ps",
+      "conditions": "both STD and TW; frequency = 3 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E10"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 20,
+        "page": 5,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "group delay",
+        "printed_value": "200",
+        "metric_match": "group delay"
+      }
+    },
+    {
+      "variant": "all",
+      "metric": "group delay",
+      "metric_id": "group_delay",
+      "operator": "=",
+      "value": 1.3e-10,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "s",
+      "raw": "130 ps",
+      "conditions": "both STD and TW; frequency = 4 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E10"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 21,
+        "page": 5,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "group delay",
+        "printed_value": "130",
+        "metric_match": "group delay"
+      }
+    },
+    {
+      "variant": "all",
+      "metric": "group delay",
+      "metric_id": "group_delay",
+      "operator": "=",
+      "value": 1.2e-10,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "s",
+      "raw": "120 ps",
+      "conditions": "both STD and TW; frequency range = 4 to 11 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E10"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 22,
+        "page": 5,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "group delay",
+        "printed_value": "120",
+        "metric_match": "group delay"
+      }
+    },
+    {
+      "variant": "all",
+      "metric": "group delay variation",
+      "metric_id": "group_delay_variation",
+      "operator": "=",
+      "value": 1e-11,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "s",
+      "raw": "10 ps",
+      "conditions": "both STD and TW; frequency range = 4 to 11 GHz; ripple",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E10"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 23,
+        "page": 5,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "group delay variation",
+        "printed_value": "10",
+        "metric_match": "group delay variation"
+      }
+    },
+    {
+      "variant": "STD",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.009,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "9 mW",
+      "conditions": "1.8-V supply; measurement buffer separately biased 5 mA; source metric: STD core power",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E06",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 24,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "STD power",
+        "printed_value": "9",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "TW",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.009,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "9 mW",
+      "conditions": "1.8-V supply; measurement buffer separately biased 5 mA; source metric: TW core power",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E06",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 25,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "TW power",
+        "printed_value": "9",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "STD",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 1.1e-06,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "1.1 mm²",
+      "conditions": "Includes pads; Fig.11 shows STD. No separate TW area stated.; fabricated layout; no area calculated",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E08",
+        "E23",
+        "E24"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 26,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "STD area",
+        "printed_value": "1.1",
+        "metric_match": "area"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "all",
+      "parameter": "process",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E03",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "process",
+        "printed_value": "CMOS"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'CMOS' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "all",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 1.8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.18 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E03",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "0.18"
+      }
+    },
+    {
+      "variant": "all",
+      "parameter": "supply voltage",
+      "operator": "=",
+      "value": 1.8,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "1.8 V",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "supply voltage",
+        "printed_value": "1.8"
+      }
+    },
+    {
+      "variant": "all",
+      "parameter": "source impedance",
+      "operator": "=",
+      "value": 50.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Ω",
+      "raw": "50 Ω",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E02",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "source impedance",
+        "printed_value": "50"
+      }
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "all",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M1",
+      "value": {
+        "W": 0.00024,
+        "L": 1.8e-07
+      },
+      "unit": "m",
+      "raw": "240/0.18 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "240/0.18"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M2",
+      "value": {
+        "W": 6e-05,
+        "L": 1.8e-07
+      },
+      "unit": "m",
+      "raw": "60/0.18 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "60/0.18"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "inductance",
+      "kind": "inductance",
+      "component_ref": "Lg",
+      "value": 1.4e-09,
+      "unit": "H",
+      "raw": "1.4 nH",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "inductance",
+        "printed_value": "1.4"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "inductance",
+      "kind": "inductance",
+      "component_ref": "Ls",
+      "value": 6.8e-10,
+      "unit": "H",
+      "raw": "680 pH",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 3,
+        "page": 3,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "inductance",
+        "printed_value": "680"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "Cp",
+      "value": 1e-13,
+      "unit": "F",
+      "raw": "100 fF",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 4,
+        "page": 3,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "capacitance",
+        "printed_value": "100"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "inductance",
+      "kind": "inductance",
+      "component_ref": "LL",
+      "value": 2.6e-09,
+      "unit": "H",
+      "raw": "2.6 nH",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 5,
+        "page": 3,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "inductance",
+        "printed_value": "2.6"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "resistance",
+      "kind": "resistance",
+      "component_ref": "RL",
+      "value": 90.0,
+      "unit": "Ω",
+      "raw": "90 Ω",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 6,
+        "page": 3,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "resistance",
+        "printed_value": "90"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "bias current",
+      "kind": "bias_current",
+      "component_ref": "M3",
+      "value": 0.005,
+      "unit": "A",
+      "raw": "5 mA",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 7,
+        "page": 3,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "bias current",
+        "printed_value": "5"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "transistor width",
+      "kind": "other",
+      "component_ref": "M3",
+      "value": 6e-05,
+      "unit": "m",
+      "raw": "60 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 8,
+        "page": 3,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "transistor width",
+        "printed_value": "60"
+      }
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": null,
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [
+      "noise"
+    ],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Source Type: Both: measured prototypes and frequency/noise simulations; electrical summary values below are measured. Reported die area is a fabrication metric.",
+        "evidence_ids": [
+          "E04",
+          "E54",
+          "E55",
+          "E56",
+          "E57",
+          "E58",
+          "E59",
+          "E60",
+          "E06",
+          "E32",
+          "E33",
+          "E34",
+          "E35",
+          "E36",
+          "E37",
+          "E38",
+          "E39",
+          "E40",
+          "E41",
+          "E42",
+          "E43",
+          "E44",
+          "E45",
+          "E46",
+          "E47"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Temperature: Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Process Corner: Not stated; six parts per variant measured, not named process corners.",
+        "evidence_ids": [
+          "E04",
+          "E54",
+          "E55",
+          "E56",
+          "E57",
+          "E58",
+          "E59",
+          "E60"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Analysis Type: S-parameters, gain, group delay, noise figure and two-tone intermodulation/compression.",
+        "evidence_ids": [
+          "E04",
+          "E54",
+          "E55",
+          "E56",
+          "E57",
+          "E58",
+          "E59",
+          "E60",
+          "E06",
+          "E32",
+          "E33",
+          "E34",
+          "E35",
+          "E36",
+          "E37",
+          "E38",
+          "E39",
+          "E40",
+          "E41",
+          "E42",
+          "E43",
+          "E44",
+          "E45",
+          "E46",
+          "E47"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Other Conditions: On-wafer; six STD and six TW parts for S-parameters, maximum spread <1 dB. Output source follower drives external 50 Ω measurement load. IIP3/ICP summary at 6 GHz, tone spacing 1 MHz. Core power excludes measurement buffer.",
+        "evidence_ids": [
+          "E03",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E19",
+          "E20",
+          "E21",
+          "E06",
+          "E32",
+          "E33",
+          "E34",
+          "E35",
+          "E36",
+          "E37",
+          "E38",
+          "E39",
+          "E40",
+          "E41",
+          "E42",
+          "E43",
+          "E44",
+          "E45",
+          "E46",
+          "E47"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Additional topology references: Fig. 3 simplified whole LNA, p.2; Fig. 4 input network and Fig. 5 bulk alternatives, p.3; Fig. 7 triple-well isolation, p.4.",
+        "evidence_ids": [
+          "E02",
+          "E52",
+          "E53"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Core bias-current budget: M1/M2 core; 5; mA",
+        "evidence_ids": [
+          "E03",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E19",
+          "E20",
+          "E21"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Buffer current-source dimensions: Two mirror transistors; W = 100; L = 0.36; µm",
+        "evidence_ids": [
+          "E03",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E19",
+          "E20",
+          "E21"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "TW well isolation resistor: Fig. 7 n-well isolation; 1; kΩ",
+        "evidence_ids": [
+          "E02",
+          "E52",
+          "E53"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Gate-inductor measured inductance: Lg; separate test structure; 1.5; nH",
+        "evidence_ids": [
+          "E07",
+          "E22"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Load-inductor measured inductance: LL; separate test structure; 2.8; nH",
+        "evidence_ids": [
+          "E07",
+          "E22"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "E02",
+      "E03",
+      "E04",
+      "E06",
+      "E07",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E32",
+      "E33",
+      "E34",
+      "E35",
+      "E36",
+      "E37",
+      "E38",
+      "E39",
+      "E40",
+      "E41",
+      "E42",
+      "E43",
+      "E44",
+      "E45",
+      "E46",
+      "E47",
+      "E52",
+      "E53",
+      "E54",
+      "E55",
+      "E56",
+      "E57",
+      "E58",
+      "E59",
+      "E60"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "In this context, it is clear that, regardless of what the future standard will be, a wideband LNA operating over the entire 7.5-GHz band of operation is required."
+    },
+    {
+      "id": "E48",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "Such an amplifier must feature wideband input matching to a 50-Ω antenna for noise optimization and filtering of out-of-band interferers."
+    },
+    {
+      "id": "E49",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "Moreover, it must show flat gain over the entire bandwidth, good linearity, minimum possible noise figure (NF) and low power consumption."
+    },
+    {
+      "id": "E50",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "This paper focuses on the design and implementation of a low-noise amplifier (LNA) in a 0.18-µm CMOS technology for the receiver path of a UWB system."
+    },
+    {
+      "id": "E51",
+      "page": 5,
+      "pages": [
+        5,
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "The components of the actual filter are obtained by denormalization, setting the appropriate bandwidth (3.1–10.6 GHz) and center frequency (5.7 GHz)."
+    },
+    {
+      "id": "E02",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "The source-follower buffer M3 is intended for measurement purposes, namely to drive an external 50-Ω load."
+    },
+    {
+      "id": "E52",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "We make use of a 1-kΩ isolation resistor."
+    },
+    {
+      "id": "E53",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 caption",
+      "quote": "Simplified schematic of a wideband LNA."
+    },
+    {
+      "id": "E03",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "Given a target input reflection coefficient smaller than −10 dB in-band, (2) yields a ripple ρp < 0.46 dB."
+    },
+    {
+      "id": "E11",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "The width of M1 (240 µm) is optimized for noise."
+    },
+    {
+      "id": "E12",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "For a given current budget (5 mA), it is sized so that the contributions of thermal and induced gate noise are balanced."
+    },
+    {
+      "id": "E13",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "Simulation helps in choosing the final values of the components: Lg = 1.4 nH, Ls = 680 pH, and Cp = 100 fF."
+    },
+    {
+      "id": "E14",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "The selected value for the width of M2 is 60 µm."
+    },
+    {
+      "id": "E15",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "Both M1 and M2 are minimum length devices (0.18 µm)."
+    },
+    {
+      "id": "E16",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "The values for the components of the load are: LL = 2.6 nH, and RL = 90 Ω."
+    },
+    {
+      "id": "E17",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "Using a power supply Vdd = 1.8 V, the core power consumption is 9 mW."
+    },
+    {
+      "id": "E18",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "The bias current for M3 is selected to be 5 mA, and the width of M3 is 60 µm."
+    },
+    {
+      "id": "E19",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "The transistors used to implement the current source are 100 µm wide."
+    },
+    {
+      "id": "E20",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "They feature a nonminimum length (0.36 µm) for higher output impedance."
+    },
+    {
+      "id": "E21",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "The design has been carried out in two versions: one makes use of standard devices (STD LNA), while the other makes use of triple-well devices (TW LNA)."
+    },
+    {
+      "id": "E04",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The maximum power gain is 9.3 and 10.4 dB for the STD and TW transistors, respectively."
+    },
+    {
+      "id": "E54",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The −3-dB bandwidth is 2.3–9.2 GHz for the STD LNA, while the application of the triple-well brings it to 2.4–9.5 GHz."
+    },
+    {
+      "id": "E55",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "Group delay decreases from 200 to 130 ps for frequencies increasing from 3 to 4 GHz, while it flattens to 120 ps with a 10-ps ripple in the 4–11-GHz range for both amplifiers."
+    },
+    {
+      "id": "E56",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "S11 is lower than −9.9 dB between 2.6–11.7 GHz for the STD LNA, and lower than −9.4 dB between 2.6–11.5 GHz for the TW LNA."
+    },
+    {
+      "id": "E57",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "For the STD LNA, S12 < −43 dB, demonstrating the effectiveness of the cascode configuration."
+    },
+    {
+      "id": "E58",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "In the case of the LNA employing triple-well devices, the connection of the drain– bulk parasitic capacitances between drain and source terminals introduces a feedforward path that brings the input–output isolation to be S12 < −35 dB."
+    },
+    {
+      "id": "E59",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The S-parameters were measured on six different parts for both the STD and the TW LNA."
+    },
+    {
+      "id": "E60",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The maximum observed spread of the parameters is less than 1 dB."
+    },
+    {
+      "id": "E05",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "The minimum NF is as low as 4.0 dB (STD) and 4.2 dB (TW)."
+    },
+    {
+      "id": "E27",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. V",
+      "quote": "The average NF is 5.2 dB (STD) and 5.3 dB (TW)."
+    },
+    {
+      "id": "E28",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. V",
+      "quote": "The test is performed at 6 GHz."
+    },
+    {
+      "id": "E29",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. V",
+      "quote": "Tone spacing is 1 MHz."
+    },
+    {
+      "id": "E30",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. V",
+      "quote": "In the 4–8-GHz range, IIP3 is higher than −8.2 dBm (STD) and −10.8 dBm (TW)."
+    },
+    {
+      "id": "E31",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. V",
+      "quote": "In the 4–8-GHz range, IIP2 is higher than −3 dBm (STD) and −10 dBm (TW)."
+    },
+    {
+      "id": "E06",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "STD LNA Tech. | 0.18 µm CMOS"
+    },
+    {
+      "id": "E32",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "STD LNA S11 [dB] | < −9.9"
+    },
+    {
+      "id": "E33",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "STD LNA Gmax [dB] | 9.3"
+    },
+    {
+      "id": "E34",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "STD LNA B [GHz] | 2.3–9.2"
+    },
+    {
+      "id": "E35",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "STD LNA NFmin [dB] | 4.0"
+    },
+    {
+      "id": "E36",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "STD LNA IIP3 [dBm] | −6.7*"
+    },
+    {
+      "id": "E37",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "STD LNA ICP [dBm] | −15*"
+    },
+    {
+      "id": "E38",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "STD LNA Pdiss [mW] | 9"
+    },
+    {
+      "id": "E39",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "TW LNA Tech. | 0.18 µm CMOS"
+    },
+    {
+      "id": "E40",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "TW LNA S11 [dB] | < −9.4"
+    },
+    {
+      "id": "E41",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "TW LNA Gmax [dB] | 10.4"
+    },
+    {
+      "id": "E42",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "TW LNA B [GHz] | 2.4–9.5"
+    },
+    {
+      "id": "E43",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "TW LNA NFmin [dB] | 4.2"
+    },
+    {
+      "id": "E44",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "TW LNA IIP3 [dBm] | −8.8*"
+    },
+    {
+      "id": "E45",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "TW LNA ICP [dBm] | −18*"
+    },
+    {
+      "id": "E46",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "TW LNA Pdiss [mW] | 9"
+    },
+    {
+      "id": "E47",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "* | at 6 GHz"
+    },
+    {
+      "id": "E07",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "The measured inductance value and self-resonance frequency are 1.5 nH and 23 GHz for Lg and 2.8 nH and 17 GHz for LL, respectively."
+    },
+    {
+      "id": "E22",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "Inductor parameter spread over six measured parts is negligible."
+    },
+    {
+      "id": "E08",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "A microphotograph of the STD LNA is shown in Fig. 11."
+    },
+    {
+      "id": "E23",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The layout is very similar in the two versions with the exception of the active devices."
+    },
+    {
+      "id": "E24",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "Die area including the pads is 1.1 mm²."
+    },
+    {
+      "id": "E09",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. V",
+      "quote": "However, the BSIM3 model does not include this noise source [19]."
+    },
+    {
+      "id": "E25",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. V",
+      "quote": "We included a subcircuit noise model in our simulations to capture the basic impact of the induced gate noise on the design."
+    },
+    {
+      "id": "E26",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. V",
+      "quote": "The main limitation of the subcircuit model is that the generated noise is uncorrelated with the other noise sources present in the circuit, while induced gate noise is partially correlated to the drain current noise."
+    },
+    {
+      "id": "E10",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "Group delay decreases from 200 to 130 ps for frequencies increasing from 3 to 4 GHz, while it flattens to 120 ps with a 10-ps ripple in the 4–11-GHz range for both amplifiers."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "test conditions: temperature",
+      "reason": "not_stated",
+      "note": "No explicit test temperature or named process corner identified."
+    },
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "No explicit test temperature or named process corner identified."
+    },
+    {
+      "field": "objectives: total_power_including_buffer",
+      "reason": "not_stated",
+      "note": "9 mW is explicitly core power; 5-mA buffer bias is separate. Total not silently calculated."
+    },
+    {
+      "field": "design variables: M3.length",
+      "reason": "not_stated",
+      "note": "M3 width given, but not its length; no unprinted complete bias mirror sizing inferred."
+    },
+    {
+      "field": "design variables: full_mirror_parameters",
+      "reason": "not_stated",
+      "note": "M3 width given, but not its length; no unprinted complete bias mirror sizing inferred."
+    },
+    {
+      "field": "objectives: exact_frequency_samples",
+      "reason": "only_in_plot",
+      "note": "Curves not sampled; prose bounds/summary retained."
+    },
+    {
+      "field": "objectives: simulation.induced_gate_noise_c orrelation",
+      "reason": "unsupported",
+      "note": "E09, E25, E26: the added noise subcircuit omits physical correlation with drain-current noise. It is an approximate simulation model; measured NF entries are retained without correction."
+    },
+    {
+      "field": "design variables: buffer current-source part references",
+      "reason": "not_stated",
+      "note": "Two unnamed mirror transistors have stated dimensions; retain them as context without inventing labels."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/1362834.pdf",
+    "annotator": "AI-assisted reference extraction / 2026-11-24; First Pass completion and review checkboxes confirmed by user / 2026-11-27",
+    "verification": {
+      "Manual extraction completed": false,
+      "Values, units and classification checked": false,
+      "Evidence and missing information checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'input matching band (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 1,
+          "page": 1,
+          "rules": [
+            "shared_row"
+          ],
+          "name_as_written": "input matching band (not in list)",
+          "printed_value": "3.1–10.6",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'gain variation (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 2,
+          "page": 2,
+          "rules": [
+            "shared_row"
+          ],
+          "name_as_written": "gain variation (not in list)",
+          "printed_value": "minimize",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'linearity (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 3,
+          "page": 2,
+          "rules": [
+            "shared_row"
+          ],
+          "name_as_written": "linearity (not in list)",
+          "printed_value": "maximize",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'CMOS' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 0,
+          "page": 2,
+          "rules": [
+            "shared_row"
+          ],
+          "name_as_written": "process",
+          "printed_value": "CMOS"
+        }
+      }
+    ],
+    "features": [
+      "inequality",
+      "long_worksheet",
+      "name_prefix",
+      "no_metric_id",
+      "qualitative",
+      "range",
+      "shared_row",
+      "text_value",
+      "variant_labels",
+      "w_l_value"
+    ],
+    "corrections": []
+  }
+}

@@ -1,0 +1,561 @@
+{
+  "source": {
+    "paper_id": "1501990",
+    "title": "A 24-GHz, +14.5-dBm Fully Integrated Power Amplifier in 0.18-µm CMOS",
+    "doi": "10.1109/JSSC.2005.848143",
+    "year": 2005
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "pa",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 8",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "output power",
+      "metric_id": "output_power",
+      "operator": "=",
+      "value": 14.5,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "+14.5-dBm",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e4"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "chip area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 1.26e-06,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "1.26 mm2",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e7"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "peak drain efficiency",
+      "metric_id": "drain_efficiency",
+      "operator": "=",
+      "value": 11.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "%",
+      "raw": "11%",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e8"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "output-referred 1 dB compression point",
+      "metric_id": "p1db_out",
+      "operator": "=",
+      "value": 11.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "11 dBm",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e9"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "OIP3",
+      "metric_id": "oip3",
+      "operator": "=",
+      "value": 14.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "14dBm",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e10",
+        "e11"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "3-dB bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "range",
+      "value": {
+        "min": 24000000000.0,
+        "max": 24250000000.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "24–24.25 GHz",
+      "conditions": "23.9 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e12"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "peak gain",
+      "metric_id": "power_gain",
+      "operator": "=",
+      "value": -16.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "−16 dB",
+      "conditions": "23.9 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e12"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Peak PAE",
+      "metric_id": "pae",
+      "operator": "=",
+      "value": 6.5,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "%",
+      "raw": "6.5%",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e13"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "=",
+      "value": 3100000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "3.1GHz",
+      "conditions": "3dB",
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e4",
+        "e12",
+        "e14",
+        "e15",
+        "e16"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Gain",
+      "metric_id": "power_gain",
+      "operator": "=",
+      "value": 7.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "7dB",
+      "conditions": "Small-Signal",
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e4",
+        "e6",
+        "e17",
+        "e18"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "S11",
+      "metric_id": "s11",
+      "operator": "=",
+      "value": -6.9,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "-6.9dB",
+      "conditions": "Max.; 24GHz ~ 24.25GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e19"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "S22",
+      "metric_id": "s22",
+      "operator": "=",
+      "value": -16.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "-16dB",
+      "conditions": "Max.; 24GHz ~ 24.25GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e20"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "S12",
+      "metric_id": "reverse_isolation",
+      "operator": "=",
+      "value": -40.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "-40dB",
+      "conditions": "Max.; 1 15GHz ~ 35GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e21"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Current Consumption",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 0.1,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "100mA",
+      "conditions": "2.8V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e22"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 1.8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.18-µm",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "technology",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "vdd",
+      "operator": "=",
+      "value": 2.8,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "2.8-V",
+      "status": "stated",
+      "evidence_ids": [
+        "e4",
+        "e5",
+        "e6"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "both",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "A 24-GHz +14.5-dBm fully integrated power ampli- ﬁer with on-chip 50- input and output matching is demonstrated in 0.18-µ m CMOS."
+    },
+    {
+      "id": "e2",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "At 24 GHz, this is true for the 0.18-µ m CMOS transistors used in this design."
+    },
+    {
+      "id": "e3",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "The PA was fabricated using 0.18- µm CMOS transistors in a process with a substrate resistivity of 10 Ω · cm."
+    },
+    {
+      "id": "e4",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The power ampliﬁer achieves a power gain of 7 dB and a maximum single-ended output power of +14.5-dBm with a 3-dB bandwidth of 3.1 GHz, while drawing 100 mA from a 2.8-V supply."
+    },
+    {
+      "id": "e5",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "Also, as the cascode pair has a higher drain–source breakdown voltage, a 2.8-V supply can be used for 0.18-µ m devices that have a drain–source breakdown voltage of 2.5 V."
+    },
+    {
+      "id": "e6",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "As shown in Fig. 12, at 24 GHz the ampliﬁer has a small- signal gain of 7 dB and can produce + 14.5 dBm of output power, while drawing 100 mA from a 2.8 V supply."
+    },
+    {
+      "id": "e7",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The chip area is 1.26 mm2."
+    },
+    {
+      "id": "e8",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "The cor- responding peak drain efﬁciency is 11%."
+    },
+    {
+      "id": "e9",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "The output-referred 1 dB compression point is 11 dBm."
+    },
+    {
+      "id": "e10",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE II",
+      "quote": "Output 3rd-Order Intercept Point (OIP3) | 14dBm"
+    },
+    {
+      "id": "e11",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "As shown in Fig. 13, the output-referred third-order intercept point (OIP3) is 14 dBm."
+    },
+    {
+      "id": "e12",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. IV",
+      "quote": "The 3-dB band- width is 3.1 GHz from 22.9 to 26 GHz, while the peak gain is at 23.9 GHz and the maximum 11 within the ISM band at 24–24.25 GHz are − 6.9 and −16 dB, respectively."
+    },
+    {
+      "id": "e13",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE II",
+      "quote": "Peak PAE | 6.5%"
+    },
+    {
+      "id": "e14",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE II",
+      "quote": "3dB bandwidth | 3.1GHz"
+    },
+    {
+      "id": "e15",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "The FCC has also opened up 7 GHz of bandwidth from 22 to 29 GHz for vehicular short-range radar applications."
+    },
+    {
+      "id": "e16",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "In this case, there is an average radiated power limit of −41 dBm/MHz which, if used over the entire 7-GHz bandwidth, corresponds to an EIRP of −2.5 dBm."
+    },
+    {
+      "id": "e17",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE II",
+      "quote": "Small-Signal Gain | 7dB"
+    },
+    {
+      "id": "e18",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "By using this PA in a four-element phased-array system (that provides 12 dB of array gain), with antennas that have at least 3 dB gain, an EIRP of +29.5 dBm can be achieved [11]."
+    },
+    {
+      "id": "e19",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE II",
+      "quote": "Max. S11 @ 24GHz ~ 24.25GHz | -6.9dB"
+    },
+    {
+      "id": "e20",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE II",
+      "quote": "Max. S22 @ 24GHz ~ 24.25GHz | -16dB"
+    },
+    {
+      "id": "e21",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE II",
+      "quote": "Max. S12 @1 15GHz ~ 35GHz | -40dB"
+    },
+    {
+      "id": "e22",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE II",
+      "quote": "Current Consumption @ 2.8V | 100mA"
+    },
+    {
+      "id": "e0",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 8 caption",
+      "quote": "Fig. 8."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.power",
+      "reason": "only_in_plot",
+      "note": "shown only in a result plot"
+    }
+  ]
+}

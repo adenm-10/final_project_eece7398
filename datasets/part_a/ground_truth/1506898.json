@@ -1,0 +1,896 @@
+{
+  "source": {
+    "paper_id": "1506898",
+    "title": "A 5-GHz Fully Integrated Full PMOS Low-Phase-Noise LC VCO",
+    "doi": "10.1109/jssc.2005.854601",
+    "year": 2005
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": "Single full-PMOS VCO. Tuning voltage, supply, bias current, and temperature are swept on the same design.",
+      "circuit_type": "vco",
+      "function": "Differential 5-GHz VCO for frequency synthesizers.",
+      "topology_ref": {
+        "value": "Fig. 1: cross-coupled PMOS pair, PMOS tail source bypassed by CE, symmetric center-tapped tank and PMOS varactors.",
+        "structures": null,
+        "figure": "Fig. 1",
+        "evidence_ids": [
+          "E01",
+          "E22",
+          "E23",
+          "E24",
+          "E25"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "phase noise",
+      "metric_id": "phase_noise",
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Minimize phase noise by class-C operation and large resonator swing at low power",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E22",
+        "E23",
+        "E24",
+        "E25"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "phase noise",
+        "printed_value": "minimize",
+        "metric_match": "phase noise"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "tuning range",
+      "metric_id": "tuning_range",
+      "operator": "range",
+      "value": {
+        "min": 5130000000.0,
+        "max": 5680000000.0
+      },
+      "approximate": true,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "~5.13 to 5.68 GHz",
+      "conditions": "Vtune 0–2.7 V, frequency decreases as control increases",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "tuning range",
+        "printed_value": "~5.13 to 5.68",
+        "metric_match": "tuning range"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "supply pushing",
+      "metric_id": "supply_pushing",
+      "operator": "=",
+      "value": 34000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "34 MHz",
+      "conditions": "Vtune 1 V, VDD 2.5–3.3 V; source metric: Supply-induced excursion; Maximum variation; Vtune=1 V; VDD=2.5–3.3 V.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "supply pushing",
+        "printed_value": "34",
+        "metric_match": "supply pushing"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "output variation",
+      "metric_id": "output_variation",
+      "operator": "=",
+      "value": 5.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "%",
+      "raw": "5 %",
+      "conditions": "−40 to +80 °C; source metric: Temperature variation; Worst-case temperature variation; −40 to +80 °C.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "output variation",
+        "printed_value": "5",
+        "metric_match": "output variation"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "phase noise",
+      "metric_id": "phase_noise",
+      "operator": "=",
+      "value": -97.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBc/Hz",
+      "raw": "-97 dBc/Hz",
+      "conditions": "Worst case at 100 kHz / 1 MHz offset, 5.6 GHz carrier; offset = 100 kHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "phase noise",
+        "printed_value": "-97",
+        "metric_match": "phase noise"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "phase noise",
+      "metric_id": "phase_noise",
+      "operator": "=",
+      "value": -117.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBc/Hz",
+      "raw": "-117 dBc/Hz",
+      "conditions": "Worst case at 100 kHz / 1 MHz offset, 5.6 GHz carrier; offset = 1 MHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 4,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "phase noise",
+        "printed_value": "-117",
+        "metric_match": "phase noise"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.0135,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "13.5 mW",
+      "conditions": "VDD 2.7 V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 5,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power",
+        "printed_value": "13.5",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "supply current",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 0.005,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "5 mA",
+      "conditions": "VDD 2.7 V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 6,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "supply current",
+        "printed_value": "5",
+        "metric_match": "supply current"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "oscillation frequency",
+      "metric_id": "oscillation_frequency",
+      "operator": "=",
+      "value": 5400000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "5.4 GHz",
+      "conditions": "Table II nominal frequency; distinct from the 5.6-GHz phase-noise carrier; source metric: Nominal oscillation frequency F0",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 7,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "oscillation frequency",
+        "printed_value": "5.4",
+        "metric_match": "oscillation frequency"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "process",
+      "operator": null,
+      "value": "SiGe BiCMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "SiGe BiCMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "process",
+        "printed_value": "SiGe BiCMOS"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'SiGe BiCMOS' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 3.5e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.35 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "0.35"
+      }
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "measured",
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [
+      "noise"
+    ],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Bench: E4407B spectrum analyzer for frequency. Delay-line phase-noise measurement, battery supply. Fig. 6 bias currents 5, 6, 8 mA.",
+        "evidence_ids": [
+          "E02",
+          "E6",
+          "E7",
+          "E8"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Auxiliary passive-component model: Fig.3 is the broadband three-port lumped equivalent of the center-tapped inductor. Model elements do not replace the global inductance about 1.3 nH.",
+        "evidence_ids": [
+          "E04",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32",
+          "E33",
+          "E34",
+          "E35"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Die dimensions (not in list): 300 × 650; µm × µm; Fabricated VCO, pad inclusion unspecified; fabricated layout; no area calculated; source metric: Die dimensions; measured",
+        "evidence_ids": [
+          "E03",
+          "E9",
+          "E10",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Tank geometry: Center-tapped inductor; 160 × 200; µm × µm",
+        "evidence_ids": [
+          "E01",
+          "E22",
+          "E23",
+          "E24",
+          "E25"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Global inductance: Tank; ~1.3; nH",
+        "evidence_ids": [
+          "E01",
+          "E22",
+          "E23",
+          "E24",
+          "E25"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "E28",
+      "E29",
+      "E30",
+      "E31",
+      "E32",
+      "E33",
+      "E34",
+      "E35",
+      "E6",
+      "E7",
+      "E8",
+      "E9"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II-B",
+      "quote": "Fig. 1 shows the VCO schematic using a cross-coupled pMOS differential topology which is the complementary structure to the well-known “nMOS only” architecture."
+    },
+    {
+      "id": "E22",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II-B",
+      "quote": "As shown in this figure, the global inductance value is about 1.3 nH."
+    },
+    {
+      "id": "E23",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 2 horizontal dimension label",
+      "quote": "160 µm"
+    },
+    {
+      "id": "E24",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 2 vertical dimension label",
+      "quote": "200 µm"
+    },
+    {
+      "id": "E25",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II-B",
+      "quote": "PMOS varactors are used in inversion mode because of the wide capacitor variation that can be obtained with a low variation of source to gate bias voltage [1]."
+    },
+    {
+      "id": "E02",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "A 0.35-µm BiCMOS SiGe process, which provides four metal layers with a 3-µm-thick top metal, is used to implement the oscillator."
+    },
+    {
+      "id": "E6",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "As expected in simulations, the VCO is tuned from roughly 5.13 to 5.68 GHz with a tuning voltage varying from 0 to 2.7 V."
+    },
+    {
+      "id": "E7",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "As shown in this figure, for a tuning voltage of 1 V, the maximum variation of the oscillation frequency is only 34 MHz for a supply voltage varying from 2.5 to 3.3 V."
+    },
+    {
+      "id": "E8",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "Furthermore, temperature measurements between −40 °C and 80 °C have shown a variation of the oscillation frequency of only 5% in the worst case confirming the excellent robustness of this circuit."
+    },
+    {
+      "id": "E03",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE II",
+      "quote": "Supply Voltage (V) | 2.7"
+    },
+    {
+      "id": "E9",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE II",
+      "quote": "Power Consumption (mW) | 13.5"
+    },
+    {
+      "id": "E10",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE II",
+      "quote": "Area (µm²) | 300*650"
+    },
+    {
+      "id": "E11",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE II",
+      "quote": "Tuning Range (MHz) | 550"
+    },
+    {
+      "id": "E12",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE II",
+      "quote": "Tuning Voltage (V) | 0-2.7"
+    },
+    {
+      "id": "E13",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE II",
+      "quote": "F0 (GHz) | 5.4"
+    },
+    {
+      "id": "E14",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE II",
+      "quote": "Phase Noise @ 100 kHz (dBc/Hz) at 5.6 GHz | −97"
+    },
+    {
+      "id": "E15",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE II",
+      "quote": "Phase Noise @ 1 MHz (dBc/Hz) at 5.6 GHz | −117"
+    },
+    {
+      "id": "E16",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "Measured worst case phase noise is −97 dBc/Hz and −117 dBc/Hz at 100 kHz and 1 MHz frequency offset, respectively, under 2.7-V power supply voltage with only 5-mA current consumption."
+    },
+    {
+      "id": "E04",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 printed labels",
+      "quote": "L 0.437n"
+    },
+    {
+      "id": "E26",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 printed labels",
+      "quote": "rs 1.5"
+    },
+    {
+      "id": "E27",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 printed labels",
+      "quote": "k 0.48"
+    },
+    {
+      "id": "E28",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 printed labels",
+      "quote": "10p"
+    },
+    {
+      "id": "E29",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 printed labels",
+      "quote": "Cs 20f"
+    },
+    {
+      "id": "E30",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 printed labels",
+      "quote": "Cox1 34f"
+    },
+    {
+      "id": "E31",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 printed labels",
+      "quote": "Cox2 30f"
+    },
+    {
+      "id": "E32",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 printed labels",
+      "quote": "Cb 35f"
+    },
+    {
+      "id": "E33",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 printed labels",
+      "quote": "Cb2 30f"
+    },
+    {
+      "id": "E34",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 printed labels",
+      "quote": "Rb 200"
+    },
+    {
+      "id": "E35",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 printed labels",
+      "quote": "Rb2 200"
+    },
+    {
+      "id": "E05",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "This results in a FOM of −180 for this design."
+    },
+    {
+      "id": "E17",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "(this work) Tech. | BiCMOS SiGe 0.35"
+    },
+    {
+      "id": "E18",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "(this work) Frequency [GHz] | 5.6"
+    },
+    {
+      "id": "E19",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "(this work) Power [mW] | 13.5"
+    },
+    {
+      "id": "E20",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "(this work) PN [dBc/Hz] | −117 @ 1 MHz"
+    },
+    {
+      "id": "E21",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "(this work) FOM [dBc/Hz] | −180"
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "design variables: Tail capacitance",
+      "reason": "not_stated",
+      "note": "CE and sizing of Q1/Q2 are discussed without numerical values."
+    },
+    {
+      "field": "design variables: device sizing",
+      "reason": "not_stated",
+      "note": "CE and sizing of Q1/Q2 are discussed without numerical values."
+    },
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "No named simulation corner identified."
+    },
+    {
+      "field": "objectives: area",
+      "reason": "not_stated",
+      "note": "A numerical scalar area is not separately stated in the retained source entry; dimensions remain in Section 6 without multiplication."
+    },
+    {
+      "field": "design variables: tank geometry part reference",
+      "reason": "not_stated",
+      "note": "Footprint is a geometric pair, not an inductance or W/L value."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/1506898.pdf",
+    "annotator": "AI-assisted reference extraction / 2026-11-25; First Pass completion and review checkboxes confirmed by user / 2026-11-29",
+    "verification": {
+      "Manual extraction completed": false,
+      "Values, units and classification checked": false,
+      "Evidence and missing information checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'SiGe BiCMOS' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 0,
+          "page": 2,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "process",
+          "printed_value": "SiGe BiCMOS"
+        }
+      }
+    ],
+    "features": [
+      "approximate",
+      "long_worksheet",
+      "qualitative",
+      "range",
+      "single_design",
+      "text_value"
+    ],
+    "corrections": []
+  }
+}

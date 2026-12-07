@@ -1,0 +1,511 @@
+{
+  "source": {
+    "paper_id": "1225803",
+    "title": "A 16-GHz Ultra-High-Speed Si–SiGe HBT Comparator",
+    "doi": "10.1109/JSSC.2003.815913",
+    "year": 2003
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": "One fabricated master–slave comparator. Changing keep-alive current tests the same chip.",
+      "circuit_type": "comparator",
+      "function": "High-speed binary decision element for flash ADCs.",
+      "topology_ref": {
+        "value": "Master–slave comparator with precharged master latch. Differential input buffer and in-loop emitter followers in Fig. 9.",
+        "structures": null,
+        "figure": "Fig. 9",
+        "evidence_ids": [
+          "E02",
+          "E5"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "sample rate",
+      "metric_id": "sample_rate",
+      "operator": "maximize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "maximize",
+      "conditions": "Qualitative target; Increase sampling speed and reduce regeneration time",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "sample rate",
+        "printed_value": "maximize",
+        "metric_match": "sample rate"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "regeneration time (not in list)",
+      "metric_id": null,
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Increase sampling speed and reduce regeneration time",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 1,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "regeneration time (not in list)",
+        "printed_value": "minimize",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'regeneration time (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.08,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "~80 mW",
+      "conditions": "Excludes 141 mW for test-chip clock and output buffers; source metric: Comparator power",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power",
+        "printed_value": "~80",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "sample rate",
+      "metric_id": "sample_rate",
+      "operator": "=",
+      "value": 16000000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "16 GHz",
+      "conditions": "16.04 GHz input at 20 mV, I1 = 100 µA; source metric: Demonstrated sample rate",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E11",
+        "E9",
+        "E10"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "sample rate",
+        "printed_value": "16",
+        "metric_match": "sample rate"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "Bias dependence (not in list)",
+      "metric_id": null,
+      "operator": "=",
+      "value": 11000000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "11 GHz",
+      "conditions": "At −23 dBm, works at 100 µA but fails at 0 and 50 µA (pp. 4–5); source metric: Bias dependence",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E11",
+        "E9",
+        "E10"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "Bias dependence (not in list)",
+        "printed_value": "11",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'Bias dependence (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "process",
+      "operator": null,
+      "value": "SiGe BiCMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "SiGe BiCMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "process",
+        "printed_value": "SiGe BiCMOS"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'SiGe BiCMOS' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 5e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.5 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "0.5"
+      }
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "measured",
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Analysis Type",
+        "value": "Not stated",
+        "evidence_ids": [
+          "E03",
+          "E6",
+          "E7",
+          "E8"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Measurement: On-wafer, external baluns, 50 Ω differential matching. Input frequency 40 MHz above clock.",
+        "evidence_ids": [
+          "E03",
+          "E6",
+          "E7",
+          "E8"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "area: 480 × 200; µm × µm; Active circuit dimensions, pad treatment unspecified; fabricated layout; no area calculated; source metric: Active area; measured",
+        "evidence_ids": [
+          "E03",
+          "E6",
+          "E7",
+          "E8"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Latch bias: I1; 0, 50, 100 (selected test settings); µA",
+        "evidence_ids": [
+          "E04",
+          "E11",
+          "E9",
+          "E10"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "E03",
+      "E04",
+      "E10",
+      "E11",
+      "E6",
+      "E7",
+      "E8",
+      "E9"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "This paper presents an improved master–slave bipolar Si–SiGe HBT comparator design for ultra-high-speed data converter applications."
+    },
+    {
+      "id": "E02",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Fig. 9 caption",
+      "quote": "Input buffer and master and slave comparators."
+    },
+    {
+      "id": "E5",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "To extend the unity-gain bandwidth to its maximum, we place a pair of emitter followers within the loop (see Fig. 9)."
+    },
+    {
+      "id": "E03",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "The design was fabricated in IBM’s 0.5-µm Si–SiGe BiCMOS process [8]–[9]."
+    },
+    {
+      "id": "E6",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "The active area was 480 µm × 200 µm and the comparator consumes approximately 80 mW with an additional 141 mW consumed in the clock and output buffers used in the test chip."
+    },
+    {
+      "id": "E7",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "Input and clock signals were both differentially matched to 50 Ω."
+    },
+    {
+      "id": "E8",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "The input signal was subsampled with the input frequency 40 MHz higher than the clock frequency."
+    },
+    {
+      "id": "E04",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "Using the timing function of the logic analyzer, the comparator is clocked at 16 GHz with an input signal of 16.04 GHz."
+    },
+    {
+      "id": "E11",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "At 11 GHz, the comparator does not function with zero or 50 µA biasing the latch, but when 100 µA biases the latch, the comparator again functions as predicted."
+    },
+    {
+      "id": "E9",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "With an input voltage of 20 mV and I1 turned off, the comparator is unable to function [see Fig. 13(b)]."
+    },
+    {
+      "id": "E10",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "By increasing the keep-alive current to 100 µA, the emitter–base junction of the latch is precharged and the comparator functions properly [see Fig. 13(a)]."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "test conditions: temperature",
+      "reason": "not_stated",
+      "note": "No numerical supply, test temperature or named corner identified for the prototype."
+    },
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "No numerical supply, test temperature or named corner identified for the prototype."
+    },
+    {
+      "field": "objectives: SINAD sweep",
+      "reason": "only_in_plot",
+      "note": "Figures 11–12 show SINAD versus current without per-point numerical annotations."
+    },
+    {
+      "field": "objectives: area",
+      "reason": "not_stated",
+      "note": "A numerical scalar area is not separately stated in the retained source entry; dimensions remain in Section 6 without multiplication."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/1225803.pdf",
+    "annotator": "AI-assisted reference extraction / 2026-11-25; First Pass completion and review checkboxes confirmed by user / 2026-11-29",
+    "verification": {
+      "Manual extraction completed": false,
+      "Values, units and classification checked": false,
+      "Evidence and missing information checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'regeneration time (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 1,
+          "page": 1,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "regeneration time (not in list)",
+          "printed_value": "minimize",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'Bias dependence (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 7,
+          "row": 2,
+          "page": 2,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "Bias dependence (not in list)",
+          "printed_value": "11",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'SiGe BiCMOS' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 0,
+          "page": 1,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "process",
+          "printed_value": "SiGe BiCMOS"
+        }
+      }
+    ],
+    "features": [
+      "approximate",
+      "no_metric_id",
+      "qualitative",
+      "single_design",
+      "text_value"
+    ],
+    "corrections": []
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "source": {
+    "paper": "1158795",
+    "title": "A Low-Voltage Low-Power Voltage Reference Based on Subthreshold MOSFETs"
+  },
+  "circuit_type": "voltage_reference",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 1",
+    "evidence": [
+      "p. 2, Fig. 1 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "temperature_coefficient",
+      "operator": "=",
+      "value": 119.0,
+      "unit": "ppm/°C",
+      "evidence": [
+        "p. 4, Sec. V"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "parameter": "feature_size",
+      "value": 1.2e-06,
+      "unit": "m",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 3, Sec. IV",
+        "p. 2, Sec. I"
+      ]
+    },
+    {
+      "parameter": "technology",
+      "value": "CMOS",
+      "unit": null,
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 3, Sec. IV",
+        "p. 2, Sec. I"
+      ]
+    }
+  ],
+  "design_variables": [
+    {
+      "name": "MP1",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 3e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 3, TABLE II"
+      ]
+    },
+    {
+      "name": "MP2",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 4.5e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 3, TABLE II"
+      ]
+    },
+    {
+      "name": "MP5",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 4e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 3, TABLE II"
+      ]
+    },
+    {
+      "name": "MP6",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 4e-06,
+        "L": 1e-05
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 3, TABLE II"
+      ]
+    },
+    {
+      "name": "MP7",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 2e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 3, TABLE II"
+      ]
+    }
+  ],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 1, Abstract",
+    "p. 3, Sec. IV",
+    "p. 2, Sec. I",
+    "p. 4, Sec. V",
+    "p. 3, TABLE II",
+    "p. 2, Fig. 1 caption"
+  ],
+  "missing_information": [
+    "constraints.vdd: not_stated",
+    "simulation_conditions.temperature_C: not_stated",
+    "simulation_conditions.corner: not_stated",
+    "objectives.power: not_stated",
+    "objectives.reference_voltage: not_stated",
+    "objectives.line_regulation|supply_dependence: not_stated",
+    "objectives.psrr: not_stated",
+    "objectives.output_noise: not_stated"
+  ]
+}

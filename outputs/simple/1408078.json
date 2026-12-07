@@ -1,0 +1,512 @@
+{
+  "source": {
+    "paper": "1408078",
+    "title": "Single Miller Capacitor Frequency Compensation Technique for Low-Power Multistage Amplifiers"
+  },
+  "circuit_type": "op_amp",
+  "topology_ref": [
+    {
+      "variant": "SMC",
+      "value": null,
+      "figure": "Fig. 6",
+      "evidence": [
+        "p. 4, Fig. 6 caption"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "value": null,
+      "figure": "Fig. 6",
+      "evidence": [
+        "p. 4, Fig. 6 caption"
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "all",
+      "metric": "power",
+      "operator": "<=",
+      "value": 0.00042,
+      "unit": "W",
+      "evidence": [
+        "p. 1, Abstract"
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "phase_margin",
+      "operator": "=",
+      "value": 50.0,
+      "unit": "deg",
+      "evidence": [
+        "p. 4, Sec. III",
+        "p. 4, Sec. III",
+        "p. 5, Sec. III",
+        "p. 6, Sec. III"
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "gain",
+      "operator": "=",
+      "value": 100.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 6, Sec. IV"
+      ]
+    },
+    {
+      "variant": "SMC",
+      "metric": "dc_gain",
+      "operator": ">=",
+      "value": 100.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "variant": "SMC",
+      "metric": "gbw",
+      "operator": "=",
+      "value": 4600000.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 8, Sec. V",
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "variant": "SMC",
+      "metric": "phase_margin",
+      "operator": "=",
+      "value": 58.0,
+      "unit": "deg",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "variant": "SMC",
+      "metric": "power",
+      "operator": "=",
+      "value": 0.00038,
+      "unit": "W",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "variant": "SMC",
+      "metric": "slew_rate",
+      "operator": "=",
+      "value": 3280000.0,
+      "unit": "V/s",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "variant": "SMC",
+      "metric": "slew_rate",
+      "operator": "=",
+      "value": 1310000.0,
+      "unit": "V/s",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "variant": "SMC",
+      "metric": "settling_time",
+      "operator": "=",
+      "value": 5.3e-07,
+      "unit": "s",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "variant": "SMC",
+      "metric": "settling_time",
+      "operator": "=",
+      "value": 4e-07,
+      "unit": "s",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "variant": "SMC",
+      "metric": "area",
+      "operator": "=",
+      "value": 2e-08,
+      "unit": "m²",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "dc_gain",
+      "operator": ">=",
+      "value": 100.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "gbw",
+      "operator": "=",
+      "value": 9000000.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "phase_margin",
+      "operator": "=",
+      "value": 57.0,
+      "unit": "deg",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "power",
+      "operator": "=",
+      "value": 0.00041,
+      "unit": "W",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "slew_rate",
+      "operator": "=",
+      "value": 4800000.0,
+      "unit": "V/s",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "slew_rate",
+      "operator": "=",
+      "value": 2000000.0,
+      "unit": "V/s",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "settling_time",
+      "operator": "=",
+      "value": 5.8e-07,
+      "unit": "s",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "settling_time",
+      "operator": "=",
+      "value": 4.3e-07,
+      "unit": "s",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "area",
+      "operator": "=",
+      "value": 1.5e-08,
+      "unit": "m²",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "all",
+      "parameter": "vdd",
+      "value": 1.0,
+      "unit": "V",
+      "evidence": [
+        "p. 1, Abstract"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "parameter": "load_capacitance",
+      "value": 5e-10,
+      "unit": "F",
+      "evidence": [
+        "p. 8, Sec. V"
+      ]
+    },
+    {
+      "variant": "all",
+      "parameter": "feature_size",
+      "value": 5e-07,
+      "unit": "m",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 8, TABLE II",
+        "p. 7, Sec. V",
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "variant": "all",
+      "parameter": "technology",
+      "value": "CMOS",
+      "unit": null,
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 8, TABLE II",
+        "p. 7, Sec. V",
+        "p. 8, TABLE II"
+      ]
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "SMC",
+      "name": "Cm",
+      "kind": "capacitance",
+      "value": 7e-12,
+      "unit": "F",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "name": "Cm",
+      "kind": "capacitance",
+      "value": 4e-12,
+      "unit": "F",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "Mb1",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 1.11e-05,
+        "L": 1.05e-06
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 6, TABLE I",
+        "p. 6, TABLE I"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "Mb2",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 4.44e-05,
+        "L": 1.05e-06
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 6, TABLE I",
+        "p. 6, TABLE I"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "M1,2",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 4.92e-05,
+        "L": 6e-07
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 6, TABLE I",
+        "p. 6, TABLE I"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "M3,4",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 6.03e-05,
+        "L": 1.05e-06
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 6, TABLE I",
+        "p. 6, TABLE I"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "M5,6",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 2.01e-05,
+        "L": 1.05e-06
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 6, TABLE I",
+        "p. 6, TABLE I"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "M7,8",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 3.69e-05,
+        "L": 1.95e-06
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 6, TABLE I",
+        "p. 6, TABLE I"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "M9",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 3.78e-05,
+        "L": 6e-07
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 6, TABLE I",
+        "p. 6, TABLE I"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "M10,11",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 1.8e-05,
+        "L": 7.5e-07
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 6, TABLE I",
+        "p. 6, TABLE I"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "M12",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 3.33e-05,
+        "L": 6e-07
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 6, TABLE I",
+        "p. 6, TABLE I"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "M14",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 0.0001005,
+        "L": 6e-07
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 6, TABLE I",
+        "p. 6, TABLE I"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "M13",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 1.86e-05,
+        "L": 6e-07
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 6, TABLE I",
+        "p. 6, TABLE I"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "name": "Mf1,2",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 3.33e-05,
+        "L": 7.5e-07
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 6, TABLE I"
+      ]
+    },
+    {
+      "variant": "SMFFC",
+      "name": "Mb3",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 3.33e-05,
+        "L": 1.05e-06
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 6, TABLE I"
+      ]
+    }
+  ],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 1, Abstract",
+    "p. 4, Sec. III",
+    "p. 5, Sec. III",
+    "p. 6, Sec. III",
+    "p. 6, Sec. IV",
+    "p. 8, Sec. V",
+    "p. 8, TABLE II",
+    "p. 7, Sec. V",
+    "p. 6, TABLE I",
+    "p. 4, Fig. 6 caption"
+  ],
+  "missing_information": [
+    "simulation_conditions.temperature_C: not_stated",
+    "simulation_conditions.corner: not_stated",
+    "objectives.input_noise: not_stated",
+    "objectives.offset: not_stated"
+  ]
+}

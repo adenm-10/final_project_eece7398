@@ -1,0 +1,1758 @@
+{
+  "source": {
+    "paper_id": "1208468",
+    "title": "A 1.5-V 75-dB Dynamic Range Third-Order Gm-C Filter Integrated in a 0.18-µm Standard Digital CMOS Process",
+    "doi": "10.1109/JSSC.2003.813293",
+    "year": 2003
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": "One fabricated third-order filter. Supply and frequency settings are operating points. Figs. 1–2 review basic transconductors.",
+      "circuit_type": "filter",
+      "function": "Analog baseband low-pass filtering for a wireless sensor network transceiver.",
+      "topology_ref": {
+        "value": "Fully differential third-order Butterworth Gm-C filter, doubly terminated ladder realization in Fig. 6(b). Active-cascode triode transconductor (Fig. 3), common-mode feedback (Fig. 4).",
+        "structures": null,
+        "figure": "Figs. 1",
+        "evidence_ids": [
+          "E01"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "linearity (not in list)",
+      "metric_id": null,
+      "operator": "maximize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "maximize",
+      "conditions": "Qualitative target; Linear low-voltage, low-power baseband filtering",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "linearity (not in list)",
+        "printed_value": "maximize",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'linearity (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "supply voltage (not in list)",
+      "metric_id": "vdd",
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Linear low-voltage, low-power baseband filtering",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 1,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "supply voltage (not in list)",
+        "printed_value": "minimize",
+        "metric_match": "supply voltage"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Linear low-voltage, low-power baseband filtering",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 2,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power",
+        "printed_value": "minimize",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "cutoff frequency",
+      "metric_id": "cutoff_frequency",
+      "operator": "=",
+      "value": 50000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "50 kHz",
+      "conditions": "source metric: Nominal cutoff",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E40",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 3,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "cutoff frequency",
+        "printed_value": "50",
+        "metric_match": "cutoff frequency"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "cutoff frequency",
+      "metric_id": "cutoff_frequency",
+      "operator": "range",
+      "value": {
+        "min": 13000.0,
+        "max": 65000.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "13 to 65 kHz",
+      "conditions": "VDD = 1.2 V; source metric: Cutoff tuning",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "cutoff frequency",
+        "printed_value": "13 to 65",
+        "metric_match": "cutoff frequency"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "cutoff frequency",
+      "metric_id": "cutoff_frequency",
+      "operator": "range",
+      "value": {
+        "min": 20000.0,
+        "max": 86000.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "20 to 86 kHz",
+      "conditions": "VDD = 1.5 V; source metric: Cutoff tuning",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "cutoff frequency",
+        "printed_value": "20 to 86",
+        "metric_match": "cutoff frequency"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "cutoff frequency",
+      "metric_id": "cutoff_frequency",
+      "operator": "range",
+      "value": {
+        "min": 18000.0,
+        "max": 80000.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "18 to 80 kHz",
+      "conditions": "VDD = 1.8 V; source metric: Cutoff tuning",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "cutoff frequency",
+        "printed_value": "18 to 80",
+        "metric_match": "cutoff frequency"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "output noise",
+      "metric_id": "output_noise",
+      "operator": "=",
+      "value": 2.8e-05,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "28 µV",
+      "conditions": "Integrated 1 kHz–1 MHz, fc 50 kHz, VDD = 1.2 V; rms",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 3,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "output noise",
+        "printed_value": "28",
+        "metric_match": "output noise"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "output noise",
+      "metric_id": "output_noise",
+      "operator": "=",
+      "value": 3.3e-05,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "33 µV",
+      "conditions": "Integrated 1 kHz–1 MHz, fc 50 kHz, VDD = 1.5 V; rms",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 4,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "output noise",
+        "printed_value": "33",
+        "metric_match": "output noise"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "output noise",
+      "metric_id": "output_noise",
+      "operator": "=",
+      "value": 3.3e-05,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "33 µV",
+      "conditions": "Integrated 1 kHz–1 MHz, fc 50 kHz, VDD = 1.8 V; rms",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 5,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "output noise",
+        "printed_value": "33",
+        "metric_match": "output noise"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "dynamic range",
+      "metric_id": "dynamic_range",
+      "operator": "=",
+      "value": 67.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "67 dB",
+      "conditions": "20 kHz input, 50 kHz cutoff, VDD = 1.2 V; source metric: 1%-THD DR",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 6,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "dynamic range",
+        "printed_value": "67",
+        "metric_match": "dynamic range"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "dynamic range",
+      "metric_id": "dynamic_range",
+      "operator": "=",
+      "value": 75.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "75 dB",
+      "conditions": "20 kHz input, 50 kHz cutoff, VDD = 1.5 V; source metric: 1%-THD DR",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 7,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "dynamic range",
+        "printed_value": "75",
+        "metric_match": "dynamic range"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "dynamic range",
+      "metric_id": "dynamic_range",
+      "operator": "=",
+      "value": 76.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "76 dB",
+      "conditions": "20 kHz input, 50 kHz cutoff, VDD = 1.8 V; source metric: 1%-THD DR",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 8,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "dynamic range",
+        "printed_value": "76",
+        "metric_match": "dynamic range"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "dynamic range",
+      "metric_id": "dynamic_range",
+      "operator": "=",
+      "value": 75.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "75 dB",
+      "conditions": "20 kHz input, VDD = 1.2 V; source metric: 1 dB compression DR",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 9,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "dynamic range",
+        "printed_value": "75",
+        "metric_match": "dynamic range"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "dynamic range",
+      "metric_id": "dynamic_range",
+      "operator": "=",
+      "value": 78.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "78 dB",
+      "conditions": "20 kHz input, VDD = 1.5 V; source metric: 1 dB compression DR",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 10,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "dynamic range",
+        "printed_value": "78",
+        "metric_match": "dynamic range"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "dynamic range",
+      "metric_id": "dynamic_range",
+      "operator": "=",
+      "value": 80.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "80 dB",
+      "conditions": "20 kHz input, VDD = 1.8 V; source metric: 1 dB compression DR",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 11,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "dynamic range",
+        "printed_value": "80",
+        "metric_match": "dynamic range"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.000167,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "167 µW",
+      "conditions": "50 kHz cutoff, VDD = 1.2 V. Output-buffer inclusion is not explicitly specified.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 12,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power",
+        "printed_value": "167",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.00024,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "240 µW",
+      "conditions": "50 kHz cutoff, VDD = 1.5 V. Output-buffer inclusion is not explicitly specified.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 13,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power",
+        "printed_value": "240",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.000292,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "292 µW",
+      "conditions": "50 kHz cutoff, VDD = 1.8 V. Output-buffer inclusion is not explicitly specified.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 14,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power",
+        "printed_value": "292",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "CMRR",
+      "metric_id": "cmrr",
+      "operator": "=",
+      "value": 47.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "47 dB",
+      "conditions": "20 kHz, 1.5 V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 15,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "CMRR",
+        "printed_value": "47",
+        "metric_match": "cmrr"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "PSRR",
+      "metric_id": "psrr",
+      "operator": "=",
+      "value": -30.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "-30 dB",
+      "conditions": "DC, 1.5 V, printed sign; source metric: PSRR+",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 16,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "PSRR",
+        "printed_value": "-30",
+        "metric_match": "psrr"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 1.13e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.113 mm²",
+      "conditions": "Filter, also about 250 × 450 µm on p. 6; fabricated layout; no area calculated; source metric: Active area",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 17,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "area",
+        "printed_value": "0.113",
+        "metric_match": "area"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "stopband attenuation",
+      "metric_id": "stopband_attenuation",
+      "operator": ">=",
+      "value": 70.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": ">70 dB",
+      "conditions": "Setup-limited, 1.5 V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 18,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "stopband attenuation",
+        "printed_value": ">70",
+        "metric_match": "stopband attenuation"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "process",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E40",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "process",
+        "printed_value": "CMOS"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'CMOS' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 1.8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.18 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E40",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "0.18"
+      }
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "main",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "Cunit",
+      "value": 3.18e-11,
+      "unit": "F",
+      "raw": "31.8 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E40",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "capacitance",
+        "printed_value": "31.8"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "bias current",
+      "kind": "bias_current",
+      "component_ref": "I0",
+      "value": 2e-06,
+      "unit": "A",
+      "raw": "2 µA",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E40",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "bias current",
+        "printed_value": "2"
+      }
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": null,
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [
+      "noise"
+    ],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Bias: 1 V common mode, two output buffers at 150 µA each.",
+        "evidence_ids": [
+          "E03",
+          "E40",
+          "E8",
+          "E9",
+          "E10",
+          "E11"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Source and operating points: Measured, 1.2 / 1.5 / 1.8 V in the order shown for each triple.",
+        "evidence_ids": [
+          "E04",
+          "E20",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32",
+          "E33",
+          "E34",
+          "E35",
+          "E36",
+          "E37",
+          "E38",
+          "E39"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Auxiliary core noise-model analysis: Core transconductor at 1.5 V; Eq.27/Table I calculation and simulation are distinct from measured filter output noise.",
+        "evidence_ids": [
+          "E06",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E19"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Relative widths — CMFB input devices / M1; M7 / M6: 1/2 each ratio",
+        "evidence_ids": [
+          "E02",
+          "E7"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Integrating capacitor dimensions: Each; 13 × 13; µm × µm",
+        "evidence_ids": [
+          "E03",
+          "E40",
+          "E8",
+          "E9",
+          "E10",
+          "E11"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Unit transconductance: Gm,unit; 10; µA/V",
+        "evidence_ids": [
+          "E03",
+          "E40",
+          "E8",
+          "E9",
+          "E10",
+          "E11"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "E02",
+      "E03",
+      "E04",
+      "E06",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "E28",
+      "E29",
+      "E30",
+      "E31",
+      "E32",
+      "E33",
+      "E34",
+      "E35",
+      "E36",
+      "E37",
+      "E38",
+      "E39",
+      "E40",
+      "E7",
+      "E8",
+      "E9"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "A third-order Butterworth low-pass filter implemented with this transconductor is integrated in a 0.18-µm standard digital CMOS process."
+    },
+    {
+      "id": "E02",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "The input transistors of the CMFB network, each having half the width of M1, are used to detect the difference between the differential output voltage and the common-mode output voltage."
+    },
+    {
+      "id": "E7",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "Thus, the width of M7 has to be half of M6 in order to avoid any dc output current after the stabilization process has been completed."
+    },
+    {
+      "id": "E03",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "According to the nominal cutoff frequency of 50 kHz, the Gm,unit was selected to 10 µA/V and Cunit of 31.8 pF is used."
+    },
+    {
+      "id": "E40",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The third-order Butterworth low-pass filter is fabricated in the TSMC 0.18-µm standard digital CMOS process."
+    },
+    {
+      "id": "E8",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "Each integrating capacitor is realized from oxide capacitance underneath the gate of an inversion-mode pMOS transistor combined with a sandwich-structure capacitor made from metal 1 up to metal 6 and has the dimension of 13 µm × 13 µm."
+    },
+    {
+      "id": "E9",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "Owing to the nominal common-mode output voltage of 1 V, nonlinearity of the inversion-mode pMOS capacitors can be avoided with the output signal amplitude as low as 0.5 V."
+    },
+    {
+      "id": "E10",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The supply voltage can be adjusted from 1.2 to 1.8 V, whereas a common-mode bias voltage of 1 V and a bias current I0 of 2 µA are used."
+    },
+    {
+      "id": "E11",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "Two pMOS source-follower output buffers are implemented on chip each, using a bias current of 150 µA for driving external load capacitances."
+    },
+    {
+      "id": "E04",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "Technology | 0.18 µm standard digital CMOS"
+    },
+    {
+      "id": "E20",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "Supply voltage | 1.2 V - 1.8 V"
+    },
+    {
+      "id": "E21",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "Nominal bandwidth | 50 kHz"
+    },
+    {
+      "id": "E22",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "Tuning range | 13 - 65 kHz (1.2 V)"
+    },
+    {
+      "id": "E23",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "Tuning range | 20 - 86 kHz (1.5 V)"
+    },
+    {
+      "id": "E24",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "Tuning range | 18 - 80 kHz (1.8 V)"
+    },
+    {
+      "id": "E25",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "Output noise voltage (1 kHz-1 MHz) | 28 µVrms (1.2 V)"
+    },
+    {
+      "id": "E26",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "Output noise voltage (1 kHz-1 MHz) | 33 µVrms (1.5 V)"
+    },
+    {
+      "id": "E27",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "Output noise voltage (1 kHz-1 MHz) | 33 µVrms (1.8 V)"
+    },
+    {
+      "id": "E28",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "1%-THD Dynamic range (20 kHz input) | 67 dB (1.2 V)"
+    },
+    {
+      "id": "E29",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "1%-THD Dynamic range (20 kHz input) | 75 dB (1.5 V)"
+    },
+    {
+      "id": "E30",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "1%-THD Dynamic range (20 kHz input) | 76 dB (1.8 V)"
+    },
+    {
+      "id": "E31",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "1 dB-Compression point dynamic range (20 kHz input) | 75 dB (1.2 V)"
+    },
+    {
+      "id": "E32",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "1 dB-Compression point dynamic range (20 kHz input) | 78 dB (1.5 V)"
+    },
+    {
+      "id": "E33",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "1 dB-Compression point dynamic range (20 kHz input) | 80 dB (1.8 V)"
+    },
+    {
+      "id": "E34",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "CMRR (20 kHz) | 47 dB (1.5 V)"
+    },
+    {
+      "id": "E35",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "PSRR+ (DC) | −30 dB (1.5 V)"
+    },
+    {
+      "id": "E36",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "Power consumption (50 kHz cutoff) | 167 µW (1.2 V)"
+    },
+    {
+      "id": "E37",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "Power consumption (50 kHz cutoff) | 240 µW (1.5 V)"
+    },
+    {
+      "id": "E38",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "Power consumption (50 kHz cutoff) | 292 µW (1.8 V)"
+    },
+    {
+      "id": "E39",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "Active area | 0.113 mm²"
+    },
+    {
+      "id": "E05",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V-A",
+      "quote": "The measured stopband attenuation is higher than 70 dB until limited by the measurement setup."
+    },
+    {
+      "id": "E06",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "VG1 − VT0n | 0.55 V"
+    },
+    {
+      "id": "E12",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "VG2 − VT0p | 0.32 V"
+    },
+    {
+      "id": "E13",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "VGI0 − VT0p | 0.1 V"
+    },
+    {
+      "id": "E14",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "β1 | 51.5 µA/V²"
+    },
+    {
+      "id": "E15",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "β2 | 43.5 µA/V²"
+    },
+    {
+      "id": "E16",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "βI0 | 24.2 µA/V²"
+    },
+    {
+      "id": "E17",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "I0 | 2 µA"
+    },
+    {
+      "id": "E18",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "VD1 | 0.16 V"
+    },
+    {
+      "id": "E19",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. III-B",
+      "quote": "For a supply voltage VDD of 1.5 V, a good tradeoff is obtained with the values given in Table I, resulting in a γ of the core transconductor of about 6.5, which is very close to the γ obtained from simulation of 6.6."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "test conditions: temperature",
+      "reason": "not_stated",
+      "note": "No named process corner or bench temperature for the filter tests."
+    },
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "No named process corner or bench temperature for the filter tests."
+    },
+    {
+      "field": "objectives: power.output_buffer_inclusion",
+      "reason": "ambiguous",
+      "note": "Power167/240/292 µW remains the reported filter power at the stated supply settings. Output-buffer inclusion is not specified. Annotation decision: retain these reported values with unknown inclusion; do not add buffer-current products or an estimated total. This source-boundary limitation is the completed annotation outcome."
+    },
+    {
+      "field": "design variables: capacitor geometry part reference",
+      "reason": "not_stated",
+      "note": "Geometry describes each integrating capacitor; no individual mapping given in this row."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/1208468.pdf",
+    "annotator": "AI-assisted reference extraction / 2026-11-25; First Pass completion and review checkboxes confirmed by user / 2026-11-29",
+    "verification": {
+      "Manual extraction completed": false,
+      "Values, units and classification checked": false,
+      "Evidence and missing information checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'linearity (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 0,
+          "page": 1,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "linearity (not in list)",
+          "printed_value": "maximize",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'CMOS' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 0,
+          "page": 2,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "process",
+          "printed_value": "CMOS"
+        }
+      }
+    ],
+    "features": [
+      "inequality",
+      "long_worksheet",
+      "no_metric_id",
+      "qualitative",
+      "range",
+      "single_design",
+      "text_value"
+    ],
+    "corrections": []
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "source": {
+    "paper": "ieee_10398190",
+    "title": "A 52-73-GHz LNA With Tri-Coupled Transformer for Gm Boosting and Enhanced Noise Canceling"
+  },
+  "circuit_type": "lna",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 12",
+    "evidence": [
+      "p. 6, Fig. 12 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "bandwidth_3db",
+      "operator": "=",
+      "value": 22100000000.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 1, Abstract"
+      ]
+    },
+    {
+      "metric": "bandwidth_3db",
+      "operator": "range",
+      "value": {
+        "min": 51600000000.0,
+        "max": 73700000000.0
+      },
+      "unit": "Hz",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 7, Sec. IV",
+        "p. 8, Sec. V",
+        "p. 8, Sec. V",
+        "p. 8, Sec. VI"
+      ]
+    },
+    {
+      "metric": "power_gain",
+      "operator": "=",
+      "value": 22.4,
+      "unit": "dB",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 8, Sec. V",
+        "p. 8, Sec. VI",
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "noise_figure",
+      "operator": "=",
+      "value": 3.78,
+      "unit": "dB",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 8, TABLE I",
+        "p. 8, Sec. VI"
+      ]
+    },
+    {
+      "metric": "p1db_in",
+      "operator": "=",
+      "value": -12.0,
+      "unit": "dBm",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 8, Sec. V"
+      ]
+    },
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 0.034,
+      "unit": "W",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 8, Sec. VI"
+      ]
+    },
+    {
+      "metric": "bandwidth_3db",
+      "operator": "=",
+      "value": 22100000000.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 8, Sec. V"
+      ]
+    },
+    {
+      "metric": "s11",
+      "operator": "<=",
+      "value": -10.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 8, Sec. V"
+      ]
+    },
+    {
+      "metric": "noise_figure",
+      "operator": "<=",
+      "value": 6.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 8, Sec. V"
+      ]
+    },
+    {
+      "metric": "area",
+      "operator": "=",
+      "value": 1.2e-07,
+      "unit": "m²",
+      "evidence": [
+        "p. 8, Sec. VI",
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "noise_figure",
+      "operator": "range",
+      "value": {
+        "min": 3.78,
+        "max": 6.0
+      },
+      "unit": "dB",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "p1db_in",
+      "operator": "range",
+      "value": {
+        "min": -14.2,
+        "max": -10.0
+      },
+      "unit": "dBm",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "p1db_in",
+      "operator": "=",
+      "value": -14.2,
+      "unit": "dBm",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "parameter": "feature_size",
+      "value": 4e-08,
+      "unit": "m",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "parameter": "technology",
+      "value": "CMOS",
+      "unit": null,
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    }
+  ],
+  "design_variables": [
+    {
+      "name": "LG",
+      "kind": "inductance",
+      "value": 1.5e-10,
+      "unit": "H",
+      "evidence": [
+        "p. 3, Sec. II",
+        "p. 4, Sec. II",
+        "p. 4, Sec. II"
+      ]
+    }
+  ],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 1, Abstract",
+    "p. 7, Sec. IV",
+    "p. 8, Sec. V",
+    "p. 8, Sec. VI",
+    "p. 8, TABLE I",
+    "p. 3, Sec. II",
+    "p. 4, Sec. II",
+    "p. 6, Fig. 12 caption"
+  ],
+  "missing_information": [
+    "constraints.vdd: not_stated",
+    "simulation_conditions.temperature_C: not_stated",
+    "simulation_conditions.corner: not_stated"
+  ]
+}

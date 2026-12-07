@@ -1,0 +1,879 @@
+{
+  "source": {
+    "paper_id": "ieee_10398190",
+    "title": "A 52-73-GHz LNA With Tri-Coupled Transformer for Gm Boosting and Enhanced Noise Canceling",
+    "doi": "10.1109/JSSC.2023.3340300",
+    "year": 2024
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": "One fabricated differential three-stage LNA with a measurement buffer.",
+      "circuit_type": "lna",
+      "function": "Millimeter-wave broadband low-noise amplification",
+      "topology_ref": {
+        "value": "Tri-coupled transformer couples the gate and source to the primary.",
+        "structures": null,
+        "figure": "Fig. 12(a)",
+        "evidence_ids": [
+          "E02",
+          "E04",
+          "E20",
+          "E21"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "power gain",
+      "metric_id": "power_gain",
+      "operator": "maximize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "maximize",
+      "conditions": "Qualitative target; Improve broadband gain and noise performance through transconductance boosting and enhanced noise cancellation",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E02"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power gain",
+        "printed_value": "maximize",
+        "metric_match": "power gain"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "noise figure",
+      "metric_id": "noise_figure",
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Improve broadband gain and noise performance through transconductance boosting and enhanced noise cancellation",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E02"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 1,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "noise figure",
+        "printed_value": "minimize",
+        "metric_match": "noise figure"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "3-dB bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "range",
+      "value": {
+        "min": 52500000000.0,
+        "max": 73500000000.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "52.5 to 73.5 GHz",
+      "conditions": "Simulated three-stage response; source metric: Gain bandwidth",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E23",
+        "E24"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "3-dB bandwidth",
+        "printed_value": "52.5 to 73.5",
+        "metric_match": "3-db bandwidth"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "3-dB bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "range",
+      "value": {
+        "min": 51600000000.0,
+        "max": 73700000000.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "51.6 to 73.7 GHz",
+      "conditions": "Measured three-stage response, width 22.1 GHz; source metric: Gain bandwidth",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E23",
+        "E24"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "3-dB bandwidth",
+        "printed_value": "51.6 to 73.7",
+        "metric_match": "3-db bandwidth"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "gain",
+      "metric_id": "power_gain",
+      "operator": "=",
+      "value": 22.4,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "22.4 dB",
+      "conditions": "Broadband LNA; source metric: Peak gain",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "gain",
+        "printed_value": "22.4",
+        "metric_match": "gain -> power_gain (lna)"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "noise figure",
+      "metric_id": "noise_figure",
+      "operator": "range",
+      "value": {
+        "min": 3.78,
+        "max": 6.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "3.78 to 6 dB",
+      "conditions": "Minimum at 68.5 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 3,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "noise figure",
+        "printed_value": "3.78 to 6",
+        "metric_match": "noise figure"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "input 1-dB compression point",
+      "metric_id": "p1db_in",
+      "operator": "range",
+      "value": {
+        "min": -14.2,
+        "max": -10.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "-14.2 to -10 dBm",
+      "conditions": "Frequency-dependent result, average approximately −12 dBm",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 4,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "input 1-dB compression point",
+        "printed_value": "-14.2 to -10",
+        "metric_match": "input 1-db compression point"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.034,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "34 mW",
+      "conditions": "Reported total with output buffer; source metric: DC power",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 5,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power",
+        "printed_value": "34",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.026,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "26 mW",
+      "conditions": "Table I 26/34* mW; * denotes including output buffer for the 34-mW entry; source metric: DC power without output buffer (Table I)",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E19"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 6,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power",
+        "printed_value": "26",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 1.2e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.12 mm²",
+      "conditions": "Core area printed in TABLE I; distinct from the retained 548 × 220 µm dimensions.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E17"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 7,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "area",
+        "printed_value": "0.12",
+        "metric_match": "area"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "process",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "E01"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "process",
+        "printed_value": "CMOS"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'CMOS' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 4e-08,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "40 nm",
+      "status": "stated",
+      "evidence_ids": [
+        "E01"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "40"
+      }
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "main",
+      "name": "transistor width",
+      "kind": "other",
+      "component_ref": "M1",
+      "value": 4e-05,
+      "unit": "m",
+      "raw": "40 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor width",
+        "printed_value": "40"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "other: channel length",
+      "kind": "other",
+      "component_ref": "M1",
+      "value": 4e-08,
+      "unit": "m",
+      "raw": "40 nm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "other: channel length",
+        "printed_value": "40"
+      }
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": null,
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [
+      "noise"
+    ],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Measurement: Frequency-dependent gain, noise figure and input compression measurements. Output buffer used for testing.",
+        "evidence_ids": [
+          "E06",
+          "E10",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E18"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Auxiliary single-stage NF simulation: Fig.5 compares modeled proposed NC and conventional CS stages; M1=40 µm/40nm, current density0.2 mA/µm, similar peak gain at 66.5 GHz and proper input matching.",
+        "evidence_ids": [
+          "E09",
+          "E22"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Additional topology references: Three differential gain stages and an output buffer, Fig. 12(a).",
+        "evidence_ids": [
+          "E04",
+          "E20",
+          "E21"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Transformer coupling — Input transformer windings: Not stated as an adjustable range —",
+        "evidence_ids": [
+          "E04",
+          "E20",
+          "E21"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Core dimensions (not in list): 548 × 220; µm; Fabricated core; fabricated layout; no area calculated; source metric: Core dimensions; measured",
+        "evidence_ids": [
+          "E05",
+          "E23",
+          "E24"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "M1 size scope: 40 µm/40 nm belongs to single-stage comparison model; no three-stage device sizing inferred",
+        "evidence_ids": [
+          "E03"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Transformer coupling kCC: Implemented input tri-coupled transformer; EM simulation at 60 GHz; +0.05; —",
+        "evidence_ids": [
+          "E08",
+          "E25",
+          "E26"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Transformer coupling kGS: Implemented input tri-coupled transformer; EM simulation at 60 GHz; -0.26; —",
+        "evidence_ids": [
+          "E08",
+          "E25",
+          "E26"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E08",
+      "E09",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "Fabricated in a 40-nm CMOS process, the LNA achieves a 3-dB bandwidth of 22.1 GHz from 51.6 to 73.7 GHz, a peak gain of 22.4 dB, a minimum NF of 3.8 dB, and an average IP1dB of −12 dBm with a dc power consumption of 34 mW."
+    },
+    {
+      "id": "E02",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. I",
+      "quote": "The proposed technique as depicted in Fig. 2(c) exploits a tri-coupled XFMR-based single-transistor noise-cancellation technique, avoiding the use of active auxiliary path and improving the noise cancellation."
+    },
+    {
+      "id": "E03",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. II",
+      "quote": "With a transistor size of 40 µm/40 nm, a current density of 0.2 mA/µm, a similar peak gain at 66.5 GHz, and proper input matching, the in-band NF of the proposed NC amplifier is reduced compared with the conventional CS amplifier."
+    },
+    {
+      "id": "E04",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "LP, LG, and LS are implemented by metal layers M7, AP, and M6, respectively, and their 3-D structure diagram is shown in Fig. 11(b)."
+    },
+    {
+      "id": "E20",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. IV",
+      "quote": "Fig. 12(a) shows the complete schematic of the proposed LNA which consists of three fully differential low-noise amplification stages followed by a unity-gain CS output buffer for testing purposes."
+    },
+    {
+      "id": "E21",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. IV",
+      "quote": "With single-ended input and output ports, the LNA core circuit consists of differential pairs with neutralization capacitors and tri-coupled XFMRs."
+    },
+    {
+      "id": "E05",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. IV",
+      "quote": "The overall gain response shows a broadband GBW which is due to the summing of the four gain peaks, resulting in a 3-dB bandwidth from 52.5 to 73.5 GHz."
+    },
+    {
+      "id": "E23",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The proposed LNA was fabricated in a 40-nm CMOS process with a core area of 548 × 220 µm, as shown in Fig. 13(a)."
+    },
+    {
+      "id": "E24",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "The peak S21 is 22.4 dB with a 3-dB bandwidth of 22.1 GHz from 51.6 to 73.7 GHz which is slightly wider than simulation."
+    },
+    {
+      "id": "E06",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work Process | 40nm CMOS"
+    },
+    {
+      "id": "E10",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work Frequency (GHz) | 51.6-73.7"
+    },
+    {
+      "id": "E11",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work Minimum NF (dB) | 3.78"
+    },
+    {
+      "id": "E12",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work In-band NF (dB) | 3.78-6"
+    },
+    {
+      "id": "E13",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work Peak Gain (dB) | 22.4"
+    },
+    {
+      "id": "E14",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work 3dB-BW (GHz) | 22.1"
+    },
+    {
+      "id": "E15",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work In-band IP1dB (dBm) | −14.2~−10"
+    },
+    {
+      "id": "E16",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work DC Power (mW) | 26/34"
+    },
+    {
+      "id": "E17",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work Core Area (mm²) | 0.12"
+    },
+    {
+      "id": "E18",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "As shown in Fig. 14(b) and (d), the measured NF of this design is less than 6 dB within the 3-dB bandwidth with a minimum value of 3.78 dB at 68.5 GHz."
+    },
+    {
+      "id": "E07",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "DC Power (mW) This Work | 26/34"
+    },
+    {
+      "id": "E19",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "*Including output buffer"
+    },
+    {
+      "id": "E08",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 11(f) printed annotation",
+      "quote": "kCC = 0.05 @ 60 GHz"
+    },
+    {
+      "id": "E25",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 11(f) printed annotation",
+      "quote": "kGS = −0.26 @ 60 GHz"
+    },
+    {
+      "id": "E26",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 11(f) caption",
+      "quote": "EM simulation results of kGS and kCC."
+    },
+    {
+      "id": "E09",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Fig. 5 caption",
+      "quote": "(b) Simulated NF of the proposed NC amplifier and conventional CS amplifier."
+    },
+    {
+      "id": "E22",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. II",
+      "quote": "The NF is reduced by 1.28 dB from 4.0 to 2.72 dB at 66.5 GHz, as shown in Fig. 5(b)."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "test conditions: temperature",
+      "reason": "not_stated",
+      "note": "No nominal values confirmed for the complete measurement."
+    },
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "No nominal values confirmed for the complete measurement."
+    },
+    {
+      "field": "design variables: Neutralization capacitance",
+      "reason": "not_stated",
+      "note": "No numeric implementation value confirmed."
+    },
+    {
+      "field": "design variables: Input transformer windings",
+      "reason": "not_stated",
+      "note": "No numerical value stated in the reviewed source; original description retained in S6."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/ieee_10398190.pdf",
+    "annotator": "AI-assisted reference extraction / 2026-11-25; First Pass completion and review checkboxes confirmed by user / 2026-11-29",
+    "verification": {
+      "Manual extraction completed": false,
+      "Values, units and classification checked": false,
+      "Evidence and missing information checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'CMOS' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 0,
+          "page": 2,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "process",
+          "printed_value": "CMOS"
+        }
+      }
+    ],
+    "features": [
+      "long_worksheet",
+      "qualitative",
+      "range",
+      "single_design",
+      "text_value"
+    ],
+    "corrections": []
+  }
+}

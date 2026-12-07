@@ -1,0 +1,199 @@
+{
+  "source": {
+    "paper": "1408085",
+    "title": "Ultra-Low-Voltage High-Performance CMOS VCOs Using Transformer Feedback"
+  },
+  "circuit_type": "vco",
+  "topology_ref": [
+    {
+      "variant": "Design 1",
+      "value": null,
+      "figure": "Fig. 3",
+      "evidence": [
+        "p. 3, Fig. 3 caption"
+      ]
+    },
+    {
+      "variant": "Design 2",
+      "value": null,
+      "figure": "Fig. 3",
+      "evidence": [
+        "p. 3, Fig. 3 caption"
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "all",
+      "metric": "power",
+      "operator": "=",
+      "value": 0.00146,
+      "unit": "W",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 1, Abstract",
+        "p. 1, Sec. I",
+        "p. 5, Sec. V",
+        "p. 1, Sec. I",
+        "p. 6, Sec. V",
+        "p. 1, Sec. I",
+        "p. 1, Sec. I"
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "phase_noise",
+      "operator": "=",
+      "value": -128.6,
+      "unit": "dBc/Hz",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 1, Abstract",
+        "p. 7, Sec. V",
+        "p. 5, Sec. IV"
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "phase_noise",
+      "operator": "=",
+      "value": -128.6,
+      "unit": "dBc/Hz",
+      "evidence": [
+        "p. 6, Sec. V"
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "bandwidth_3db",
+      "operator": "range",
+      "value": {
+        "min": 4000000000.0,
+        "max": 8000000000.0
+      },
+      "unit": "Hz",
+      "evidence": [
+        "p. 7, Sec. V"
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "vco_gain",
+      "operator": "=",
+      "value": 285000000.0,
+      "unit": "Hz/V",
+      "evidence": [
+        "p. 7, Sec. V"
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "gain",
+      "operator": "=",
+      "value": 6.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 7, Sec. V"
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "supply_pushing",
+      "operator": "=",
+      "value": -273000000.0,
+      "unit": "Hz/V",
+      "evidence": [
+        "p. 7, Sec. V"
+      ]
+    },
+    {
+      "variant": "Design 1",
+      "metric": "tuning_range",
+      "operator": "=",
+      "value": 0.0,
+      "unit": "%",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "variant": "Design 2",
+      "metric": "tuning_range",
+      "operator": "=",
+      "value": 8.4,
+      "unit": "%",
+      "evidence": [
+        "p. 8, TABLE I",
+        "p. 7, Sec. V",
+        "p. 7, Sec. V"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "all",
+      "parameter": "feature_size",
+      "value": 1.8e-07,
+      "unit": "m",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 1, Sec. I",
+        "p. 5, Sec. V",
+        "p. 8, Sec. VI"
+      ]
+    },
+    {
+      "variant": "all",
+      "parameter": "technology",
+      "value": "CMOS",
+      "unit": null,
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 1, Sec. I",
+        "p. 5, Sec. V",
+        "p. 8, Sec. VI"
+      ]
+    },
+    {
+      "variant": "all",
+      "parameter": "vdd",
+      "value": 0.35,
+      "unit": "V",
+      "evidence": [
+        "p. 8, Sec. VI",
+        "p. 1, Abstract",
+        "p. 1, Abstract",
+        "p. 1, Sec. I",
+        "p. 4, Sec. IV",
+        "p. 5, Sec. IV",
+        "p. 6, Sec. V",
+        "p. 1, Sec. I",
+        "p. 7, Sec. V",
+        "p. 6, Sec. V"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 1, Abstract",
+    "p. 1, Sec. I",
+    "p. 5, Sec. V",
+    "p. 8, Sec. VI",
+    "p. 4, Sec. IV",
+    "p. 5, Sec. IV",
+    "p. 6, Sec. V",
+    "p. 7, Sec. V",
+    "p. 8, TABLE I",
+    "p. 3, Fig. 3 caption"
+  ],
+  "missing_information": [
+    "simulation_conditions.temperature_C: not_stated",
+    "simulation_conditions.corner: not_stated",
+    "objectives.oscillation_frequency: not_stated"
+  ]
+}

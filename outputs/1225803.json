@@ -1,0 +1,255 @@
+{
+  "source": {
+    "paper_id": "1225803",
+    "title": "A 16-GHz Ultra-High-Speed Si–SiGe HBT Comparator",
+    "doi": "10.1109/JSSC.2003.815913",
+    "year": 2003
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "comparator",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 1",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.08,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "approximately 80 mW",
+      "conditions": "sampling speeds up to 16 GHz",
+      "origin": null,
+      "status": "stated",
+      "evidence_ids": [
+        "e1"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "recovery",
+      "metric_id": "transient_response_time",
+      "operator": "=",
+      "value": 1.2e-11,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "s",
+      "raw": "approximately 12 ps",
+      "conditions": "I���� = 1·0 mA",
+      "origin": null,
+      "status": "stated",
+      "evidence_ids": [
+        "e3"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "gain",
+      "metric_id": "gain",
+      "operator": "=",
+      "value": 12.0,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "approximately 12 dB",
+      "conditions": null,
+      "origin": null,
+      "status": "stated",
+      "evidence_ids": [
+        "e4"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "input offset",
+      "metric_id": "offset",
+      "operator": "=",
+      "value": 0.001,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "approximately 1 mV",
+      "conditions": null,
+      "origin": null,
+      "status": "stated",
+      "evidence_ids": [
+        "e5"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.08,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "approximately 80 mW",
+      "conditions": null,
+      "origin": null,
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e6"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "current",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 9.999999999999999e-05,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "100 µA",
+      "conditions": null,
+      "origin": null,
+      "status": "stated",
+      "evidence_ids": [
+        "e7"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 5e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.5-µm",
+      "status": "stated",
+      "evidence_ids": [
+        "e1"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "technology",
+      "operator": null,
+      "value": "55-GHz BiCMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "55-GHz BiCMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "e1"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "simulated",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "Implemented in a 0.5-µ m 55-GHz BiCMOS Si–SiGe process, this comparator consumes approximately 80 mW with sampling speeds up to 16 GHz."
+    },
+    {
+      "id": "e3",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. II",
+      "quote": "Summing the currents at the output, the recovery time can be written as is approximately 12 ps for I���� = 1·0 mA."
+    },
+    {
+      "id": "e4",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "There is a gain of approximately 12 dB in the input buffer (see Fig. 9) and another 5 dB in the comparator during the track phase."
+    },
+    {
+      "id": "e5",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "For I1 equal to 100 µA, the input offset would be approximately 1 mV, or about equal to that of the transistor mismatches of the comparator."
+    },
+    {
+      "id": "e6",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "The active area was 480 µ × µm and the comparator consumes approximately 80 mW with an additional 141 mW consumed in the clock and output buffers used in the test chip."
+    },
+    {
+      "id": "e7",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "By increasing the keep-alive current to 100 µ A, the emitter–base junction of the latch is precharged and the comparator functions properly [see Fig. 13(a)]."
+    },
+    {
+      "id": "e0",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Fig. 1 caption",
+      "quote": "Fig. 1."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "constraints.vdd",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.sample_rate",
+      "reason": "only_in_plot",
+      "note": "shown only in a result plot"
+    }
+  ]
+}

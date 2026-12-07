@@ -1,0 +1,158 @@
+{
+  "source": {
+    "paper": "ieee_10546477",
+    "title": "A Compact E-Band Load-Modulation Balanced Power Amplifier in 65-nm CMOS"
+  },
+  "circuit_type": "pa",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 1",
+    "evidence": [
+      "p. 2, Fig. 1 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "pae",
+      "operator": "=",
+      "value": 34.9,
+      "unit": "%",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 8, Sec. III",
+        "p. 8, Sec. III",
+        "p. 10, Sec. IV",
+        "p. 1, Abstract",
+        "p. 8, Sec. III",
+        "p. 8, Sec. III",
+        "p. 10, Sec. IV",
+        "p. 7, Sec. III"
+      ]
+    },
+    {
+      "metric": "psat",
+      "operator": "=",
+      "value": 22.1,
+      "unit": "dBm",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 8, Sec. III",
+        "p. 8, Sec. III",
+        "p. 10, Sec. IV",
+        "p. 7, Sec. III"
+      ]
+    },
+    {
+      "metric": "p1db_out",
+      "operator": "=",
+      "value": 21.1,
+      "unit": "dBm",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 8, Sec. III",
+        "p. 8, Sec. III",
+        "p. 10, Sec. IV"
+      ]
+    },
+    {
+      "metric": "power_gain",
+      "operator": "=",
+      "value": 17.8,
+      "unit": "dB",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 10, Sec. IV",
+        "p. 7, Sec. III"
+      ]
+    },
+    {
+      "metric": "area",
+      "operator": "=",
+      "value": 2.8e-07,
+      "unit": "m²",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 10, Sec. III"
+      ]
+    },
+    {
+      "metric": "bandwidth_3db",
+      "operator": "=",
+      "value": 1600000000.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 7, Sec. II",
+        "p. 7, Sec. III"
+      ]
+    },
+    {
+      "metric": "s22",
+      "operator": "<=",
+      "value": -10.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 7, Sec. III"
+      ]
+    },
+    {
+      "metric": "sample_rate",
+      "operator": "<=",
+      "value": 67000000000.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 10, Sec. III"
+      ]
+    },
+    {
+      "metric": "evm",
+      "operator": "=",
+      "value": -31.1,
+      "unit": "dB",
+      "evidence": [
+        "p. 10, Sec. III",
+        "p. 10, Sec. III"
+      ]
+    },
+    {
+      "metric": "output_power",
+      "operator": "=",
+      "value": 11.2,
+      "unit": "dBm",
+      "evidence": [
+        "p. 10, Sec. III"
+      ]
+    },
+    {
+      "metric": "evm",
+      "operator": "<=",
+      "value": -28.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 10, Sec. III"
+      ]
+    }
+  ],
+  "constraints": [],
+  "design_variables": [],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 1, Abstract",
+    "p. 8, Sec. III",
+    "p. 10, Sec. IV",
+    "p. 7, Sec. III",
+    "p. 10, Sec. III",
+    "p. 7, Sec. II",
+    "p. 2, Fig. 1 caption"
+  ],
+  "missing_information": [
+    "constraints.process: not_stated",
+    "constraints.vdd: not_stated",
+    "simulation_conditions.temperature_C: not_stated",
+    "simulation_conditions.corner: not_stated",
+    "objectives.power: only_in_plot"
+  ]
+}

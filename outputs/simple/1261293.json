@@ -1,0 +1,139 @@
+{
+  "source": {
+    "paper": "1261293",
+    "title": "1.25-Gb/s Regulated Cascode CMOS Transimpedance Amplifier for Gigabit Ethernet Applications"
+  },
+  "circuit_type": "tia",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 2",
+    "evidence": [
+      "p. 2, Fig. 2 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "transimpedance_gain",
+      "operator": "=",
+      "value": 800.0,
+      "unit": "Ω",
+      "evidence": [
+        "p. 5, TABLE II",
+        "p. 1, Abstract",
+        "p. 4, Sec. IV"
+      ]
+    },
+    {
+      "metric": "bandwidth_3db",
+      "operator": "=",
+      "value": 950000000.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 4, Sec. IV"
+      ]
+    },
+    {
+      "metric": "bandwidth_3db",
+      "operator": "=",
+      "value": 860000000.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 5, TABLE II",
+        "p. 4, Sec. IV",
+        "p. 5, Sec. V"
+      ]
+    },
+    {
+      "metric": "bandwidth_3db",
+      "operator": "=",
+      "value": 1014000000.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 4, Sec. IV"
+      ]
+    },
+    {
+      "metric": "input_impedance",
+      "operator": "=",
+      "value": 50.0,
+      "unit": "Ω",
+      "evidence": [
+        "p. 5, Sec. IV",
+        "p. 5, Sec. IV"
+      ]
+    },
+    {
+      "metric": "input_noise",
+      "operator": "=",
+      "value": 6.3e-12,
+      "unit": "A/√Hz",
+      "evidence": [
+        "p. 5, TABLE II",
+        "p. 1, Abstract"
+      ]
+    },
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 0.085,
+      "unit": "W",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 5, Sec. IV",
+        "p. 5, TABLE II"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "parameter": "feature_size",
+      "value": 6e-07,
+      "unit": "m",
+      "evidence": [
+        "p. 5, TABLE II",
+        "p. 1, Abstract",
+        "p. 1, Sec. I",
+        "p. 3, Sec. IV"
+      ]
+    },
+    {
+      "parameter": "technology",
+      "value": "digital CMOS",
+      "unit": null,
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 1, Sec. I",
+        "p. 3, Sec. IV"
+      ]
+    },
+    {
+      "parameter": "vdd",
+      "value": 5.0,
+      "unit": "V",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 5, Sec. IV"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 5, TABLE II",
+    "p. 1, Abstract",
+    "p. 1, Sec. I",
+    "p. 3, Sec. IV",
+    "p. 4, Sec. IV",
+    "p. 5, Sec. IV",
+    "p. 5, Sec. V",
+    "p. 2, Fig. 2 caption"
+  ],
+  "missing_information": [
+    "simulation_conditions.temperature_C: not_stated",
+    "simulation_conditions.corner: not_stated"
+  ]
+}

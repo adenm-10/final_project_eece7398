@@ -1,0 +1,152 @@
+{
+  "source": {
+    "paper": "1506898",
+    "title": "A 5-GHz Fully Integrated Full PMOS Low-Phase-Noise LC VCO"
+  },
+  "circuit_type": "vco",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 1",
+    "evidence": [
+      "p. 2, Fig. 1 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 0.0135,
+      "unit": "W",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 4, TABLE II",
+        "p. 4, TABLE I"
+      ]
+    },
+    {
+      "metric": "tuning_range",
+      "operator": "=",
+      "value": 550000000.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 4, TABLE II",
+        "p. 1, Abstract",
+        "p. 3, Sec. III",
+        "p. 4, Sec. IV"
+      ]
+    },
+    {
+      "metric": "oscillation_frequency",
+      "operator": "=",
+      "value": 34000000.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 3, Sec. III"
+      ]
+    },
+    {
+      "metric": "offset",
+      "operator": "=",
+      "value": 0.5,
+      "unit": "V",
+      "evidence": [
+        "p. 3, Sec. III"
+      ]
+    },
+    {
+      "metric": "supply_current",
+      "operator": "=",
+      "value": 0.005,
+      "unit": "A",
+      "evidence": [
+        "p. 4, Sec. IV"
+      ]
+    },
+    {
+      "metric": "oscillation_frequency",
+      "operator": "=",
+      "value": 5400000000.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 4, TABLE II"
+      ]
+    },
+    {
+      "metric": "phase_noise",
+      "operator": "=",
+      "value": -97.0,
+      "unit": "dBc/Hz",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 4, Sec. IV",
+        "p. 4, TABLE II",
+        "p. 3, Sec. III"
+      ]
+    },
+    {
+      "metric": "phase_noise",
+      "operator": "=",
+      "value": -117.0,
+      "unit": "dBc/Hz",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 4, Sec. IV",
+        "p. 3, Sec. III",
+        "p. 4, TABLE II"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "parameter": "feature_size",
+      "value": 3.5e-07,
+      "unit": "m",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 1, Sec. I",
+        "p. 3, Sec. III"
+      ]
+    },
+    {
+      "parameter": "technology",
+      "value": "BiCMOS SiGe",
+      "unit": null,
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 1, Sec. I",
+        "p. 3, Sec. III",
+        "p. 4, TABLE I"
+      ]
+    },
+    {
+      "parameter": "vdd",
+      "value": 2.7,
+      "unit": "V",
+      "evidence": [
+        "p. 4, TABLE II",
+        "p. 1, Abstract",
+        "p. 4, Sec. IV",
+        "p. 3, Sec. III"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 1, Abstract",
+    "p. 1, Sec. I",
+    "p. 3, Sec. III",
+    "p. 4, TABLE I",
+    "p. 4, TABLE II",
+    "p. 4, Sec. IV",
+    "p. 2, Fig. 1 caption"
+  ],
+  "missing_information": [
+    "simulation_conditions.temperature_C: not_stated",
+    "simulation_conditions.corner: not_stated"
+  ]
+}

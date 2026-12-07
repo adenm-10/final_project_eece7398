@@ -1,0 +1,988 @@
+{
+  "source": {
+    "paper_id": "1362834",
+    "title": "An Ultrawideband CMOS Low-Noise Amplifier for 3.1–10.6-GHz Wireless Receivers",
+    "doi": "10.1109/JSSC.2004.836338",
+    "year": 2004
+  },
+  "designs": [
+    {
+      "variant": "STD",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "lna",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 3",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    },
+    {
+      "variant": "TW",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "lna",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 3",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "all",
+      "metric": "NF",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 3.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "3 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e1"
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "range",
+      "value": {
+        "min": 3100000000.0,
+        "max": 10600000000.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "3.1–10.6 GHz",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e4"
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "current",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 0.005,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "5 mA",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e5"
+      ]
+    },
+    {
+      "variant": "STD",
+      "metric": "Gmax",
+      "metric_id": "power_gain",
+      "operator": "=",
+      "value": 9.3,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "9.3",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e9",
+        "e10",
+        "e11"
+      ]
+    },
+    {
+      "variant": "STD",
+      "metric": "3-dB bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "range",
+      "value": {
+        "min": 2300000000.0,
+        "max": 9200000000.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "2.3–9.2 GHz",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e12"
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "Group delay",
+      "metric_id": "group_delay",
+      "operator": "range",
+      "value": {
+        "min": 2e-10,
+        "max": 1.3e-10
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "s",
+      "raw": "200 to 130 ps",
+      "conditions": "frequencies increasing from 3 to 4 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e13"
+      ]
+    },
+    {
+      "variant": "STD",
+      "metric": "NF",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 4.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "4.0 dB",
+      "conditions": "minimum",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e14"
+      ]
+    },
+    {
+      "variant": "TW",
+      "metric": "NF",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 4.2,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "4.2 dB",
+      "conditions": "minimum",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e14"
+      ]
+    },
+    {
+      "variant": "STD",
+      "metric": "NF",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 5.2,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "5.2 dB",
+      "conditions": "average",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e15"
+      ]
+    },
+    {
+      "variant": "TW",
+      "metric": "NF",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 5.3,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "5.3 dB",
+      "conditions": "average",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e15"
+      ]
+    },
+    {
+      "variant": "STD",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": ">=",
+      "value": -8.2,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "higher than − 8.2 dBm",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e16"
+      ]
+    },
+    {
+      "variant": "TW",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": ">=",
+      "value": -10.8,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "−10.8 dBm",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e16"
+      ]
+    },
+    {
+      "variant": "STD",
+      "metric": "IIP2",
+      "metric_id": "iip2",
+      "operator": ">=",
+      "value": -3.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "higher than − 3 dBm",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e17"
+      ]
+    },
+    {
+      "variant": "TW",
+      "metric": "IIP2",
+      "metric_id": "iip2",
+      "operator": ">=",
+      "value": -10.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "−10 dBm",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e17"
+      ]
+    },
+    {
+      "variant": "STD",
+      "metric": "S11",
+      "metric_id": "s11",
+      "operator": "<=",
+      "value": -9.9,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "< −9.9",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e10",
+        "e22",
+        "e23",
+        "e24"
+      ]
+    },
+    {
+      "variant": "STD",
+      "metric": "NFmin",
+      "metric_id": "noise_figure_min",
+      "operator": "=",
+      "value": 4.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "4.0",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e10",
+        "e25"
+      ]
+    },
+    {
+      "variant": "STD",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": "=",
+      "value": -6.7,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "-6.7*",
+      "conditions": "at 6 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e10",
+        "e26",
+        "e27"
+      ]
+    },
+    {
+      "variant": "STD",
+      "metric": "ICP",
+      "metric_id": "p1db_in",
+      "operator": "=",
+      "value": -15.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "-15*",
+      "conditions": "at 6 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e27",
+        "e28"
+      ]
+    },
+    {
+      "variant": "STD",
+      "metric": "Pdiss",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.009000000000000001,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "9",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e8",
+        "e10",
+        "e29",
+        "e30"
+      ]
+    },
+    {
+      "variant": "TW",
+      "metric": "S11",
+      "metric_id": "s11",
+      "operator": "<=",
+      "value": -9.4,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "< −9.4",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e32"
+      ]
+    },
+    {
+      "variant": "TW",
+      "metric": "Gmax",
+      "metric_id": "power_gain",
+      "operator": "=",
+      "value": 10.4,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "10.4",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e33"
+      ]
+    },
+    {
+      "variant": "TW",
+      "metric": "NFmin",
+      "metric_id": "noise_figure_min",
+      "operator": "=",
+      "value": 4.2,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "4.2",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e34"
+      ]
+    },
+    {
+      "variant": "TW",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": "=",
+      "value": -8.8,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "-8.8*",
+      "conditions": "at 6 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e35"
+      ]
+    },
+    {
+      "variant": "TW",
+      "metric": "ICP",
+      "metric_id": "p1db_in",
+      "operator": "=",
+      "value": -18.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "-18*",
+      "conditions": "at 6 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e36"
+      ]
+    },
+    {
+      "variant": "TW",
+      "metric": "Pdiss",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.009000000000000001,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "9",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e37"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "all",
+      "parameter": "load_resistance",
+      "operator": "=",
+      "value": 50.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Ω",
+      "raw": "50 Ω",
+      "status": "stated",
+      "evidence_ids": [
+        "e2"
+      ]
+    },
+    {
+      "variant": "all",
+      "parameter": "vdd",
+      "operator": "=",
+      "value": 1.8,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "1.8 V",
+      "status": "stated",
+      "evidence_ids": [
+        "e8"
+      ]
+    },
+    {
+      "variant": "all",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 1.8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.18 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "e10",
+        "e18",
+        "e19",
+        "e20",
+        "e21",
+        "e31"
+      ]
+    },
+    {
+      "variant": "all",
+      "parameter": "technology",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "e10",
+        "e18",
+        "e19",
+        "e20",
+        "e21",
+        "e31"
+      ]
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "all",
+      "name": "ID",
+      "kind": "bias_current",
+      "component_ref": "ID",
+      "value": 0.005,
+      "unit": "A",
+      "raw": "5 mA",
+      "status": "stated",
+      "evidence_ids": [
+        "e3"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "Lg",
+      "kind": "inductance",
+      "component_ref": "Lg",
+      "value": 1.4e-09,
+      "unit": "H",
+      "raw": "1.4 nH",
+      "status": "stated",
+      "evidence_ids": [
+        "e6"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "Ls",
+      "kind": "inductance",
+      "component_ref": "Ls",
+      "value": 6.8e-10,
+      "unit": "H",
+      "raw": "680 pH",
+      "status": "stated",
+      "evidence_ids": [
+        "e6"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "Cp",
+      "kind": "capacitance",
+      "component_ref": "Cp",
+      "value": 1e-13,
+      "unit": "F",
+      "raw": "100 fF",
+      "status": "stated",
+      "evidence_ids": [
+        "e6"
+      ]
+    },
+    {
+      "variant": "all",
+      "name": "LL",
+      "kind": "inductance",
+      "component_ref": "LL",
+      "value": 2.6e-09,
+      "unit": "H",
+      "raw": "2.6 nH",
+      "status": "stated",
+      "evidence_ids": [
+        "e7"
+      ]
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": "both",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "This results in a degradation of the overall noise performance, as the minimum achievable NF is 3 dB."
+    },
+    {
+      "id": "e2",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "The external output voltage ����t is related to the output voltage of the ampliﬁer by is the external load resistance, i.e., 50 Ω."
+    },
+    {
+      "id": "e3",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. III",
+      "quote": "In particular, for ID = 5 mA, the best noise performance is achieved if 2�0 < W < µm."
+    },
+    {
+      "id": "e4",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "(b) NF set by M1 only (solid line), by M 1 and input network (dashed line), and by all circuit components (dash–dotted line). ﬁlter are obtained by denormalization, setting the appropriate bandwidth (3.1–10.6 GHz) and center frequency (5.7 GHz)."
+    },
+    {
+      "id": "e5",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "For a given current budget (5 mA), it is sized so that the contributions of thermal and induced gate noise are balanced."
+    },
+    {
+      "id": "e6",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "Simulation helps in choosing the ﬁnal values of the components: Lg =1.4 nH, Ls =680 pH, and Cp =100 fF."
+    },
+    {
+      "id": "e7",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "The values for the components of the load are: LL =2.6 nH, and RL = �0 Ω."
+    },
+    {
+      "id": "e8",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "Using a power supply Vdd = 1.8 V, the core power consumption is 9 mW."
+    },
+    {
+      "id": "e9",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "STD LNA | Gmax [dB] | 9.3"
+    },
+    {
+      "id": "e10",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "Fabricated in a 0.18-µ m CMOS process, the IC prototype achieves a power gain of 9.3 dB with an input match of −10 dB over the band, a minimum noise ﬁgure of 4 dB, and an IIP3 of − 6.7 dBm while consuming 9 mW."
+    },
+    {
+      "id": "e11",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The maximum power gain is 9.3 and 10.4 dB for the STD and TW transistors, respec- tively."
+    },
+    {
+      "id": "e12",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The −3-dB bandwidth is 2.3–9.2 GHz for the STD LNA, while the application of the triple-well brings it to 2.4–9.5 GHz."
+    },
+    {
+      "id": "e13",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "Group delay decreases from 200 to 130 ps for frequencies in- creasing from 3 to 4 GHz, while it ﬂattens to 120 ps with a 10-ps ripple in the 4–11-GHz range for both ampliﬁers."
+    },
+    {
+      "id": "e14",
+      "page": 8,
+      "pages": [
+        8,
+        9
+      ],
+      "locator": "Sec. V",
+      "quote": "The minimum NF is as low as 4.0 dB (STD) and 4.2 dB (TW), the STD LNA having a slightly better performance."
+    },
+    {
+      "id": "e15",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. V",
+      "quote": "The average NF is 5.2 dB (STD) and 5.3 dB (TW)."
+    },
+    {
+      "id": "e16",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. V",
+      "quote": "In the 4–8-GHz range, IIP3 is higher than − 8.2 dBm (STD) and −10.8 dBm (TW)."
+    },
+    {
+      "id": "e17",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. V",
+      "quote": "In the 4–8-GHz range, IIP2 is higher than − 3 dBm (STD) and −10 dBm (TW)."
+    },
+    {
+      "id": "e18",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "STD LNA | Tech. | 0.18 µm CMOS"
+    },
+    {
+      "id": "e19",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "This paper focuses on the design and implementation of a low-noise ampliﬁer (LNA) in a 0.18-µ m CMOS technology for the receiver path of a UWB system."
+    },
+    {
+      "id": "e20",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "Prototypes have been fabricated in a 0.18- µm CMOS process."
+    },
+    {
+      "id": "e21",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. VI",
+      "quote": "The effectiveness of our approach is supported by experiments carried out on LNA prototypes implemented in a 0.18-µ m CMOS technology."
+    },
+    {
+      "id": "e22",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "STD LNA | S11 [dB] | < −9.9"
+    },
+    {
+      "id": "e23",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "As a consequence, the maximum input capacitance that can be tolerated to achieve an input reﬂection coefﬁcient equal to ��� = − 10 dB at � = 10 GHz is as low as C = (1/�Rs�) ����2/(1 − ���2) = 200 fF."
+    },
+    {
+      "id": "e24",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "Given a target input reﬂection coefﬁcient smaller than −10 dB in-band, (2) yields a ripple �p <0.46 dB."
+    },
+    {
+      "id": "e25",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "STD LNA | NFmin [dB] | 4.0"
+    },
+    {
+      "id": "e26",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "STD LNA | IIP3 [dBm] | -6.7*"
+    },
+    {
+      "id": "e27",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. V",
+      "quote": "IIP3 is − 6.7 dBm, and the input referred 1-dB compression point (ICP) is − 15 dBm."
+    },
+    {
+      "id": "e28",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "STD LNA | ICP [dBm] | -15*"
+    },
+    {
+      "id": "e29",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "STD LNA | Pdiss [mW] | 9"
+    },
+    {
+      "id": "e30",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. VI",
+      "quote": "This allows us to achieve simultaneously a good antenna termination, low noise, high gain, and high lin- earity in a wideband fashion, while consuming only 9 mW."
+    },
+    {
+      "id": "e31",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "TW LNA | Tech. | 0.18 µm CMOS"
+    },
+    {
+      "id": "e32",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "TW LNA | S11 [dB] | < −9.4"
+    },
+    {
+      "id": "e33",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "TW LNA | Gmax [dB] | 10.4"
+    },
+    {
+      "id": "e34",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "TW LNA | NFmin [dB] | 4.2"
+    },
+    {
+      "id": "e35",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "TW LNA | IIP3 [dBm] | -8.8*"
+    },
+    {
+      "id": "e36",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "TW LNA | ICP [dBm] | -18*"
+    },
+    {
+      "id": "e37",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "TABLE II",
+      "quote": "TW LNA | Pdiss [mW] | 9"
+    },
+    {
+      "id": "e0",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 caption",
+      "quote": "Fig. 3."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

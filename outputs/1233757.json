@@ -1,0 +1,714 @@
+{
+  "source": {
+    "paper_id": "1233757",
+    "title": "A Capacitor-Free CMOS Low-Dropout Regulator With Damping-Factor-Control Frequency Compensation",
+    "doi": "10.1109/JSSC.2003.817256",
+    "year": 2003
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "ldo",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 4",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "Temperature coefficient",
+      "metric_id": "temperature_coefficient",
+      "operator": "=",
+      "value": 38.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "ppm/°C",
+      "raw": "38 ppm/°C",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "transconductance",
+      "metric_id": "transconductance",
+      "operator": "range",
+      "value": {
+        "min": 0.005,
+        "max": 0.01
+      },
+      "approximate": true,
+      "tolerance": null,
+      "unit": "A/V",
+      "raw": "about 5–10 mA/V",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e5"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Supply current",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 3.7999999999999995e-05,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "38 µA",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e6",
+        "e7"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "phase margin",
+      "metric_id": "phase_margin",
+      "operator": "=",
+      "value": 90.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "deg",
+      "raw": "90 °",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e8"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "ground current",
+      "metric_id": "quiescent_current",
+      "operator": "=",
+      "value": 3.7999999999999995e-05,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "38- µA",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e9"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "maximum output current",
+      "metric_id": "output_current",
+      "operator": "=",
+      "value": 0.1,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "100 mA",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e10"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "undershoot",
+      "metric_id": "transient_deviation",
+      "operator": "<=",
+      "value": 0.15,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "less than 150-mV",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e11"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Dropout voltage",
+      "metric_id": "dropout_voltage",
+      "operator": "=",
+      "value": 0.2,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "200 mV@100 mA",
+      "conditions": "100 mA",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e10",
+        "e14"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Settling time",
+      "metric_id": "settling_time",
+      "operator": "=",
+      "value": 2e-06,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "s",
+      "raw": "~2.0 µs",
+      "conditions": "Capacitor Free; worst case",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e15"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "PSRR",
+      "metric_id": "psrr",
+      "operator": "=",
+      "value": -60.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "-60 dB@10 Hz",
+      "conditions": "Capacitor Free; VIN = 1.5 V, IOUT = 100 mA; 10 Hz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e16"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "PSRR",
+      "metric_id": "psrr",
+      "operator": "=",
+      "value": -60.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "-60 dB@1 kHz",
+      "conditions": "Capacitor Free; VIN = 1.5 V, IOUT = 100 mA; 1 kHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e17"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "PSRR",
+      "metric_id": "psrr",
+      "operator": "=",
+      "value": -30.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "-30 dB@1 MHz",
+      "conditions": "Capacitor Free; VIN = 1.5 V, IOUT = 100 mA; 1 MHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e18",
+        "e19"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "noise density",
+      "metric_id": "output_noise",
+      "operator": "=",
+      "value": 1.8e-06,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/√Hz",
+      "raw": "1.8 µV/sqrt Hz@100 Hz",
+      "conditions": "Capacitor Free; Output spectral; VIN = 1.5 V, IOUT = 100 mA; 100 Hz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e20"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "noise density",
+      "metric_id": "output_noise",
+      "operator": "=",
+      "value": 3.7999999999999996e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/√Hz",
+      "raw": "0.38 µV/sqrt Hz@100 kHz",
+      "conditions": "Capacitor Free; Output spectral; VIN = 1.5 V, IOUT = 100 mA; 100 kHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e19",
+        "e21"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Settling time",
+      "metric_id": "settling_time",
+      "operator": "=",
+      "value": 1.6e-06,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "s",
+      "raw": "~1.6 µs",
+      "conditions": "With Capacitor; worst case",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e22"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "PSRR",
+      "metric_id": "psrr",
+      "operator": "=",
+      "value": -60.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "-60 dB@10 Hz",
+      "conditions": "With Capacitor; VIN = 1.5 V, IOUT = 100 mA; 10 Hz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e23"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "PSRR",
+      "metric_id": "psrr",
+      "operator": "=",
+      "value": -60.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "-60 dB@1 kHz",
+      "conditions": "With Capacitor; VIN = 1.5 V, IOUT = 100 mA; 1 kHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e24"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "PSRR",
+      "metric_id": "psrr",
+      "operator": "=",
+      "value": -38.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "-38 dB@1 MHz",
+      "conditions": "With Capacitor; VIN = 1.5 V, IOUT = 100 mA; 1 MHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e25"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "noise density",
+      "metric_id": "output_noise",
+      "operator": "=",
+      "value": 1.8e-06,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/√Hz",
+      "raw": "1.8 µV/sqrt Hz@100 Hz",
+      "conditions": "With Capacitor; Output spectral; VIN = 1.5 V, IOUT = 100 mA; 100 Hz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e26"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "noise density",
+      "metric_id": "output_noise",
+      "operator": "=",
+      "value": 2e-08,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/√Hz",
+      "raw": "0.02 µV/sqrt Hz@100 kHz",
+      "conditions": "With Capacitor; Output spectral; VIN = 1.5 V, IOUT = 100 mA; 100 kHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e27"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 6e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.6-µm",
+      "status": "stated",
+      "evidence_ids": [
+        "e1"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "technology",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "vdd",
+      "operator": "range",
+      "value": {
+        "min": 1.5,
+        "max": 4.5
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "1.5 to 4.5 V",
+      "status": "stated",
+      "evidence_ids": [
+        "e12",
+        "e13"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "both",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The pro- posed LDO has been implemented in a commercial 0.6-µ m CMOS technology, and the active chip area is 568 µm × 541 µm."
+    },
+    {
+      "id": "e2",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Technology | 0.6-m CMOS"
+    },
+    {
+      "id": "e3",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Temperature coefficient | 38 ppm/°C"
+    },
+    {
+      "id": "e4",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The total error of the output voltage due to line and load variations is less than ±0.25%, and the temperature coefficient is 38 ppm/° C."
+    },
+    {
+      "id": "e5",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "Therefore, the worst case stability occurs at zero load-current condition as the transconductance is minimum (about 5–10 mA/V, typically) when only a current equaled to V��T/(R�1 + R�2) ≈ 1 � µ A drains from the power transistor."
+    },
+    {
+      "id": "e6",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Supply current | 38 µA"
+    },
+    {
+      "id": "e7",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "When I��T = 0 , the current drain from the power transistor is V��T/(R�1+R�2) , which is less than 1–5 µA for low-power LDO designs."
+    },
+    {
+      "id": "e8",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. III",
+      "quote": "The transfer function is given by As shown in Fig. 6(c), pole-zero cancellation is automatically achieved by �f , and thus, the theoretical phase margin is 90 °."
+    },
+    {
+      "id": "e9",
+      "page": 10,
+      "pages": [
+        10
+      ],
+      "locator": "Sec. IV",
+      "quote": "The LDO is capable of operating down to 1.5 V and consumes only 38- µA ground current."
+    },
+    {
+      "id": "e10",
+      "page": 10,
+      "pages": [
+        10
+      ],
+      "locator": "Sec. IV",
+      "quote": "The maximum output current is 100 mA with a dropout voltage of 200 mV."
+    },
+    {
+      "id": "e11",
+      "page": 11,
+      "pages": [
+        11
+      ],
+      "locator": "Sec. IV",
+      "quote": "Moreover, the fast response time is beneficial for reducing the overshoot and undershoot, and a less than 150-mV deviation is recorded for the worst case scenario."
+    },
+    {
+      "id": "e12",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Supply voltage | 1.5 to 4.5 V"
+    },
+    {
+      "id": "e13",
+      "page": 11,
+      "pages": [
+        11
+      ],
+      "locator": "Sec. IV",
+      "quote": "The supply voltage changes be- tween 1.5 and 4.5 V in 6 µ s."
+    },
+    {
+      "id": "e14",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Dropout voltage | 200 mV@100 mA"
+    },
+    {
+      "id": "e15",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Capacitor Free | Settling time (worst case) | ~2.0 µs"
+    },
+    {
+      "id": "e16",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Capacitor Free | PSRR (VIN = 1.5 V, IOUT = 100 mA) | -60 dB@10 Hz"
+    },
+    {
+      "id": "e17",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Capacitor Free | PSRR (VIN = 1.5 V, IOUT = 100 mA) | -60 dB@1 kHz"
+    },
+    {
+      "id": "e18",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Capacitor Free | PSRR (VIN = 1.5 V, IOUT = 100 mA) | -30 dB@1 MHz"
+    },
+    {
+      "id": "e19",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The power-supply rejection ratio at 1 MHz is −30 dB, and the output noise spectral densities at 100 Hz and 100 kHz are 1.8 and 0.38 µ V/ √Hz, respectively."
+    },
+    {
+      "id": "e20",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Capacitor Free | Output spectral noise density (VIN = 1.5 V, IOUT = 100 mA) | 1.8 µV/sqrt Hz@100 Hz"
+    },
+    {
+      "id": "e21",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Capacitor Free | Output spectral noise density (VIN = 1.5 V, IOUT = 100 mA) | 0.38 µV/sqrt Hz@100 kHz"
+    },
+    {
+      "id": "e22",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "With Capacitor | Settling time (worst case) | ~1.6 µs"
+    },
+    {
+      "id": "e23",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "With Capacitor | PSRR (VIN = 1.5 V, IOUT = 100 mA) | -60 dB@10 Hz"
+    },
+    {
+      "id": "e24",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "With Capacitor | PSRR (VIN = 1.5 V, IOUT = 100 mA) | -60 dB@1 kHz"
+    },
+    {
+      "id": "e25",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "With Capacitor | PSRR (VIN = 1.5 V, IOUT = 100 mA) | -38 dB@1 MHz"
+    },
+    {
+      "id": "e26",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "With Capacitor | Output spectral noise density (VIN = 1.5 V, IOUT = 100 mA) | 1.8 µV/sqrt Hz@100 Hz"
+    },
+    {
+      "id": "e27",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "With Capacitor | Output spectral noise density (VIN = 1.5 V, IOUT = 100 mA) | 0.02 µV/sqrt Hz@100 kHz"
+    },
+    {
+      "id": "e0",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Fig. 4 caption",
+      "quote": "Fig. 4."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.power",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.line_regulation",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.load_regulation",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

@@ -1,0 +1,1543 @@
+{
+  "source": {
+    "paper_id": "1424225",
+    "title": "Area-Efficient Linear Regulator With Ultra-Fast Load Regulation",
+    "doi": "10.1109/JSSC.2004.842831",
+    "year": 2005
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": "Main fabricated replica-biased regulator, 20 parallel P-stages rated 100 mA. Active/turbo/standby are digitally controlled operating modes. Two distributed 50-mA blocks implement the same regulator; not separate paper variants.",
+      "circuit_type": "ldo",
+      "function": "Fully integrated linear supply regulation for multisupply-voltage microprocessors and rapidly varying digital CMOS loads.",
+      "topology_ref": {
+        "value": "Replica-biased unity-gain P-stage buffers with local single-stage fast load regulation; slow reference-tracking loop, N-stage pre-driver and voltage positioning.",
+        "structures": "20 parallel 5-mA P-stages; PMOS pull-up M0, super source follower M0/M2, common-gate M4; A0 replica control amplifier, PSR replica and complementary N-stage; on-chip MOS decoupling with tuned ESR.",
+        "figure": "Fig. 3",
+        "evidence_ids": [
+          "E02",
+          "E03",
+          "E04",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E19",
+          "E20",
+          "E21",
+          "E22",
+          "E23",
+          "E24"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "output variation",
+      "metric_id": "output_variation",
+      "operator": "=",
+      "value": 10.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "%",
+      "raw": "10 %",
+      "conditions": "source metric: Acceptable line/load output variation; peak-to-peak",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E02",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "output variation",
+        "printed_value": "10",
+        "metric_match": "output variation"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "integration capacitance budget (not in list)",
+      "metric_id": null,
+      "operator": "=",
+      "value": 1e-09,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "F",
+      "raw": "~1 nF",
+      "conditions": "source metric: Approximate integration capacitance budget",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E11",
+        "E12",
+        "E13",
+        "E14"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "integration capacitance budget (not in list)",
+        "printed_value": "~1",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'integration capacitance budget (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "response time",
+      "metric_id": "transient_response_time",
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Very fast transient response with fully integrated small-area PMOS output stage",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E02",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "response time",
+        "printed_value": "minimize",
+        "metric_match": "response time"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Very fast transient response with fully integrated small-area PMOS output stage",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E02",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "area",
+        "printed_value": "minimize",
+        "metric_match": "area"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "transient deviation",
+      "metric_id": "transient_deviation",
+      "operator": "=",
+      "value": 0.09,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "90 mV",
+      "conditions": "Active; 0↔100-mA step; 30 MHz; 100-ps edges; 0.6 nF; peak-to-peak; source metric: Peak-to-peak output droop",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transient deviation",
+        "printed_value": "90",
+        "metric_match": "transient deviation"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "current efficiency",
+      "metric_id": "current_efficiency",
+      "operator": "=",
+      "value": 94.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "%",
+      "raw": "94 %",
+      "conditions": "100-mA rating; prose rounded; Table I 94.3% separately identified; source metric: Active current efficiency",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E22",
+        "E23",
+        "E24"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "current efficiency",
+        "printed_value": "94",
+        "metric_match": "current efficiency"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "current efficiency",
+      "metric_id": "current_efficiency",
+      "operator": "=",
+      "value": 89.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "%",
+      "raw": "89 %",
+      "conditions": "100-mA rating; source metric: Turbo current efficiency",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E22",
+        "E23",
+        "E24"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "current efficiency",
+        "printed_value": "89",
+        "metric_match": "current efficiency"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "quiescent current",
+      "metric_id": "quiescent_current",
+      "operator": "=",
+      "value": 0.006,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "6 mA",
+      "conditions": "Table I This Work; baseline",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 3,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "quiescent current",
+        "printed_value": "6",
+        "metric_match": "quiescent current"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "current efficiency",
+      "metric_id": "current_efficiency",
+      "operator": "=",
+      "value": 94.3,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "%",
+      "raw": "94.3 %",
+      "conditions": "Table I This Work; distinct precision from prose 94%; source metric: Current efficiency, summary",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 4,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "current efficiency",
+        "printed_value": "94.3",
+        "metric_match": "current efficiency"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "dropout voltage",
+      "metric_id": "dropout_voltage",
+      "operator": "=",
+      "value": 0.2,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "0.2 V",
+      "conditions": "100-mA output current; abstract; source metric: Minimum dropout",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E11",
+        "E12",
+        "E13",
+        "E14"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 5,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "dropout voltage",
+        "printed_value": "0.2",
+        "metric_match": "dropout voltage"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "transient deviation",
+      "metric_id": "transient_deviation",
+      "operator": "=",
+      "value": 0.06,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "~60 mV",
+      "conditions": "500-MHz context; trapezoidal load, not sinusoidal; peak-to-peak; source metric: Output droop at higher load frequency",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 6,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transient deviation",
+        "printed_value": "~60",
+        "metric_match": "transient deviation"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 8e-09,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.008 mm²",
+      "conditions": "100-mA regulator; excludes separately reported decoupling-capacitor area; fabricated layout; no area calculated; source metric: Regulator circuit area",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 7,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "area",
+        "printed_value": "0.008",
+        "metric_match": "area"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 4e-09,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.004 mm²",
+      "conditions": "Subset of the0.008-mm² regulator area; do not add to it; fabricated layout; no area calculated; source metric: Output-stage area",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 8,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "area",
+        "printed_value": "0.004",
+        "metric_match": "area"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 9e-08,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.090 mm²",
+      "conditions": "On-chip0.6-nF capacitor; separate from regulator area; fabricated layout; no area calculated; source metric: Decoupling-capacitor area",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 9,
+        "page": 4,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "area",
+        "printed_value": "0.090",
+        "metric_match": "area"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "process",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E11",
+        "E12",
+        "E13",
+        "E14"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "process",
+        "printed_value": "CMOS"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'CMOS' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 9e-08,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "90 nm",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E11",
+        "E12",
+        "E13",
+        "E14"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "90"
+      }
+    },
+    {
+      "variant": "main",
+      "parameter": "supply voltage",
+      "operator": "=",
+      "value": 1.2,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "1.2 V",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E06",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "supply voltage",
+        "printed_value": "1.2"
+      }
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "main",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "CDIE",
+      "value": 6e-10,
+      "unit": "F",
+      "raw": "0.6 nF",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E19",
+        "E20",
+        "E21",
+        "E06",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "capacitance",
+        "printed_value": "0.6"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "CCOMP",
+      "value": 1.2e-13,
+      "unit": "F",
+      "raw": "120 fF",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E19",
+        "E20",
+        "E21"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "capacitance",
+        "printed_value": "120"
+      }
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": null,
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [
+      "dc",
+      "ac",
+      "tran"
+    ],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Source Type: Both: measured full regulator; output-impedance/capacitance tradeoffs simulated. Internal A0 values not promoted to regulator performance.",
+        "evidence_ids": [
+          "E03",
+          "E19",
+          "E20",
+          "E21",
+          "E06",
+          "E32",
+          "E33",
+          "E34",
+          "E35",
+          "E36",
+          "E37",
+          "E38",
+          "E39",
+          "E40",
+          "E41",
+          "E42",
+          "E43",
+          "E44",
+          "E45",
+          "E46"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Temperature: Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Process Corner: Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Analysis Type: DC output/current-efficiency; transient load step; 1–600-MHz load-frequency sweep; simulated output impedance and design tradeoffs.",
+        "evidence_ids": [
+          "E03",
+          "E19",
+          "E20",
+          "E21",
+          "E06",
+          "E32",
+          "E33",
+          "E34",
+          "E35",
+          "E36",
+          "E37",
+          "E38",
+          "E39",
+          "E40",
+          "E41",
+          "E42",
+          "E43",
+          "E44",
+          "E45",
+          "E46"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Other Conditions: Wafer probe; three 50-Ω RF probes, 20-GHz bandwidth; DC taps through 4.7-kΩ series resistors. On-die programmable load calibrated; 30-MHz, 50% duty load clock; 0↔100 mA with 100-ps rise/fall in active mode. Ground bounce subtracted for on-die voltages.",
+        "evidence_ids": [
+          "E04",
+          "E22",
+          "E23",
+          "E24",
+          "E05",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Conditional turbo capacitance claim: Author states 0.6→0.3 nF is possible if the load supplies a control signal before a rapid load-current transient, temporarily enabling turbo. Conditional design/mode statement; not the 0.6-nF baseline measurement setup.",
+        "evidence_ids": [
+          "E08",
+          "E10"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Additional topology references: Fig. 3 whole block diagram (p.3); Fig. 5 P-stage; Fig. 9 power management and Fig. 10 A0 (p.4); Fig. 11 N-stage (p.5). Fig. 12 is test load, not regulator architecture.",
+        "evidence_ids": [
+          "E02",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E04",
+          "E22",
+          "E23",
+          "E24"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Nominal output voltage: 0.9 V",
+        "evidence_ids": [
+          "E01",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E06",
+          "E32",
+          "E33",
+          "E34",
+          "E35",
+          "E36",
+          "E37",
+          "E38",
+          "E39",
+          "E40",
+          "E41",
+          "E42",
+          "E43",
+          "E44",
+          "E45",
+          "E46"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Baseline output current rating: 100 mA",
+        "evidence_ids": [
+          "E02",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E06",
+          "E32",
+          "E33",
+          "E34",
+          "E35",
+          "E36",
+          "E37",
+          "E38",
+          "E39",
+          "E40",
+          "E41",
+          "E42",
+          "E43",
+          "E44",
+          "E45",
+          "E46"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Digital quiescent-current control — TURBO / STANDBY; Fig. 9: Logic controls; standby keeps 2 P-stages active —",
+        "evidence_ids": [
+          "E03",
+          "E19",
+          "E20",
+          "E21",
+          "E04",
+          "E22",
+          "E23",
+          "E24"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Capacitor ESR design control: CDIE channel length; Tuned by channel length; absolute L not stated; —",
+        "evidence_ids": [
+          "E03",
+          "E19",
+          "E20",
+          "E21"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Parallel output-stage count: PS0–PS19; 20; each rated 5 mA; count / mA",
+        "evidence_ids": [
+          "E02",
+          "E15",
+          "E16",
+          "E17",
+          "E18"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Response time (author-calculated) (not in list): 0.54; ns; Status calculated: TR=C×ΔV/IMAX = 0.6 nF×90 mV/100 mA; not direct oscilloscope settling time; source metric: Response time (author-calculated); Author-calculated",
+        "evidence_ids": [
+          "E06",
+          "E32",
+          "E33",
+          "E34",
+          "E35",
+          "E36",
+          "E37",
+          "E38",
+          "E39",
+          "E40",
+          "E41",
+          "E42",
+          "E43",
+          "E44",
+          "E45",
+          "E46"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E08",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "E28",
+      "E29",
+      "E30",
+      "E31",
+      "E32",
+      "E33",
+      "E34",
+      "E35",
+      "E36",
+      "E37",
+      "E38",
+      "E39",
+      "E40",
+      "E41",
+      "E42",
+      "E43",
+      "E44",
+      "E45",
+      "E46"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "We demonstrate a fully integrated linear regulator for multisupply voltage microprocessors implemented in a 90 nm CMOS technology."
+    },
+    {
+      "id": "E11",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "For a 1.2-V input voltage and 0.9-V output voltage the regulator enables a 90 mVP-P output droop for a 100-mA load step with only a small on-chip decoupling capacitor of 0.6 nF."
+    },
+    {
+      "id": "E12",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "By using a PMOS pull-up transistor in the output stage we achieved a small regulator area of 0.008 mm² and a minimum dropout voltage of 0.2 V for 100 mA of output current."
+    },
+    {
+      "id": "E13",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "Since our goal was to fully integrate the regulator on the same chip with the load circuit, the available silicon area for ∼100-mA rating limits the size of the output decoupling capacitor of the regulator to about 1 nF, if implemented as a thin gate oxide capacitor, which consumes die area and oxide leakage power."
+    },
+    {
+      "id": "E14",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "For biasing of digital CMOS circuits, a 10% P-P variation across the line and load variations is acceptable."
+    },
+    {
+      "id": "E02",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. II-D",
+      "quote": "Each P-stage was rated for a 5-mA output current."
+    },
+    {
+      "id": "E15",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. II-D",
+      "quote": "Output drive of 100 mA is achieved by connecting 20 P-stages PS[0:19] in parallel."
+    },
+    {
+      "id": "E16",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. II-D",
+      "quote": "With a 90-mV droop on VOUT, the noise coupled to VSET should not exceed 5 mV, which can be achieved by adding a decoupling capacitor of several picofarads."
+    },
+    {
+      "id": "E17",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Fig. 3 caption",
+      "quote": "Complete block diagram of the fast linear regulator."
+    },
+    {
+      "id": "E18",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. II-E",
+      "quote": "Voltage positioning is easily implemented in replica-biased designs by adjusting the gain of the load regulation loop so that the dc and ac droops are equal."
+    },
+    {
+      "id": "E03",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III-A",
+      "quote": "Capacitor CDIE is implemented as a PMOS inversion-mode gate capacitor."
+    },
+    {
+      "id": "E19",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III-A",
+      "quote": "The ESR was tuned by adjusting the channel length."
+    },
+    {
+      "id": "E20",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III-B",
+      "quote": "The operational amplifier A0 utilizes cascode feedback compensation [8], which helps reduce the size of the compensation capacitor CCOMP to 120 fF (Fig. 10)."
+    },
+    {
+      "id": "E21",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Fig. 9 caption",
+      "quote": "P-stage unity-gain buffer with power-management."
+    },
+    {
+      "id": "E04",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "The chip was wafer-probed using a Cascade MicroTech probe card."
+    },
+    {
+      "id": "E22",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "The on-die voltages VIN, VOUT, and VSS were connected to three 50-Ω RF probes with a 20-GHz bandwidth."
+    },
+    {
+      "id": "E23",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "The dc voltages were tapped from each RF trace via a 4.7-kΩ series resistor and measured by a precision voltmeter."
+    },
+    {
+      "id": "E24",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV-A",
+      "quote": "Fig. 14 shows output and current efficiency as a function of load current in the active mode with the output rating of 100 mA and current efficiency of 94%, in the turbo mode with the rating of 100 mA and current efficiency of 89%, and in the standby mode with the rating reduced to 10 mA by keeping only two P-stages active."
+    },
+    {
+      "id": "E05",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV-B",
+      "quote": "Fig. 15 shows the transient measurements with an external 30-MHz load clock with a 50% duty cycle."
+    },
+    {
+      "id": "E25",
+      "page": 5,
+      "pages": [
+        5,
+        6
+      ],
+      "locator": "Sec. IV-B",
+      "quote": "The rise and fall times of the load current were 100 ps, and the amplitude changed between 0 and 100 mA according to the intervals overlaid in Fig. 14."
+    },
+    {
+      "id": "E26",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 15 caption",
+      "quote": "Measured response to load step of 100 mA at 30 MHz with rise time of 100 ps in the active mode."
+    },
+    {
+      "id": "E27",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 15 caption",
+      "quote": "Voltages VIN, VOUT, and VSS were probed simultaneously."
+    },
+    {
+      "id": "E28",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 15 caption",
+      "quote": "Ground bounce was subtracted to produce on-die voltages."
+    },
+    {
+      "id": "E29",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 15 printed annotation",
+      "quote": "90mV (10%)"
+    },
+    {
+      "id": "E30",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV-B",
+      "quote": "Although the load current is trapezoidal rather than sinusoidal, the peak-to-peak droop in Fig. 16 is about 60 mV, which is much less than the 90-mV droop in Fig. 15."
+    },
+    {
+      "id": "E31",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV-B",
+      "quote": "We performed a frequency sweep of the load current from 1 to 600 MHz (Fig. 16)."
+    },
+    {
+      "id": "E06",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I, This work",
+      "quote": "Year | 2004"
+    },
+    {
+      "id": "E32",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I, This work",
+      "quote": "Technology [µm] | 0.09"
+    },
+    {
+      "id": "E33",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I, This work",
+      "quote": "VIN [V] | 1.2"
+    },
+    {
+      "id": "E34",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I, This work",
+      "quote": "VOUT [V] | 0.9"
+    },
+    {
+      "id": "E35",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I, This work",
+      "quote": "IMAX [mA] | 100"
+    },
+    {
+      "id": "E36",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I, This work",
+      "quote": "IQ [mA] | 6"
+    },
+    {
+      "id": "E37",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I, This work",
+      "quote": "Current efficiency η [%] | 94.3"
+    },
+    {
+      "id": "E38",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I, This work",
+      "quote": "ΔVOUT [mV] | 90"
+    },
+    {
+      "id": "E39",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I, This work",
+      "quote": "Response time TR [µs] | 0.00054"
+    },
+    {
+      "id": "E40",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I, This work",
+      "quote": "Decoupling C [µF] | 0.00060"
+    },
+    {
+      "id": "E41",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I, This work",
+      "quote": "FOM1 [ns] | 0.032"
+    },
+    {
+      "id": "E42",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I, This work",
+      "quote": "FO4 delay [ns] | 0.023"
+    },
+    {
+      "id": "E43",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I, This work",
+      "quote": "FOM2 [] | 1.4"
+    },
+    {
+      "id": "E44",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "For a 100-mA rating, the total regulator area is 0.008 mm², where 0.004 mm² of area is consumed by the output stages."
+    },
+    {
+      "id": "E45",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The 0.6-nF on-chip decoupling capacitor occupies 0.090 mm²."
+    },
+    {
+      "id": "E46",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V printed response-time equation",
+      "quote": "TR = C * ΔVOUT / IMAX = (0.6 nF * 90 mV) / (100 mA) = 0.54 ns."
+    },
+    {
+      "id": "E07",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III-C",
+      "quote": "As we discovered in simulations, cascoding the N-stage and P-stage improved line regulation at high frequency because the supply noise coupled by the N-stage cancels out with the noise coupled by the P-stage."
+    },
+    {
+      "id": "E9",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. III-C",
+      "quote": "The resulting high-frequency supply noise gain from VIN to VOUT is −16 dB."
+    },
+    {
+      "id": "E08",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "The decoupling capacitor can be reduced from 0.6 to 0.3 nF, if a load circuit provides a control signal ahead of a rapid load current transient."
+    },
+    {
+      "id": "E10",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "This signal temporarily activates a turbo mode with two times faster load regulation compared to the active mode."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "test conditions: temperature",
+      "reason": "not_stated",
+      "note": "No test temperature or named process corner identified."
+    },
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "No test temperature or named process corner identified."
+    },
+    {
+      "field": "objectives: power",
+      "reason": "not_stated",
+      "note": "Quiescent current and current efficiency reported; no total power figure with defined boundary stated."
+    },
+    {
+      "field": "objectives: global_PSRR",
+      "reason": "not_stated",
+      "note": "E07, E9: the N/P-stage cancellation discussion states simulated high-frequency VIN→VOUT gain −16 dB. Exact frequency and a measured full-regulator PSRR curve are not given. Origin is identified as simulation."
+    },
+    {
+      "field": "objectives: exact_frequency",
+      "reason": "not_stated",
+      "note": "E07, E9: the N/P-stage cancellation discussion states simulated high-frequency VIN→VOUT gain −16 dB. Exact frequency and a measured full-regulator PSRR curve are not given. Origin is identified as simulation."
+    },
+    {
+      "field": "design variables: transistor_W_L",
+      "reason": "not_stated",
+      "note": "No complete device dimension table; layout area does not define individual W/L."
+    },
+    {
+      "field": "test conditions: temperature",
+      "reason": "not_stated",
+      "note": "No numerical temperature coefficient or conventional DC line-regulation slope identified."
+    },
+    {
+      "field": "design variables: CDIE channel length",
+      "reason": "not_stated",
+      "note": "Channel-length control is qualitative; no absolute transistor length is supplied."
+    },
+    {
+      "field": "objectives: directly measured response time",
+      "reason": "not_stated",
+      "note": "The source defines TR by C×ΔV/IMAX; a directly measured response-time value is not separately identified."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/1424225.pdf",
+    "annotator": "AI-assisted reference extraction / 2026-11-24; First Pass completion and review checkboxes confirmed by user / 2026-11-27",
+    "verification": {
+      "Manual extraction completed": false,
+      "Values, units and classification checked": false,
+      "Evidence and missing information checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'integration capacitance budget (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 1,
+          "page": 2,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "integration capacitance budget (not in list)",
+          "printed_value": "~1",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'CMOS' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 0,
+          "page": 2,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "process",
+          "printed_value": "CMOS"
+        }
+      }
+    ],
+    "features": [
+      "approximate",
+      "long_worksheet",
+      "no_metric_id",
+      "qualitative",
+      "single_design",
+      "text_value"
+    ],
+    "corrections": []
+  }
+}

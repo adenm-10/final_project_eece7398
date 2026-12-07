@@ -1,0 +1,1110 @@
+{
+  "source": {
+    "paper_id": "1388645",
+    "title": "An Ultra-Wideband CMOS Low Noise Amplifier for 3–5-GHz UWB System",
+    "doi": "10.1109/JSSC.2004.840951",
+    "year": 2005
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": "Single fabricated feedback LNA. The no-feedback and 1.5-kΩ cases in Fig. 3 are simulated comparisons.",
+      "circuit_type": "lna",
+      "function": "Receiver LNA for the low UWB band.",
+      "topology_ref": {
+        "value": "Inductively degenerated cascode with resistive shunt feedback and inductive peaking, Fig. 2(a).",
+        "structures": null,
+        "figure": "Fig. 3",
+        "evidence_ids": [
+          "E01",
+          "E4"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "application frequency band (not in list)",
+      "metric_id": null,
+      "operator": "range",
+      "value": {
+        "min": 3100000000.0,
+        "max": 5000000000.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "3.1–5 GHz",
+      "conditions": "source metric: Application frequency band",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E4",
+        "E03"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "application frequency band (not in list)",
+        "printed_value": "3.1–5",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'application frequency band (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 9e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.9 mm²",
+      "conditions": "Entire chip, Fig. 6; Ls and Lg external; fabricated layout; no area calculated; source metric: Chip area",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "area",
+        "printed_value": "0.9",
+        "metric_match": "area"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "3-dB bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "range",
+      "value": {
+        "min": 2000000000.0,
+        "max": 4600000000.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "2 to 4.6 GHz",
+      "conditions": "Peak gain 9.8 dB; source metric: −3 dB gain bandwidth",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "3-dB bandwidth",
+        "printed_value": "2 to 4.6",
+        "metric_match": "3-db bandwidth"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "noise figure",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 2.3,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "2.3 dB",
+      "conditions": "frequency = 3 GHz; minimum",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "noise figure",
+        "printed_value": "2.3",
+        "metric_match": "noise figure"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "noise figure",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 5.2,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "5.2 dB",
+      "conditions": "frequency = 5 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "noise figure",
+        "printed_value": "5.2",
+        "metric_match": "noise figure"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "Input return loss (not in list)",
+      "metric_id": "s11",
+      "operator": ">=",
+      "value": 9.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": ">9 dB",
+      "conditions": "3–5 GHz, positive return-loss convention",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 4,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "Input return loss (not in list)",
+        "printed_value": ">9",
+        "metric_match": "input return loss"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "Output return loss (not in list)",
+      "metric_id": "s22",
+      "operator": ">=",
+      "value": 11.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": ">11 dB",
+      "conditions": "3–5 GHz, positive return-loss convention",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 5,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "Output return loss (not in list)",
+        "printed_value": ">11",
+        "metric_match": "output return loss"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": "=",
+      "value": -7.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "-7 dBm",
+      "conditions": "4 GHz and 4.5 GHz tones",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 6,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "IIP3",
+        "printed_value": "-7",
+        "metric_match": "iip3"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.0126,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "12.6 mW",
+      "conditions": "7 mA at 1.8 V, excludes follower; source metric: Core power",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 7,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power",
+        "printed_value": "12.6",
+        "metric_match": "power"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "process",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "process",
+        "printed_value": "CMOS"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'CMOS' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 1.8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.18 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "0.18"
+      }
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M1",
+      "value": {
+        "W": 0.00032,
+        "L": 1.8e-07
+      },
+      "unit": "m",
+      "raw": "320/0.18 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "320/0.18"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M2",
+      "value": {
+        "W": 0.00024,
+        "L": 1.8e-07
+      },
+      "unit": "m",
+      "raw": "240/0.18 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "240/0.18"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M3",
+      "value": {
+        "W": 8e-05,
+        "L": 1.8e-07
+      },
+      "unit": "m",
+      "raw": "80/0.18 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "80/0.18"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M4",
+      "value": {
+        "W": 4e-05,
+        "L": 3.5e-07
+      },
+      "unit": "m",
+      "raw": "40/0.35 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "40/0.35"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "resistance",
+      "kind": "resistance",
+      "component_ref": "Rf",
+      "value": 1000.0,
+      "unit": "Ω",
+      "raw": "1 kΩ",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 4,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "resistance",
+        "printed_value": "1"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "resistance",
+      "kind": "resistance",
+      "component_ref": "Rload",
+      "value": 50.0,
+      "unit": "Ω",
+      "raw": "50 Ω",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 5,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "resistance",
+        "printed_value": "50"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "inductance",
+      "kind": "inductance",
+      "component_ref": "Ls",
+      "value": 6e-10,
+      "unit": "H",
+      "raw": "0.6 nH",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 6,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "inductance",
+        "printed_value": "0.6"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "inductance",
+      "kind": "inductance",
+      "component_ref": "Lg",
+      "value": 2.5e-09,
+      "unit": "H",
+      "raw": "2.5 nH",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 7,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "inductance",
+        "printed_value": "2.5"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "inductance",
+      "kind": "inductance",
+      "component_ref": "Lload",
+      "value": 2.4e-09,
+      "unit": "H",
+      "raw": "2.4 nH",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 8,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "inductance",
+        "printed_value": "2.4"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "C1",
+      "value": 2e-12,
+      "unit": "F",
+      "raw": "2 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 9,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "capacitance",
+        "printed_value": "2"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "Cf",
+      "value": 2e-12,
+      "unit": "F",
+      "raw": "2 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 10,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "capacitance",
+        "printed_value": "2"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "C2",
+      "value": 4e-12,
+      "unit": "F",
+      "raw": "4 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 11,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "capacitance",
+        "printed_value": "4"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "bias current",
+      "kind": "bias_current",
+      "component_ref": "M1",
+      "value": 0.007,
+      "unit": "A",
+      "raw": "7 mA",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 12,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "bias current",
+        "printed_value": "7"
+      }
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": null,
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Analysis Type",
+        "value": "sp",
+        "evidence_ids": [
+          "E03",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Bench configuration: External biases, supply 1.8 V, bond wires implement Ls and Lg. S-parameters and NF measured; Fig. 5 compares simulated NF.",
+        "evidence_ids": [
+          "E03",
+          "E12",
+          "E13",
+          "E14",
+          "E15",
+          "E16",
+          "E17"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Source-follower branch bias: 2 mA; branch comprises M3 and M4, not an independently stated current for each device",
+        "evidence_ids": [
+          "E02",
+          "E5",
+          "E6",
+          "E7",
+          "E8",
+          "E9",
+          "E10",
+          "E11"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "E02",
+      "E03",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "E9"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "An ultra-wideband (UWB) CMOS low noise amplifier (LNA) topology that combines a narrowband LNA with a resistive shunt-feedback is proposed."
+    },
+    {
+      "id": "E4",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "In Fig. 2(a), Rf is added as a shunt-feedback element to the conventional cascode narrowband LNA and Lload is used as shunt peaking inductor at the output [12]."
+    },
+    {
+      "id": "E02",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "In Fig. 2(a), the input transistor M1(W/L = 320/0.18 µm) is biased at 7 mA."
+    },
+    {
+      "id": "E5",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "The size of the cascode transistor M2(240/0.18 µm) is decided considering a trade-off between gain (S21) and −3-dB bandwidth."
+    },
+    {
+      "id": "E6",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "The value of the on-chip spiral inductor Lload is 2.4 nH, and its quality factor (Q) is about 9.5 at 5 GHz."
+    },
+    {
+      "id": "E7",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "The source follower, which consists of M3(80/0.18 µm) and M4(40/0.35 µm), consumes 2 mA."
+    },
+    {
+      "id": "E8",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "Although Rf = 1.5 kΩ is optimal from the simulation results due to the respectable noise performance, the value of Rf is adjusted as 1 kΩ in order to guarantee wideband input matching."
+    },
+    {
+      "id": "E9",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "In Fig. 2(a), the inductors Ls and Lg are implemented as external components with a value of 0.6 nH and 2.5 nH, respectively."
+    },
+    {
+      "id": "E10",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "Other component values are C1 = Cf = 2 pF, C2 = 4 pF, and Rload = 50 Ω."
+    },
+    {
+      "id": "E11",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "Fig. 6 shows the microphotograph of the fabricated CMOS UWB LNA with a chip size of 0.9 mm²."
+    },
+    {
+      "id": "E03",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "The proposed topology is applied for a 3.1–5-GHz UWB amplifier implementation based on 0.18-µm CMOS technology."
+    },
+    {
+      "id": "E12",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "The measured results shows more than 9 dB of input return loss, a higher than 11 dB output return loss, a peak gain of 9.8 dB over the −3-dB bandwidth of 2–4.6 GHz, while dissipating 7 mA from a 1.8-V supply."
+    },
+    {
+      "id": "E13",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "The minimum NF is 2.3 dB at 3 GHz and stays at less than 3 dB up to 4 GHz, but rises up to 5.2 dB at 5 GHz."
+    },
+    {
+      "id": "E14",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I, This work",
+      "quote": "IIP3 | −7dBm"
+    },
+    {
+      "id": "E15",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I, This work",
+      "quote": "Power | 12.6mW**"
+    },
+    {
+      "id": "E16",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I, This work",
+      "quote": "S11 | <−9dB"
+    },
+    {
+      "id": "E17",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I footnote",
+      "quote": "**Only core LNA"
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "test conditions: temperature",
+      "reason": "not_stated",
+      "note": "No temperature or process corner given for measured S-parameters."
+    },
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "No temperature or process corner given for measured S-parameters."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/1388645.pdf",
+    "annotator": "AI-assisted reference extraction / 2026-11-25; First Pass completion and review checkboxes confirmed by user / 2026-11-29",
+    "verification": {
+      "Manual extraction completed": false,
+      "Values, units and classification checked": false,
+      "Evidence and missing information checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'application frequency band (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 0,
+          "page": 1,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "application frequency band (not in list)",
+          "printed_value": "3.1–5",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'CMOS' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 0,
+          "page": 1,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "process",
+          "printed_value": "CMOS"
+        }
+      }
+    ],
+    "features": [
+      "inequality",
+      "long_worksheet",
+      "no_metric_id",
+      "range",
+      "single_design",
+      "text_value",
+      "w_l_value"
+    ],
+    "corrections": []
+  }
+}

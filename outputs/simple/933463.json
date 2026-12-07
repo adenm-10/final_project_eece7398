@@ -1,0 +1,137 @@
+{
+  "source": {
+    "paper": "933463",
+    "title": "Curvature-Compensated BiCMOS Bandgap with 1-V Supply Voltage"
+  },
+  "circuit_type": "bandgap",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 1",
+    "evidence": [
+      "p. 1, Fig. 1 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "offset",
+      "operator": "=",
+      "value": 1.0,
+      "unit": "V",
+      "evidence": [
+        "p. 1, Abstract"
+      ]
+    },
+    {
+      "metric": "gain",
+      "operator": "=",
+      "value": 60.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 2, Sec. III"
+      ]
+    },
+    {
+      "metric": "supply_current",
+      "operator": "=",
+      "value": 9.2e-05,
+      "unit": "A",
+      "evidence": [
+        "p. 5, Sec. VI"
+      ]
+    },
+    {
+      "metric": "temperature_coefficient",
+      "operator": "=",
+      "value": 7.5,
+      "unit": "ppm/K",
+      "evidence": [
+        "p. 6, Sec. VII"
+      ]
+    },
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 9.2e-05,
+      "unit": "W",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 6, Sec. VII",
+        "p. 5, TABLE III"
+      ]
+    },
+    {
+      "metric": "reference_voltage",
+      "operator": "=",
+      "value": 0.536,
+      "unit": "V",
+      "evidence": [
+        "p. 5, TABLE III",
+        "p. 1, Abstract",
+        "p. 1, Sec. I"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "parameter": "vdd",
+      "value": 1.0,
+      "unit": "V",
+      "evidence": [
+        "p. 5, TABLE III",
+        "p. 1, Abstract",
+        "p. 1, Sec. I",
+        "p. 1, Sec. II",
+        "p. 2, Sec. III",
+        "p. 6, Sec. VII",
+        "p. 1, Sec. I",
+        "p. 5, Sec. VI"
+      ]
+    },
+    {
+      "parameter": "feature_size",
+      "value": 8e-07,
+      "unit": "m",
+      "evidence": [
+        "p. 6, Sec. VII",
+        "p. 5, TABLE III",
+        "p. 3, Sec. III",
+        "p. 4, Sec. VI"
+      ]
+    },
+    {
+      "parameter": "technology",
+      "value": "BiCMOS",
+      "unit": null,
+      "evidence": [
+        "p. 6, Sec. VII",
+        "p. 5, TABLE III",
+        "p. 3, Sec. III",
+        "p. 4, Sec. VI"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 5, TABLE III",
+    "p. 1, Abstract",
+    "p. 1, Sec. I",
+    "p. 1, Sec. II",
+    "p. 2, Sec. III",
+    "p. 6, Sec. VII",
+    "p. 5, Sec. VI",
+    "p. 4, Sec. VI",
+    "p. 3, Sec. III",
+    "p. 1, Fig. 1 caption"
+  ],
+  "missing_information": [
+    "simulation_conditions.corner: not_stated",
+    "objectives.line_regulation|supply_dependence: not_stated",
+    "objectives.psrr: not_stated",
+    "objectives.output_noise: not_stated"
+  ]
+}

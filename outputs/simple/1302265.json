@@ -1,0 +1,156 @@
+{
+  "source": {
+    "paper": "1302265",
+    "title": "A Low-Power 20-GHz 52-dB Transimpedance Amplifier in 80-nm CMOS"
+  },
+  "circuit_type": "tia",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 2",
+    "evidence": [
+      "p. 3, Fig. 2 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 0.0022,
+      "unit": "W",
+      "evidence": [
+        "p. 1, Abstract"
+      ]
+    },
+    {
+      "metric": "transimpedance_gain",
+      "operator": "=",
+      "value": 52.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 3, Sec. III"
+      ]
+    },
+    {
+      "metric": "bandwidth_3db",
+      "operator": "=",
+      "value": 20000000000.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 2, Sec. II",
+        "p. 3, Sec. III",
+        "p. 8, Sec. V",
+        "p. 8, Sec. V",
+        "p. 1, Sec. I"
+      ]
+    },
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 0.002,
+      "unit": "W",
+      "evidence": [
+        "p. 2, Sec. II"
+      ]
+    },
+    {
+      "metric": "snr",
+      "operator": "=",
+      "value": 14.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 2, Sec. II"
+      ]
+    },
+    {
+      "metric": "supply_current",
+      "operator": "=",
+      "value": 0.0005,
+      "unit": "A",
+      "evidence": [
+        "p. 3, Sec. III",
+        "p. 2, Sec. II",
+        "p. 7, Sec. V"
+      ]
+    },
+    {
+      "metric": "input_impedance",
+      "operator": "=",
+      "value": 50.0,
+      "unit": "Ω",
+      "evidence": [
+        "p. 7, Sec. V"
+      ]
+    },
+    {
+      "metric": "output_power",
+      "operator": "=",
+      "value": -15.0,
+      "unit": "dBm",
+      "evidence": [
+        "p. 7, Sec. V"
+      ]
+    },
+    {
+      "metric": "phase_margin",
+      "operator": "=",
+      "value": 55.0,
+      "unit": "deg",
+      "evidence": [
+        "p. 8, Sec. V"
+      ]
+    },
+    {
+      "metric": "input_noise",
+      "operator": "<=",
+      "value": 5e-11,
+      "unit": "A/√Hz",
+      "evidence": [
+        "p. 8, Sec. V"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "parameter": "vdd",
+      "value": 1.0,
+      "unit": "V",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 3, Sec. IV",
+        "p. 3, Sec. IV"
+      ]
+    },
+    {
+      "parameter": "load_capacitance",
+      "value": 5e-15,
+      "unit": "F",
+      "evidence": [
+        "p. 8, Sec. V",
+        "p. 7, Sec. V"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 1, Abstract",
+    "p. 3, Sec. IV",
+    "p. 3, Sec. III",
+    "p. 2, Sec. II",
+    "p. 8, Sec. V",
+    "p. 1, Sec. I",
+    "p. 7, Sec. V",
+    "p. 3, Fig. 2 caption"
+  ],
+  "missing_information": [
+    "constraints.process: not_stated",
+    "simulation_conditions.temperature_C: not_stated",
+    "simulation_conditions.corner: not_stated"
+  ]
+}

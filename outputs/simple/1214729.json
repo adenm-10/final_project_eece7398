@@ -1,0 +1,256 @@
+{
+  "source": {
+    "paper": "1214729",
+    "title": "Constant-gm Constant-Slew-Rate High-Bandwidth Low-Voltage Rail-to-Rail CMOS Input Stage for VLSI Cell Libraries"
+  },
+  "circuit_type": "op_amp",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 5",
+    "evidence": [
+      "p. 5, Fig. 5 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "transconductance",
+      "operator": "=",
+      "value": 0.00056,
+      "unit": "A/V",
+      "evidence": [
+        "p. 5, Sec. IV"
+      ]
+    },
+    {
+      "metric": "supply_current",
+      "operator": "=",
+      "value": 0.0001,
+      "unit": "A",
+      "evidence": [
+        "p. 5, Sec. IV"
+      ]
+    },
+    {
+      "metric": "transient_response_time",
+      "operator": "=",
+      "value": 2.5e-06,
+      "unit": "s",
+      "evidence": [
+        "p. 6, Sec. IV"
+      ]
+    },
+    {
+      "metric": "offset",
+      "operator": "=",
+      "value": 3.0,
+      "unit": "V",
+      "evidence": [
+        "p. 7, Sec. IV"
+      ]
+    },
+    {
+      "metric": "thd",
+      "operator": "=",
+      "value": 1.0,
+      "unit": "%",
+      "evidence": [
+        "p. 8, Sec. IV"
+      ]
+    },
+    {
+      "metric": "dc_gain",
+      "operator": "=",
+      "value": 59.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "phase_margin",
+      "operator": "=",
+      "value": 84.0,
+      "unit": "deg",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 0.00342,
+      "unit": "W",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "area",
+      "operator": "=",
+      "value": 4.7e-08,
+      "unit": "m²",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "psrr",
+      "operator": "=",
+      "value": 54.4,
+      "unit": "dB",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "psrr",
+      "operator": "=",
+      "value": 52.3,
+      "unit": "dB",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "dc_gain",
+      "operator": "=",
+      "value": 95.1,
+      "unit": "dB",
+      "evidence": [
+        "p. 8, TABLE I",
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "phase_margin",
+      "operator": "=",
+      "value": 60.0,
+      "unit": "deg",
+      "evidence": [
+        "p. 8, TABLE I",
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 0.0048,
+      "unit": "W",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "area",
+      "operator": "=",
+      "value": 8.1e-08,
+      "unit": "m²",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "cmrr",
+      "operator": "=",
+      "value": 70.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "cmrr",
+      "operator": "=",
+      "value": 50.4,
+      "unit": "dB",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "psrr",
+      "operator": "=",
+      "value": 55.4,
+      "unit": "dB",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "psrr",
+      "operator": "=",
+      "value": 58.7,
+      "unit": "dB",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "parameter": "vdd",
+      "value": 3.0,
+      "unit": "V",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 5, Sec. IV"
+      ]
+    },
+    {
+      "parameter": "feature_size",
+      "value": 8e-07,
+      "unit": "m",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 1, Sec. I",
+        "p. 5, Sec. IV",
+        "p. 8, Sec. V"
+      ]
+    },
+    {
+      "parameter": "technology",
+      "value": "CMOS",
+      "unit": null,
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 1, Sec. I",
+        "p. 5, Sec. IV",
+        "p. 8, Sec. V"
+      ]
+    },
+    {
+      "parameter": "load_capacitance",
+      "value": 1.5e-11,
+      "unit": "F",
+      "evidence": [
+        "p. 5, Sec. IV"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "corner": "FF",
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 1, Abstract",
+    "p. 5, Sec. IV",
+    "p. 1, Sec. I",
+    "p. 8, Sec. V",
+    "p. 3, Sec. III",
+    "p. 4, Sec. III",
+    "p. 5, Sec. III",
+    "p. 6, Sec. IV",
+    "p. 7, Sec. IV",
+    "p. 8, Sec. IV",
+    "p. 8, TABLE I",
+    "p. 5, Fig. 5 caption"
+  ],
+  "missing_information": [
+    "simulation_conditions.temperature_C: not_stated",
+    "objectives.gbw: not_stated",
+    "objectives.slew_rate: not_stated",
+    "objectives.input_noise: not_stated"
+  ]
+}

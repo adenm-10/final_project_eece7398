@@ -1,0 +1,542 @@
+{
+  "source": {
+    "paper_id": "1253849",
+    "title": "A 69-mW 10-bit 80-MSample/s Pipelined CMOS ADC",
+    "doi": "10.1109/JSSC.2003.819166",
+    "year": 2003
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "adc",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 1",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "sample_rate",
+      "metric_id": "sample_rate",
+      "operator": "=",
+      "value": 80000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "S/s",
+      "raw": "80-MS/s",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.069,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "69 mW",
+      "conditions": "a 3-V supply",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e8"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 1.85e-06,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "1.85 mm2",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e15",
+        "e16"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "resolution",
+      "metric_id": "resolution",
+      "operator": "=",
+      "value": 1.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "bit",
+      "raw": "+ 1 bits",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e17",
+        "e18"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "power consumption",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.032,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "about 32 mW",
+      "conditions": "a 3.0-V power supply",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e9"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "gain",
+      "metric_id": "gain",
+      "operator": "=",
+      "value": -3.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "− 3-dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e19"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "dc gain",
+      "metric_id": "dc_gain",
+      "operator": ">=",
+      "value": 90.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "greater than 90-dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e13"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "gain bandwidth",
+      "metric_id": "gbw",
+      "operator": ">=",
+      "value": 1000000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "more than 1-GHz",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e13"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "INL",
+      "metric_id": "inl",
+      "operator": "<=",
+      "value": 0.5,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "LSB",
+      "raw": "less than ±0.5 LSB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e20"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "DNL",
+      "metric_id": "dnl",
+      "operator": "<=",
+      "value": 0.25,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "LSB",
+      "raw": "less than ±0.25 LSB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e20"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "SFDR",
+      "metric_id": "sfdr",
+      "operator": "=",
+      "value": 73.0,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "dBc",
+      "raw": "about 73 dBc",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e21"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.069,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "about 69 mW",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e10"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.069,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "69 mW",
+      "conditions": "80 MS/s",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e15"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "vdd",
+      "operator": "=",
+      "value": 3.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "3-V",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e8",
+        "e9",
+        "e10",
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 1.8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.18-µm",
+      "status": "stated",
+      "evidence_ids": [
+        "e8",
+        "e14",
+        "e15"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "technology",
+      "operator": null,
+      "value": "dual-gate-oxidation CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "dual-gate-oxidation CMOS",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e8",
+        "e14",
+        "e15"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "measured",
+    "corner": "FS",
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": [
+      "e22"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "A 10-bit 80-MS/s analog-to-digital converter (ADC) with an area- and power-efficient architecture is described."
+    },
+    {
+      "id": "e2",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "In this paper, a 10-bit 80-MS/s ADC combines a number of design approaches to achieve very low power consumption and high performance with a pipelined architecture."
+    },
+    {
+      "id": "e3",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "Table I summarizes the comparison of these architectures for a low-power 10-bit 80-MS/s pipelined ADC."
+    },
+    {
+      "id": "e4",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The measured output fast Fourier transform (FFT) spectrum with a 99-MHz input frequency at 80 MS/s is shown in Fig. 12."
+    },
+    {
+      "id": "e5",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The measured dynamic performance versus duty cycle with a Nyquist input frequency at 80 MS/s is shown in Fig. 14."
+    },
+    {
+      "id": "e6",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. VI",
+      "quote": "A 10-bit 80-MS/s ADC with an area- and power-efficient ar- chitecture has been described."
+    },
+    {
+      "id": "e7",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "This 30%–70% duty cycle is compatible with about a 135-MS/s conversion speed on each pipeline stage."
+    },
+    {
+      "id": "e8",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The ADC is implemented in a 0.18-µ m dual-gate-oxidation CMOS process technology, achieves 72.8-dBc spurious free dynamic range, 57.92-dBc signal-to-noise ratio, 9.29 effective number of bits (ENOB) for a 99-MHz input at full sampling rate, and consumes 69 mW from a 3-V supply."
+    },
+    {
+      "id": "e9",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "Including the bias current for the input signal sampling common ground circuit, the total opamp power consumption is about 32 mW with a 3.0-V power supply."
+    },
+    {
+      "id": "e10",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The total ADC power consumption on a 3-V supply is about 69 mW excluding the output drivers, which is about 0.85 pJ/conversion as an energy figure-of-merit unit."
+    },
+    {
+      "id": "e11",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "First, in order to get a 2Vp−p differential dynamic range with high dc gain on a 2.7-V supply, this opamp exploits a wide-swing gain-boosting technique for a pMOS cascode circuit."
+    },
+    {
+      "id": "e12",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "The nMOS inputs and the tail current source use 0.18-µ m channel length devices, which have lower threshold voltages and higher transconductances, but the pMOS transistors and all the other nMOS transistors use 0.4-µ m channel length devices in order to allow the maximum operating supply ranges up to 3.6 V."
+    },
+    {
+      "id": "e13",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "Simulations show that the proposed amplifier achieves about 80 ° phase margin, greater than 90-dB dc gain, and more than 1-GHz gain bandwidth for the range of 2.7–3.6-V supply, while maintaining a 2Vp−p output signal swing."
+    },
+    {
+      "id": "e14",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The ADC has been fabricated in a 0.18- µm two-poly five-metal DGO CMOS process."
+    },
+    {
+      "id": "e15",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. VI",
+      "quote": "The ADC, which occupies 1.85 mm2 and only consumes 69 mW at 80 MS/s, has been implemented in a 0.18-µ m DGO CMOS process technology."
+    },
+    {
+      "id": "e16",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The ADC occupies 1.85 mm2."
+    },
+    {
+      "id": "e17",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. II",
+      "quote": "Fig. 1 illustrates that these functions are implemented by a switched-capacitor (SC) circuit, with a resolution of � + 1 bits per stage and an interstage gain of 2B ."
+    },
+    {
+      "id": "e18",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. II",
+      "quote": "The input signal is sampled on a set of capacitors of 2B × C and simultaneously quantized into a per-stage resolution of � + 1 bits through the ADC function."
+    },
+    {
+      "id": "e19",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "In order to make this “slow” settling component fast enough, the unity-gain frequency of the added gain boosting circuit should be higher than the − 3-dB bandwidth of the circuit, which is the closed-loop bandwidth of an SC circuit as shown in (1), and must be lower than the second-pole frequency of the main amplifier for reasons concerning stability [8]."
+    },
+    {
+      "id": "e20",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The integral nonlinearity (INL) is less than ±0.5 LSB, and the DNL is less than ±0.25 LSB."
+    },
+    {
+      "id": "e21",
+      "page": 6,
+      "pages": [
+        6,
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The measured SNR is about 58 dBc, the spurious free dynamic range (SFDR) is about 73 dBc, the total harmonic distortion (THD) is about 68 dBc, and the effective number of bits (ENOB) is about 9.3."
+    },
+    {
+      "id": "e22",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "The total sample size is about 170, the measured average is about 1 mV, 1 sigma is about 5 mV, and the maximum offset is less than ± 1% FS."
+    },
+    {
+      "id": "e0",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 1 caption",
+      "quote": "Fig. 1."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.sndr|enob",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

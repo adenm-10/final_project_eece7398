@@ -1,0 +1,467 @@
+{
+  "source": {
+    "paper_id": "1362835",
+    "title": "A 3–10-GHz Low-Noise Amplifier With Wideband LC-Ladder Matching Network",
+    "doi": "10.1109/JSSC.2004.836344",
+    "year": 2004
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "lna",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 17",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "S21",
+      "metric_id": "power_gain",
+      "operator": "=",
+      "value": 21.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "21 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "NF",
+      "metric_id": "noise_figure",
+      "operator": "range",
+      "value": {
+        "min": 2.5,
+        "max": 4.2
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "2.5 - 4.2 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e5",
+        "e6"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "NF",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 2.5,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "2.5",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e3",
+        "e7"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "input impedance",
+      "metric_id": "input_impedance",
+      "operator": "=",
+      "value": 50.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Ω",
+      "raw": "50- Ω",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e8",
+        "e9",
+        "e10",
+        "e11",
+        "e12"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "S11",
+      "metric_id": "s11",
+      "operator": "<=",
+      "value": -10.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "< -10 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e15",
+        "e16"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": "=",
+      "value": -5.5,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "-5.5 dBm",
+      "conditions": "3.4 GHz, 3.6 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e17"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": "=",
+      "value": -1.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "-1 dBm",
+      "conditions": "5.4 GHz, 5.6 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e3",
+        "e18"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Current",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 0.01,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "10 mA / 3 V",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e13"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "range",
+      "value": {
+        "min": 3000000000.0,
+        "max": 10000000000.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "3 - 10 GHz",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e19"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.03,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "30",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e20"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "vdd",
+      "operator": "=",
+      "value": 3.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "10 mA / 3 V",
+      "status": "stated",
+      "evidence_ids": [
+        "e13",
+        "e14"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "technology",
+      "operator": null,
+      "value": "SiGe",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "SiGe",
+      "status": "stated",
+      "evidence_ids": [
+        "e21"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "both",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE I",
+      "quote": "S21 | 21 dB"
+    },
+    {
+      "id": "e2",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "This work | S21 (dB) | 21"
+    },
+    {
+      "id": "e3",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "An SiGe ampliﬁer with on-chip matching network spanning 3–10 GHz delivers 21-dB peak gain, 2.5-dB noise ﬁgure, and − 1-dBm input IP3 at 5 GHz, with a 10-mA bias current."
+    },
+    {
+      "id": "e4",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. VII",
+      "quote": "The measured gain has a peak of 21 dB from 3 to 8 GHz and rolls of by 4 dB at 10 GHz."
+    },
+    {
+      "id": "e5",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "A re- sistor feedback wideband ampliﬁer cannot provide sufﬁciently low noise ﬁgure (NF) (2 ≃ 3 dB) and high gain ( ≃20 dB) while consuming low power."
+    },
+    {
+      "id": "e6",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE I",
+      "quote": "NF | 2.5 - 4.2 dB"
+    },
+    {
+      "id": "e7",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "This work | NF (dB) | 2.5"
+    },
+    {
+      "id": "e8",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. II",
+      "quote": "These include low NF of the ampliﬁer, reasonable gain with sufﬁcient linearity, a stable 50- Ω input impedance, and low power consumption, which is needed in portable systems."
+    },
+    {
+      "id": "e9",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "Because of this tradeoff, it is generally difﬁcult to achieve an arbitrarily low noise factor for an input impedance of 50 Ω with a reasonable current consumption [2], [20]."
+    },
+    {
+      "id": "e10",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "At ﬁrst sight, (5) would limit the maximum allowable ωT to obtain a 50-Ω input resistance and thus effecting the noise factor."
+    },
+    {
+      "id": "e11",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "As shown in Fig. 4, a transformation ratio (a) is used in the matching network to lower the input resistance to 50 Ω."
+    },
+    {
+      "id": "e12",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. III",
+      "quote": "To obtain the best noise ﬁgure with the simplest matching circuit, it was chosen to use an on-chip degeneration inductance that leads directly to a 50- Ω input resistance."
+    },
+    {
+      "id": "e13",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE I",
+      "quote": "Current / Supply | 10 mA / 3 V"
+    },
+    {
+      "id": "e14",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The ampliﬁer draws 10 mA and the emitter follower draws 15 mA from a 3-V supply."
+    },
+    {
+      "id": "e15",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE I",
+      "quote": "S11 | < -10 dB"
+    },
+    {
+      "id": "e16",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. VII",
+      "quote": "The measured s11 is also close to simulations and is below −10 dB from 2.2 to 8 GHz, worsening only slightly to − 9 dB at 10 GHz."
+    },
+    {
+      "id": "e17",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE I",
+      "quote": "IIP3 (3.4 GHz, 3.6 GHz) | -5.5 dBm"
+    },
+    {
+      "id": "e18",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE I",
+      "quote": "IIP3 (5.4 GHz, 5.6 GHz) | -1 dBm"
+    },
+    {
+      "id": "e19",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE I",
+      "quote": "Bandwidth | 3 - 10 GHz"
+    },
+    {
+      "id": "e20",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "This work | Power (mW) | 30"
+    },
+    {
+      "id": "e21",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "This work | Technology | SiGe"
+    },
+    {
+      "id": "e0",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 17 caption",
+      "quote": "Fig. 17."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

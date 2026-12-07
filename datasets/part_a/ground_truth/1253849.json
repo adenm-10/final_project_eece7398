@@ -1,0 +1,1031 @@
+{
+  "source": {
+    "paper_id": "1253849",
+    "title": "A 69-mW 10-bit 80-MSample/s Pipelined CMOS ADC",
+    "doi": "10.1109/JSSC.2003.819166",
+    "year": 2003
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": "One fabricated 10-bit pipelined ADC. Table I compares architecture choices, while Fig. 9 compares internal comparators.",
+      "circuit_type": "adc",
+      "function": "High-speed medium-resolution conversion for data communications and imaging",
+      "topology_ref": {
+        "value": "Separate S/H, eight pipeline stages in four amplifier-sharing blocks, final 2-bit flash and digital correction, Fig. 4.",
+        "structures": null,
+        "figure": "Fig. 9",
+        "evidence_ids": [
+          "E02",
+          "E11",
+          "E12",
+          "E13"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Reduce ADC area and power while maintaining high-speed conversion",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E9",
+        "E10"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "area",
+        "printed_value": "minimize",
+        "metric_match": "area"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Reduce ADC area and power while maintaining high-speed conversion",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E9",
+        "E10"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 1,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power",
+        "printed_value": "minimize",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "SNR",
+      "metric_id": "snr",
+      "operator": ">=",
+      "value": 59.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBc",
+      "raw": ">59 dBc",
+      "conditions": "source metric: SNR design objective; SHA sizing rationale",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E11",
+        "E12",
+        "E13"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 2,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "SNR",
+        "printed_value": ">59",
+        "metric_match": "snr"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "INL",
+      "metric_id": "inl",
+      "operator": null,
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "LSB",
+      "raw": "< ±0.5 LSB",
+      "conditions": "500-kHz full-scale sine, 80 MS/s, authors’ bound notation",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "INL",
+        "printed_value": "< ±0.5",
+        "metric_match": "inl"
+      },
+      "review": [
+        {
+          "code": "unparsed_value",
+          "blocking": false,
+          "message": "value '< ±0.5' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "DNL",
+      "metric_id": "dnl",
+      "operator": null,
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "LSB",
+      "raw": "< ±0.25 LSB",
+      "conditions": "500-kHz full-scale sine, 80 MS/s, authors’ bound notation",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "DNL",
+        "printed_value": "< ±0.25",
+        "metric_match": "dnl"
+      },
+      "review": [
+        {
+          "code": "unparsed_value",
+          "blocking": false,
+          "message": "value '< ±0.25' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 1.85e-06,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "~1.85 mm²",
+      "conditions": "Active area; excludes pads and ESD; fabricated layout; no area calculated",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "area",
+        "printed_value": "~1.85",
+        "metric_match": "area"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 1e-06,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "~1 mm²",
+      "conditions": "Core area; excludes pads, ESD, bandgap and buffers; fabricated layout; no area calculated",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 3,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "area",
+        "printed_value": "~1",
+        "metric_match": "area"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "SNR",
+      "metric_id": "snr",
+      "operator": "=",
+      "value": 57.92,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "57.92 dB",
+      "conditions": "99-MHz input at 80 MS/s, Fig. 12 labels",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 4,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "SNR",
+        "printed_value": "57.92",
+        "metric_match": "snr"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "SFDR",
+      "metric_id": "sfdr",
+      "operator": "=",
+      "value": 72.78,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "72.78 dB",
+      "conditions": "99-MHz input at 80 MS/s, Fig. 12 labels",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 5,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "SFDR",
+        "printed_value": "72.78",
+        "metric_match": "sfdr"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "SNDR",
+      "metric_id": "sndr",
+      "operator": "=",
+      "value": 57.68,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "57.68 dB",
+      "conditions": "Same FFT",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 6,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "SNDR",
+        "printed_value": "57.68",
+        "metric_match": "sndr"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "ENOB",
+      "metric_id": "enob",
+      "operator": "=",
+      "value": 9.29,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "bit",
+      "raw": "9.29 bit",
+      "conditions": "Same FFT",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 7,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "ENOB",
+        "printed_value": "9.29",
+        "metric_match": "enob"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "THD",
+      "metric_id": "thd",
+      "operator": "=",
+      "value": 68.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "68 dB",
+      "conditions": "Same FFT, positive magnitude as labeled; source metric: THD magnitude",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 8,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "THD",
+        "printed_value": "68",
+        "metric_match": "thd"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.069,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "69 mW",
+      "conditions": "3 V, 80 MS/s, excludes output drivers; source metric: ADC power",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 9,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power",
+        "printed_value": "69",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "offset",
+      "metric_id": "offset",
+      "operator": "=",
+      "value": 0.001,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "~1 mV",
+      "conditions": "Mean / standard deviation, about 170 samples; mean",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 10,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "offset",
+        "printed_value": "~1",
+        "metric_match": "offset"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "offset",
+      "metric_id": "offset",
+      "operator": "=",
+      "value": 0.005,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "~5 mV",
+      "conditions": "Mean / standard deviation, about 170 samples; standard deviation",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 11,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "offset",
+        "printed_value": "~5",
+        "metric_match": "offset"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "process",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "process",
+        "printed_value": "CMOS"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'CMOS' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 1.8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.18 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E15",
+        "E16",
+        "E17"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "0.18"
+      }
+    },
+    {
+      "variant": "main",
+      "parameter": "supply voltage",
+      "operator": "=",
+      "value": 3.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "3 V",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "supply voltage",
+        "printed_value": "3"
+      }
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": null,
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [
+      "ac"
+    ],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Static linearity measurement: 500-kHz full-scale sine, 80-MHz sampling clock.",
+        "evidence_ids": [
+          "E04",
+          "E15",
+          "E16",
+          "E17"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Dynamic measurement: 99-MHz input, 80 MS/s, CMOS clock source with 1-ps rms jitter.",
+        "evidence_ids": [
+          "E05",
+          "E18",
+          "E19",
+          "E20",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Auxiliary internal amplifier simulation: Sec.IV-A reports internal op-amp simulation over2.7–3.6 V while maintaining2 Vpp differential output swing. This supply range and its results do not define the complete ADC measurement supply or bandwidth.",
+        "evidence_ids": [
+          "E08"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Interstage scaling factor — Amplifiers and capacitors: about 0.7 ratio",
+        "evidence_ids": [
+          "E02",
+          "E11",
+          "E12",
+          "E13"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Channel lengths: Internal telescopic amplifier; 0.18 / 0.4; µm, input NMOS and tail / remaining devices",
+        "evidence_ids": [
+          "E03",
+          "E14"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E08",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "A 10-bit 80-MS/s analog-to-digital converter (ADC) with an area- and power-efficient architecture is described."
+    },
+    {
+      "id": "E9",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "By sharing an amplifier between two successive pipeline stages, a 10-bit pipeline is realized using just four amplifiers with a separate sample-and-hold block."
+    },
+    {
+      "id": "E10",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The proposed feedback signal polarity inverting (FSPI) technique addresses the drawback of the conventional amplifier sharing technique."
+    },
+    {
+      "id": "E02",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "This SHA is followed by four 1.5-bit amplifier sharing blocks and a final 2-bit flash ADC."
+    },
+    {
+      "id": "E11",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "The four bits from each the four sharing stages and the two bits from the flash are converted into a 10-bit code through the digital error correction logic block, which eliminates redundancy to compensate for the comparator offset errors [6]."
+    },
+    {
+      "id": "E12",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "The thermal noise margin of the SHA is the most important, so the sampling capacitance size of the SHA is chosen to give one bit more margin (65 dBc) to get more than 59-dBc SNR."
+    },
+    {
+      "id": "E13",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "The scaling factor is about 0.7 between stages."
+    },
+    {
+      "id": "E03",
+      "page": 5,
+      "pages": [
+        5,
+        6
+      ],
+      "locator": "Sec. IV-A",
+      "quote": "The nMOS inputs and the tail current source use 0.18-µm channel length devices, which have lower threshold voltages and higher transconductances, but the pMOS transistors and all the other nMOS transistors use 0.4-µm channel length devices in order to allow the maximum operating supply ranges up to 3.6 V."
+    },
+    {
+      "id": "E14",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV-A",
+      "quote": "Simulations show that the proposed amplifier achieves about 80° phase margin, greater than 90-dB dc gain, and more than 1-GHz gain bandwidth for the range of 2.7–3.6-V supply, while maintaining a 2Vp-p output signal swing."
+    },
+    {
+      "id": "E04",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The ADC has been fabricated in a 0.18-µm two-poly five-metal DGO CMOS process."
+    },
+    {
+      "id": "E15",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The total active area excluding the PAD and ESD cells is about 1.85 mm², and the core area excluding the bandgap and buffer amplifiers is about 1 mm²."
+    },
+    {
+      "id": "E16",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The integral nonlinearity (INL) is less than ±0.5 LSB, and the DNL is less than ±0.25 LSB."
+    },
+    {
+      "id": "E17",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "For the linearity test, a 500-kHz 0-dB full-scale sine wave with 80-MHz clock frequency was used."
+    },
+    {
+      "id": "E05",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Fig. 12 printed annotation",
+      "quote": "Fin = 99MHz @ 80MS/s"
+    },
+    {
+      "id": "E18",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Fig. 12 printed annotation",
+      "quote": "SNR = 57.92 dB"
+    },
+    {
+      "id": "E19",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Fig. 12 printed annotation",
+      "quote": "SFDR = 72.78 dB"
+    },
+    {
+      "id": "E20",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Fig. 12 printed annotation",
+      "quote": "THD = 68 dB"
+    },
+    {
+      "id": "E21",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Fig. 12 printed annotation",
+      "quote": "SINAD = 57.68 dB"
+    },
+    {
+      "id": "E22",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Fig. 12 printed annotation",
+      "quote": "ENOB = 9.29"
+    },
+    {
+      "id": "E23",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Fig. 12 printed annotation",
+      "quote": "Power = 69 mW @ 3V"
+    },
+    {
+      "id": "E24",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The total ADC power consumption on a 3-V supply is about 69 mW excluding the output drivers, which is about 0.85 pJ/conversion as an energy figure-of-merit unit."
+    },
+    {
+      "id": "E25",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "For this measurement, a clock crystal with 1-ps rms jitter characteristics has been used as a CMOS clock source."
+    },
+    {
+      "id": "E06",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "The total sample size is about 170, the measured average is about 1 mV, 1 sigma is about 5 mV, and the maximum offset is less than ±1% FS."
+    },
+    {
+      "id": "E07",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The total ADC power consumption on a 3-V supply is about 69 mW excluding the output drivers, which is about 0.85 pJ/conversion as an energy figure-of-merit unit."
+    },
+    {
+      "id": "E08",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV-A",
+      "quote": "Simulations show that the proposed amplifier achieves about 80° phase margin, greater than 90-dB dc gain, and more than 1-GHz gain bandwidth for the range of 2.7–3.6-V supply, while maintaining a 2Vp-p output signal swing."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "test conditions: temperature",
+      "reason": "not_stated",
+      "note": "No explicit conditions for the ADC measurements."
+    },
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "No explicit conditions for the ADC measurements."
+    },
+    {
+      "field": "design variables: telescopic amplifier channel-length part references",
+      "reason": "not_stated",
+      "note": "Input NMOS/tail versus remaining-device lengths are grouped by role; retain exact printed grouping."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/1253849.pdf",
+    "annotator": "AI-assisted reference extraction / 2026-11-25; First Pass completion and review checkboxes confirmed by user / 2026-11-29",
+    "verification": {
+      "Manual extraction completed": false,
+      "Values, units and classification checked": false,
+      "Evidence and missing information checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "unparsed_value",
+        "blocking": false,
+        "message": "value '< ±0.5' is not a single number; kept in raw",
+        "trace": {
+          "section": 7,
+          "row": 0,
+          "page": 2,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "INL",
+          "printed_value": "< ±0.5",
+          "metric_match": "inl"
+        }
+      },
+      {
+        "code": "unparsed_value",
+        "blocking": false,
+        "message": "value '< ±0.25' is not a single number; kept in raw",
+        "trace": {
+          "section": 7,
+          "row": 1,
+          "page": 2,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "DNL",
+          "printed_value": "< ±0.25",
+          "metric_match": "dnl"
+        }
+      },
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'CMOS' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 0,
+          "page": 2,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "process",
+          "printed_value": "CMOS"
+        }
+      }
+    ],
+    "features": [
+      "approximate",
+      "inequality",
+      "long_worksheet",
+      "qualitative",
+      "single_design",
+      "text_value",
+      "unparsed_value"
+    ],
+    "corrections": []
+  }
+}

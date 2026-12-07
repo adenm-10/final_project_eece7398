@@ -1,0 +1,2216 @@
+{
+  "source": {
+    "paper_id": "933463",
+    "title": "Curvature-Compensated BiCMOS Bandgap with 1-V Supply Voltage",
+    "doi": null,
+    "year": 2001
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": "with curvature compensation; comparison: without curvature compensation (separately identified below).",
+      "circuit_type": "bandgap",
+      "function": "Low-voltage, temperature-stable reference voltage generation",
+      "topology_ref": {
+        "value": "Current-domain fractional bandgap with curvature compensation",
+        "structures": "PTAT and VBE current summation; two-stage BiCMOS op-amp; startup circuit; curvature correction using an additional current mirror and resistors R4/R5; programmable resistor network",
+        "figure": "Fig. 4",
+        "evidence_ids": [
+          "E01",
+          "E02",
+          "E03",
+          "E34"
+        ]
+      }
+    },
+    {
+      "variant": "Comparison",
+      "role": "subcircuit",
+      "description": null,
+      "circuit_type": null,
+      "function": "Low-voltage, temperature-stable reference voltage generation",
+      "topology_ref": {
+        "value": "Current-domain fractional bandgap with curvature compensation",
+        "structures": "PTAT and VBE current summation; two-stage BiCMOS op-amp; startup circuit; curvature correction using an additional current mirror and resistors R4/R5; programmable resistor network",
+        "figure": "Fig. 4",
+        "evidence_ids": [
+          "E01",
+          "E02",
+          "E03",
+          "E34"
+        ]
+      }
+    },
+    {
+      "variant": "Internal op-amp",
+      "role": "subcircuit",
+      "description": null,
+      "circuit_type": "op_amp",
+      "function": "Low-voltage, temperature-stable reference voltage generation",
+      "topology_ref": {
+        "value": "Current-domain fractional bandgap with curvature compensation",
+        "structures": "PTAT and VBE current summation; two-stage BiCMOS op-amp; startup circuit; curvature correction using an additional current mirror and resistors R4/R5; programmable resistor network",
+        "figure": "Fig. 4",
+        "evidence_ids": [
+          "E01",
+          "E02",
+          "E03",
+          "E34"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "supply voltage goal (not in list)",
+      "metric_id": null,
+      "operator": "=",
+      "value": 1.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "1 V",
+      "conditions": "source metric: Low-voltage operation",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E34"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "supply voltage goal (not in list)",
+        "printed_value": "1",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'supply voltage goal (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "curvature error (not in list)",
+      "metric_id": null,
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Minimize curvature error",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E03"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 1,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "curvature error (not in list)",
+        "printed_value": "minimize",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'curvature error (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "reference voltage",
+      "metric_id": "reference_voltage",
+      "operator": "=",
+      "value": 0.536,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "536 mV",
+      "conditions": "25 °C; nominal 1 V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 3,
+        "rules": [
+          "group_note"
+        ],
+        "name_as_written": "reference voltage",
+        "printed_value": "536",
+        "metric_match": "reference voltage"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 9.2e-05,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "92 µW",
+      "conditions": "25 °C; nominal 1 V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 3,
+        "rules": [
+          "group_note"
+        ],
+        "name_as_written": "power",
+        "printed_value": "92",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "output variation",
+      "metric_id": "output_variation",
+      "operator": "=",
+      "value": 0.0003,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "300 µV",
+      "conditions": "0–80 °C; approximate; source metric: Temperature variation",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E36",
+        "E06",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 3,
+        "rules": [
+          "group_note"
+        ],
+        "name_as_written": "output variation",
+        "printed_value": "300",
+        "metric_match": "output variation"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "temperature coefficient",
+      "metric_id": "temperature_coefficient",
+      "operator": "=",
+      "value": 7.5,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "ppm/°C",
+      "raw": "7.5 ppm/°C",
+      "conditions": "0–80 °C; Source unit: ppm/K; unit-name normalization explicitly permitted by the guide; value unchanged.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 3,
+        "page": 3,
+        "rules": [
+          "group_note"
+        ],
+        "name_as_written": "temperature coefficient",
+        "printed_value": "7.5",
+        "metric_match": "temperature coefficient"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "supply dependence",
+      "metric_id": "supply_dependence",
+      "operator": "=",
+      "value": 0.000114,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/V",
+      "raw": "114 µV/V",
+      "conditions": "Supply sweep",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 4,
+        "page": 3,
+        "rules": [
+          "group_note"
+        ],
+        "name_as_written": "supply dependence",
+        "printed_value": "114",
+        "metric_match": "supply dependence"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "supply dependence",
+      "metric_id": "supply_dependence",
+      "operator": "=",
+      "value": 212.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "ppm/V",
+      "raw": "212 ppm/V",
+      "conditions": "Same metric, normalized",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 5,
+        "page": 4,
+        "rules": [
+          "group_note"
+        ],
+        "name_as_written": "supply dependence",
+        "printed_value": "212",
+        "metric_match": "supply dependence"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 2.5e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.25 mm²",
+      "conditions": "With compensation; fabricated layout; no area calculated; source metric: Cell area",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 6,
+        "page": 4,
+        "rules": [
+          "group_note"
+        ],
+        "name_as_written": "area",
+        "printed_value": "0.25",
+        "metric_match": "area"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "supply current",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 9.2e-05,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "92 µA",
+      "conditions": "Room temperature",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E09",
+        "E33"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 7,
+        "page": 4,
+        "rules": [
+          "group_note"
+        ],
+        "name_as_written": "supply current",
+        "printed_value": "92",
+        "metric_match": "supply current"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "Operating supply (not in list)",
+      "metric_id": null,
+      "operator": ">=",
+      "value": 0.95,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "> 0.95 V",
+      "conditions": "Proper operation; source metric: Operating supply",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E09",
+        "E33"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 8,
+        "page": 4,
+        "rules": [
+          "group_note"
+        ],
+        "name_as_written": "Operating supply (not in list)",
+        "printed_value": "> 0.95",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'Operating supply (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "Comparison",
+      "metric": "output variation",
+      "metric_id": "output_variation",
+      "operator": "=",
+      "value": 0.0008,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "800 µV",
+      "conditions": "0–80 °C; source metric: Temperature variation",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 9,
+        "page": 4,
+        "rules": [
+          "group_note"
+        ],
+        "name_as_written": "output variation",
+        "printed_value": "800",
+        "metric_match": "output variation"
+      }
+    },
+    {
+      "variant": "Comparison",
+      "metric": "temperature coefficient",
+      "metric_id": "temperature_coefficient",
+      "operator": "=",
+      "value": 20.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "ppm/°C",
+      "raw": "20 ppm/°C",
+      "conditions": "0–80 °C; Source unit: ppm/K; unit-name normalization explicitly permitted by the guide; value unchanged.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 10,
+        "page": 4,
+        "rules": [
+          "group_note"
+        ],
+        "name_as_written": "temperature coefficient",
+        "printed_value": "20",
+        "metric_match": "temperature coefficient"
+      }
+    },
+    {
+      "variant": "Comparison",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 2e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.20 mm²",
+      "conditions": "Without compensation; fabricated layout; no area calculated; source metric: Cell area",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 11,
+        "page": 4,
+        "rules": [
+          "group_note"
+        ],
+        "name_as_written": "area",
+        "printed_value": "0.20",
+        "metric_match": "area"
+      }
+    },
+    {
+      "variant": "Internal op-amp",
+      "metric": "dc gain",
+      "metric_id": "dc_gain",
+      "operator": "=",
+      "value": 60.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "60 dB",
+      "conditions": "Op-amp",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E08",
+        "E10"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 12,
+        "page": 4,
+        "rules": [
+          "group_note"
+        ],
+        "name_as_written": "dc gain",
+        "printed_value": "60",
+        "metric_match": "dc gain"
+      }
+    },
+    {
+      "variant": "Internal op-amp",
+      "metric": "GBW",
+      "metric_id": "gbw",
+      "operator": "=",
+      "value": 1200000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "1.2 MHz",
+      "conditions": "Op-amp; source metric: Gain-bandwidth product",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E08",
+        "E11"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 13,
+        "page": 4,
+        "rules": [
+          "group_note"
+        ],
+        "name_as_written": "GBW",
+        "printed_value": "1.2",
+        "metric_match": "gbw"
+      }
+    },
+    {
+      "variant": "Internal op-amp",
+      "metric": "phase margin",
+      "metric_id": "phase_margin",
+      "operator": "=",
+      "value": 63.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "deg",
+      "raw": "63 deg",
+      "conditions": "Op-amp",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E08",
+        "E12"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 14,
+        "page": 4,
+        "rules": [
+          "group_note"
+        ],
+        "name_as_written": "phase margin",
+        "printed_value": "63",
+        "metric_match": "phase margin"
+      }
+    },
+    {
+      "variant": "Internal op-amp",
+      "metric": "offset",
+      "metric_id": "offset",
+      "operator": "=",
+      "value": 0.000625,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "625 µV",
+      "conditions": "Op-amp; source metric: Output-referred systematic offset",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E08",
+        "E13"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 15,
+        "page": 4,
+        "rules": [
+          "group_note"
+        ],
+        "name_as_written": "offset",
+        "printed_value": "625",
+        "metric_match": "offset"
+      }
+    },
+    {
+      "variant": "Internal op-amp",
+      "metric": "supply current",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 3.5e-05,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "35 µA",
+      "conditions": "Op-amp, 25 °C; source metric: Current consumption",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E08",
+        "E14"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 16,
+        "page": 4,
+        "rules": [
+          "group_note"
+        ],
+        "name_as_written": "supply current",
+        "printed_value": "35",
+        "metric_match": "supply current"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "supply voltage",
+      "operator": "=",
+      "value": 1.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "1 V",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "supply voltage",
+        "printed_value": "1"
+      }
+    },
+    {
+      "variant": "main",
+      "parameter": "process",
+      "operator": null,
+      "value": "BiCMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "BiCMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "process",
+        "printed_value": "BiCMOS"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'BiCMOS' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.8 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E06",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "0.8"
+      }
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "main",
+      "name": "resistance",
+      "kind": "resistance",
+      "component_ref": "R0",
+      "value": 13500.0,
+      "unit": "Ω",
+      "raw": "13.5 kΩ",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E36",
+        "E07",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "resistance",
+        "printed_value": "13.5"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "resistance",
+      "kind": "resistance",
+      "component_ref": "R1",
+      "value": 80000.0,
+      "unit": "Ω",
+      "raw": "80 kΩ",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "resistance",
+        "printed_value": "80"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "resistance",
+      "kind": "resistance",
+      "component_ref": "R2",
+      "value": 80000.0,
+      "unit": "Ω",
+      "raw": "80 kΩ",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "resistance",
+        "printed_value": "80"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "resistance",
+      "kind": "resistance",
+      "component_ref": "R3",
+      "value": 35000.0,
+      "unit": "Ω",
+      "raw": "35 kΩ",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "resistance",
+        "printed_value": "35"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "resistance",
+      "kind": "resistance",
+      "component_ref": "R4",
+      "value": 32250.0,
+      "unit": "Ω",
+      "raw": "32.25 kΩ",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E36",
+        "E07",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 4,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "resistance",
+        "printed_value": "32.25"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "resistance",
+      "kind": "resistance",
+      "component_ref": "R5",
+      "value": 32250.0,
+      "unit": "Ω",
+      "raw": "32.25 kΩ",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E36",
+        "E07",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 5,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "resistance",
+        "printed_value": "32.25"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M1",
+      "value": {
+        "W": 0.001,
+        "L": 1e-05
+      },
+      "unit": "m",
+      "raw": "1000/10 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 6,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "1000/10"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M2",
+      "value": {
+        "W": 0.001,
+        "L": 1e-05
+      },
+      "unit": "m",
+      "raw": "1000/10 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 7,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "1000/10"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M3",
+      "value": {
+        "W": 0.001,
+        "L": 1e-05
+      },
+      "unit": "m",
+      "raw": "1000/10 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 8,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "1000/10"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M10",
+      "value": {
+        "W": 0.001,
+        "L": 1e-05
+      },
+      "unit": "m",
+      "raw": "1000/10 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 9,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "1000/10"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M11",
+      "value": {
+        "W": 0.001,
+        "L": 1e-05
+      },
+      "unit": "m",
+      "raw": "1000/10 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 10,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "1000/10"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M12",
+      "value": {
+        "W": 0.001,
+        "L": 1e-05
+      },
+      "unit": "m",
+      "raw": "1000/10 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 11,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "1000/10"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "MS2",
+      "value": {
+        "W": 0.00035,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "350/4 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 12,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "350/4"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "MS3",
+      "value": {
+        "W": 0.00035,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "350/4 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 13,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "350/4"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "MS1",
+      "value": {
+        "W": 8e-05,
+        "L": 8e-07
+      },
+      "unit": "m",
+      "raw": "80/0.8 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 14,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "80/0.8"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M4",
+      "value": {
+        "W": 0.00051,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "510/4 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 15,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "510/4"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M5",
+      "value": {
+        "W": 0.00051,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "raw": "510/4 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 16,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "510/4"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M6",
+      "value": {
+        "W": 0.0001,
+        "L": 2e-06
+      },
+      "unit": "m",
+      "raw": "100/2 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 17,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "100/2"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M7",
+      "value": {
+        "W": 0.0001,
+        "L": 2e-06
+      },
+      "unit": "m",
+      "raw": "100/2 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 18,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "100/2"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M8",
+      "value": {
+        "W": 0.0001,
+        "L": 2e-06
+      },
+      "unit": "m",
+      "raw": "100/2 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 19,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "100/2"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M9",
+      "value": {
+        "W": 0.0001,
+        "L": 2e-06
+      },
+      "unit": "m",
+      "raw": "100/2 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E07",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 20,
+        "page": 2,
+        "rules": [
+          "proposed_design_default"
+        ],
+        "name_as_written": "transistor size",
+        "printed_value": "100/2"
+      }
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": null,
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Analysis Type",
+        "value": "Not stated",
+        "evidence_ids": [
+          "E06",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E19",
+          "E20",
+          "E21",
+          "E22",
+          "E08",
+          "E04",
+          "E36",
+          "E02",
+          "E35",
+          "E05",
+          "E07",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Source Type: Measured (bandgap); simulated (internal op-amp, separate scope)",
+        "evidence_ids": [
+          "E06",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E19",
+          "E20",
+          "E21",
+          "E22",
+          "E08"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Temperature: 25 °C for reference voltage and power; 0–80 °C for temperature variation",
+        "evidence_ids": [
+          "E06",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E19",
+          "E20",
+          "E21",
+          "E22"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Process Corner: Not explicitly stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Analysis Type: Not explicitly stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Other Conditions: Ten samples from the same wafer were used to verify the optimum resistance values. Reported performance is typical.",
+        "evidence_ids": [
+          "E04",
+          "E36"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Additional topology references: Fig. 4 (main); Fig. 1 (first-order architecture); Figs. 2, 3, 5 (supporting circuits)",
+        "evidence_ids": [
+          "E02"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Normalized emitter area — Q1, Q3, QS1: 1 ratio",
+        "evidence_ids": [
+          "E07",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Normalized emitter area — Q2: 24 ratio",
+        "evidence_ids": [
+          "E07",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "R4 and R5 trim range: 30 to 34 kΩ; nominal 32.25 kΩ each",
+        "evidence_ids": [
+          "E04",
+          "E36",
+          "E07",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "R0 trimming range: 12–14 kΩ; selected nominal 13.5 kΩ",
+        "evidence_ids": [
+          "E04",
+          "E36",
+          "E07",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "E02",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "E28",
+      "E29",
+      "E30",
+      "E31",
+      "E32",
+      "E35",
+      "E36"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "In this paper, we present a bandgap circuit capable of generating a reference voltage of 0.54 V."
+    },
+    {
+      "id": "E34",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The circuit, implemented in a submicron BiCMOS technology, operates with a supply voltage of 1 V, consuming 92 µW at room temperature."
+    },
+    {
+      "id": "E02",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. III",
+      "quote": "Fig. 2 shows the circuit schematic of the proposed two-stage operational amplifier."
+    },
+    {
+      "id": "E35",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 2 caption",
+      "quote": "Schematic of the two-stage operational amplifier used."
+    },
+    {
+      "id": "E03",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. V",
+      "quote": "The proposed implementation of the curvature compensation principle requires an additional current mirror and two resistors only."
+    },
+    {
+      "id": "E04",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. VI",
+      "quote": "Actually, experimental result performed on ten samples coming from the same wafer have shown that the optimal values of the resistances correspond to the values obtained in simulation (R0 = 13.5 kΩ and R4,5 = 32.25 kΩ)."
+    },
+    {
+      "id": "E36",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. VI",
+      "quote": "The measurements reported in this section show the typical performances of the circuit."
+    },
+    {
+      "id": "E05",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "The startup circuit shown in Fig. 3 ensures that additional current is continuously provided to the diodes and the resistors until the bandgap circuit reaches the proper operating point."
+    },
+    {
+      "id": "E06",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE III",
+      "quote": "Power Supply Voltage | 1 V"
+    },
+    {
+      "id": "E15",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE III",
+      "quote": "Technology | 0.8 µm BiCMOS"
+    },
+    {
+      "id": "E16",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE III",
+      "quote": "Bandgap Cell Area Without Curvature Compensation | 0.20 mm²"
+    },
+    {
+      "id": "E17",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE III",
+      "quote": "Bandgap Cell Area With Curvature Compensation | 0.25 mm²"
+    },
+    {
+      "id": "E18",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE III",
+      "quote": "Power Consumption @ T = 25° C | 92 µW"
+    },
+    {
+      "id": "E19",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE III",
+      "quote": "Reference Voltage @ T = 25° C | 536 mV"
+    },
+    {
+      "id": "E20",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE III",
+      "quote": "Temperature Variation (0° C ≤ T ≤ 80° C) Without Curvature Compensation | 800 µV → 20 ppm / K"
+    },
+    {
+      "id": "E21",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE III",
+      "quote": "Temperature Variation (0° C ≤ T ≤ 80° C) With Curvature Compensation | 300 µV → 7.5 ppm / K"
+    },
+    {
+      "id": "E22",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE III",
+      "quote": "Dependence on the Supply Voltage | 114 µV / V → 212 ppm / V"
+    },
+    {
+      "id": "E07",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "Q1, Q3, QS1 | Normalized Area = 1"
+    },
+    {
+      "id": "E23",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "Q2 | Normalized Area = 24"
+    },
+    {
+      "id": "E24",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "M1, M2, M3, M10, M11, M12 | W = 1000 µm, L = 10 µm"
+    },
+    {
+      "id": "E25",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "MS2, MS3 | W = 350 µm, L = 4 µm"
+    },
+    {
+      "id": "E26",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "MS1 | W = 80 µm, L = 0.8 µm"
+    },
+    {
+      "id": "E27",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "M4, M5 | W = 510 µm, L = 4 µm"
+    },
+    {
+      "id": "E28",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "M6, M7, M8, M9 | W = 100 µm, L = 2 µm"
+    },
+    {
+      "id": "E29",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "R0 | 12 ÷ 14 kΩ (Nominal 13.5 kΩ)"
+    },
+    {
+      "id": "E30",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "R1, R2 | 80 kΩ"
+    },
+    {
+      "id": "E31",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "R3 | 35 kΩ"
+    },
+    {
+      "id": "E32",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "R4, R5 | 30 ÷ 34 kΩ (Nominal 32.25 kΩ)"
+    },
+    {
+      "id": "E08",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "Its simulated features are summarized in Table I."
+    },
+    {
+      "id": "E09",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. VI",
+      "quote": "The circuit operates properly with supply voltages higher than 0.95 V and achieves a dependence on the supply voltage as low as 212 ppm/V."
+    },
+    {
+      "id": "E33",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. VI",
+      "quote": "The total current consumption of the circuit at room temperature is 92 µA."
+    },
+    {
+      "id": "E10",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "DC Gain | 60 dB"
+    },
+    {
+      "id": "E11",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "Gain-Bandwidth Product | 1.2 MHz"
+    },
+    {
+      "id": "E12",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "Phase Margin | 63°"
+    },
+    {
+      "id": "E13",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "Output Referred Systematic Offset Voltage | 625 µV"
+    },
+    {
+      "id": "E14",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "TABLE I",
+      "quote": "Current Consumption @ T = 25° C | 35 µA"
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "No named simulation or measurement corner."
+    },
+    {
+      "field": "constraints: load capacitance",
+      "reason": "not_stated",
+      "note": "No explicit load for bandgap performance."
+    },
+    {
+      "field": "objectives: Simulation analysis",
+      "reason": "not_stated",
+      "note": "No named analysis type for Table I."
+    },
+    {
+      "field": "objectives: comparison variant power",
+      "reason": "ambiguous",
+      "note": "TableIII does not independently identify power for the uncompensated comparison. Annotation decision: leave this comparison value unassigned; do not copy the compensated-design value."
+    },
+    {
+      "field": "objectives: comparison variant reference voltage",
+      "reason": "ambiguous",
+      "note": "TableIII does not independently identify reference voltage for the uncompensated comparison. Annotation decision: leave this comparison value unassigned; do not copy the compensated-design value."
+    },
+    {
+      "field": "objectives: comparison variant supply dependence",
+      "reason": "ambiguous",
+      "note": "TableIII does not independently identify supply dependence for the uncompensated comparison. Annotation decision: leave this comparison value unassigned; do not copy the compensated-design value."
+    },
+    {
+      "field": "design variables: Compensation capacitance Cc value",
+      "reason": "not_stated",
+      "note": "Compensation capacitor is described in Section III (PDF Page 2, Fig. 2), but its numerical value is not provided."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/933463.pdf",
+    "annotator": "First Pass completion and review checkboxes confirmed by user / 2026-11-27",
+    "verification": {
+      "Values and units checked": false,
+      "Classification checked": false,
+      "Evidence verified": false,
+      "Variant separation checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'supply voltage goal (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 0,
+          "page": 1,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "supply voltage goal (not in list)",
+          "printed_value": "1",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'curvature error (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 1,
+          "page": 1,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "curvature error (not in list)",
+          "printed_value": "minimize",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'Operating supply (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 7,
+          "row": 8,
+          "page": 4,
+          "rules": [
+            "group_note"
+          ],
+          "name_as_written": "Operating supply (not in list)",
+          "printed_value": "> 0.95",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'BiCMOS' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 1,
+          "page": 2,
+          "rules": [
+            "proposed_design_default"
+          ],
+          "name_as_written": "process",
+          "printed_value": "BiCMOS"
+        }
+      }
+    ],
+    "features": [
+      "group_note",
+      "inequality",
+      "long_worksheet",
+      "no_metric_id",
+      "proposed_design_default",
+      "qualitative",
+      "single_design",
+      "text_value",
+      "variant_group_note",
+      "w_l_value"
+    ],
+    "corrections": []
+  }
+}

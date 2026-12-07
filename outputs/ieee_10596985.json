@@ -1,0 +1,631 @@
+{
+  "source": {
+    "paper_id": "ieee_10596985",
+    "title": "A High-PSRR NMOS LDO Regulator With Intrinsic Gain-Tracking Ripple Cancellation Technique",
+    "doi": "10.1109/TCSI.2024.3422001",
+    "year": 2024
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "ldo",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 12",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "quiescent current",
+      "metric_id": "quiescent_current",
+      "operator": "=",
+      "value": 3.7e-06,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "3.7 µA",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 5e-14,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.05 µm2",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e3",
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Load Regulation",
+      "metric_id": "load_regulation",
+      "operator": "=",
+      "value": 0.034,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/A",
+      "raw": "0.034",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e11",
+        "e12"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "current efficiency",
+      "metric_id": "current_efficiency",
+      "operator": "=",
+      "value": 98.2,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "%",
+      "raw": "98.2 %",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e13"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "transient response",
+      "metric_id": "transient_response_time",
+      "operator": "=",
+      "value": 2.0000000000000002e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "s",
+      "raw": "200 ns",
+      "conditions": "a change in the VIN from 1.4 to 2.4 V at an edge time",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e14"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Dropout Voltage",
+      "metric_id": "dropout_voltage",
+      "operator": "=",
+      "value": 0.2,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "200",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e15"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Undershoot",
+      "metric_id": "transient_deviation",
+      "operator": "=",
+      "value": 0.033,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "33",
+      "conditions": "Voltage",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e16"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Overshoot",
+      "metric_id": "transient_deviation",
+      "operator": "=",
+      "value": 0.017,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "17",
+      "conditions": "Voltage",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e17",
+        "e18"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Line Regulation",
+      "metric_id": "line_regulation",
+      "operator": "=",
+      "value": 0.00683,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/V",
+      "raw": "6.83‡",
+      "conditions": "Under maximum load conditions.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e19",
+        "e20"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "PSRR",
+      "metric_id": "psrr",
+      "operator": "=",
+      "value": -97.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "-97dB",
+      "conditions": "FOM1 (upto FOM2; Heavy-Load PSRR@ Middle-Load PSRR@ Light-Load",
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e21",
+        "e22",
+        "e23",
+        "e24",
+        "e25",
+        "e26",
+        "e27",
+        "e28",
+        "e29",
+        "e30",
+        "e31",
+        "e32",
+        "e33",
+        "e34"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 1.8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.18 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "e8"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "technology",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "e8"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "load_capacitance",
+      "operator": "=",
+      "value": 4.7e-06,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "F",
+      "raw": "4.7",
+      "status": "stated",
+      "evidence_ids": [
+        "e9",
+        "e10"
+      ]
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "main",
+      "name": "IL",
+      "kind": "bias_current",
+      "component_ref": "IL",
+      "value": 0.1,
+      "unit": "A",
+      "raw": "100 mA",
+      "status": "stated",
+      "evidence_ids": [
+        "e7"
+      ]
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": "both",
+    "corner": "process corner",
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": [
+      "e6"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The proposed LDO is fabricated using a 180 nm CMOS process and achieves a quiescent current of 3.7 µA with superior figure- of-merits (FOMs) of 7.6E9 (FOM1) and 0.005 ps (FOM2)."
+    },
+    {
+      "id": "e2",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. III",
+      "quote": "In Fig. 16(c), the total quiescent current varies from 3.7 µA to 1.74 mA as the IL changes from 0 to 100 mA."
+    },
+    {
+      "id": "e3",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. II",
+      "quote": "This parasitic capacitance is uniformly distributed along the poly-resistor, where the deposited and field oxides have capacitances of 0.5 fF/µm2 and 0.05 µm2, respectively [19]."
+    },
+    {
+      "id": "e4",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. II",
+      "quote": "RFB2 had a poly area of 53.44 µm2, resulting in parasitic capacitance Cp(SA) of approximately 29.3 fF."
+    },
+    {
+      "id": "e5",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. III",
+      "quote": "The total active area of the LDO was 0.022 mm2."
+    },
+    {
+      "id": "e6",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. II",
+      "quote": "Fig. 11(b) shows the variations in phase margin with changes in IL under process corner, supply voltage, and temperature (PVT) variations."
+    },
+    {
+      "id": "e7",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. II",
+      "quote": "The phase margins for the cases when IL = 100 mA, 50 mA, 10 mA, 1 mA, and 100 µA were 58◦, 86◦, 96◦, 110◦, and 49◦, respectively."
+    },
+    {
+      "id": "e8",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. III",
+      "quote": "The LDO was fabricated using 0.18 µm CMOS technology, and chip micrograph is shown in Fig. 13."
+    },
+    {
+      "id": "e9",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This work | CL [µF] | 4.7"
+    },
+    {
+      "id": "e10",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. III",
+      "quote": "A CL capacitance of 4.7 µF of the was used to stabilize the LDO."
+    },
+    {
+      "id": "e11",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This work | Load Regulation [mV/mA] | 0.034"
+    },
+    {
+      "id": "e12",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. III",
+      "quote": "As shown in Fig. 16(a), the load regulation is 0.034 mV/mA."
+    },
+    {
+      "id": "e13",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. III",
+      "quote": "Under heavy load conditions, the current efficiency is 98.2 % [26]."
+    },
+    {
+      "id": "e14",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. III",
+      "quote": "The measured line transient response with a change in the VIN from 1.4 to 2.4 V at an edge time of 200 ns under maximum load conditions is shown in Fig. 16(e)."
+    },
+    {
+      "id": "e15",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This work | Dropout Voltage [mV] | 200"
+    },
+    {
+      "id": "e16",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This work | Undershoot Voltage [mV] | 33"
+    },
+    {
+      "id": "e17",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This work | Overshoot Voltage [mV] | 17"
+    },
+    {
+      "id": "e18",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. III",
+      "quote": "The measured undershoot and overshoot voltages were 33 and 17 mV, respectively, and the IGTRC LDO settled in 2.6 µs (TS)."
+    },
+    {
+      "id": "e19",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This work | Line Regulation [mV/V] | 6.83‡"
+    },
+    {
+      "id": "e20",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. III",
+      "quote": "The line regulation is 6.83 mV/V when IL is 100 mA, as depicted in Fig. 16(b)."
+    },
+    {
+      "id": "e21",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This work | FOM1 (upto FOM2 [ps] PSRR@ Heavy-Load PSRR@ Middle-Load PSRR@ Light-Load | -97dB"
+    },
+    {
+      "id": "e22",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This work | FOM1 (upto FOM2 [ps] PSRR@ Heavy-Load PSRR@ Middle-Load PSRR@ Light-Load | -85dB"
+    },
+    {
+      "id": "e23",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This work | FOM1 (upto FOM2 [ps] PSRR@ Heavy-Load PSRR@ Middle-Load PSRR@ Light-Load | -65dB"
+    },
+    {
+      "id": "e24",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This work | FOM1 (upto FOM2 [ps] PSRR@ Heavy-Load PSRR@ Middle-Load PSRR@ Light-Load | -92dB"
+    },
+    {
+      "id": "e25",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. III",
+      "quote": "Based on case 1, a PSRR of -91 dB is achieved at the relatively low frequency of 1 kHz."
+    },
+    {
+      "id": "e26",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This work | FOM1 (upto FOM2 [ps] PSRR@ Heavy-Load PSRR@ Middle-Load PSRR@ Light-Load | -78dB"
+    },
+    {
+      "id": "e27",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This work | FOM1 (upto FOM2 [ps] PSRR@ Heavy-Load PSRR@ Middle-Load PSRR@ Light-Load | -77dB"
+    },
+    {
+      "id": "e28",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This work | FOM1 (upto FOM2 [ps] PSRR@ Heavy-Load PSRR@ Middle-Load PSRR@ Light-Load | -50dB"
+    },
+    {
+      "id": "e29",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This work | FOM1 (upto FOM2 [ps] PSRR@ Heavy-Load PSRR@ Middle-Load PSRR@ Light-Load | -83dB"
+    },
+    {
+      "id": "e30",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This work | FOM1 (upto FOM2 [ps] PSRR@ Heavy-Load PSRR@ Middle-Load PSRR@ Light-Load | -95dB"
+    },
+    {
+      "id": "e31",
+      "page": 2,
+      "pages": [
+        2,
+        3
+      ],
+      "locator": "Sec. II",
+      "quote": "As a result, the signal generated by the intrinsic gain- tracking stage and the error signal from the EA are simultaneously summed by the SA, resulting in improved PSRR performance (> 50 dB up to 10 MHz) for a wide IL range (100 µA–100 mA)."
+    },
+    {
+      "id": "e32",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. III",
+      "quote": "In the higher frequency range up to 10 MHz, the PSRR remains above 50 dB for different IL values."
+    },
+    {
+      "id": "e33",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. IV",
+      "quote": "The proposed LDO achieved a PSRR of 50 dB up to 10 MHz with 3.7 µA of IQ, along with FoM1 and FoM2 values of 7.6E9 and 0.005 ps, respectively."
+    },
+    {
+      "id": "e34",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. II",
+      "quote": "As shown in Fig. 6(c), the PSRR improvement ranges from 3 dB to 55 dB as IL was varied at a low frequency (10 kHz)."
+    },
+    {
+      "id": "e0",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 12 caption",
+      "quote": "Fig. 12."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "constraints.vdd",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.power",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.output_current",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.output_noise",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

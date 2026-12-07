@@ -1,0 +1,516 @@
+{
+  "source": {
+    "paper_id": "1522555",
+    "title": "A 2.4 GHz CMOS Sub-Sampling Mixer With Integrated Filtering",
+    "doi": "10.1109/JSSC.2005.857364",
+    "year": 2005
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "mixer",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 3",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "NF",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 21.8,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "21.8",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9",
+        "e10",
+        "e11"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "input impedance",
+      "metric_id": "input_impedance",
+      "operator": "=",
+      "value": 50.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Ω",
+      "raw": "50 Ω",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e12"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "gain",
+      "metric_id": "conversion_gain",
+      "operator": "=",
+      "value": 4.6,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "4.6 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e13",
+        "e14",
+        "e15"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "current",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 0.001,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "1 mA",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e16",
+        "e17",
+        "e18",
+        "e19",
+        "e20"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "SFDR",
+      "metric_id": "sfdr",
+      "operator": "=",
+      "value": 53.2,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBc",
+      "raw": "53.2 dBc",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e9"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "=",
+      "value": 20000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "20 MHz",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e9"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Noise Figure",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 21.5,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "21.5",
+      "conditions": "Simulated With Output Buffer",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "e24"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Noise Figure",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 20.4,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "20.4",
+      "conditions": "Simulated Without Output Buffer",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "e25"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": "=",
+      "value": -6.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "-6dBm",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e26"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 1.8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.18μm",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "technology",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "vdd",
+      "operator": "=",
+      "value": 1.5,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "1.5 V",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e21",
+        "e22",
+        "e23"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "both",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE IV",
+      "quote": "This Work | Technology | 0.18μm CMOS"
+    },
+    {
+      "id": "e2",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The mixer was fabricated in a 0.18 µ m CMOS process and measured results are presented for an RF input frequency of 2.42 GHz and a sampling frequency of 100 MHz."
+    },
+    {
+      "id": "e3",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "The proposed sample and hold shown in Fig. 3 was imple- mented in a 0.18 µm CMOS process."
+    },
+    {
+      "id": "e4",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. VI",
+      "quote": "A sub-sampling mixer in the form of an LNA with a sampling switch and hold capacitor incorporated into the parallel reso- nant LC load been designed and fabricated in a 0.18 µ m CMOS process."
+    },
+    {
+      "id": "e5",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE IV",
+      "quote": "This Work | NF (dB) | 21.8"
+    },
+    {
+      "id": "e6",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "With a measured noise ﬁgure of 21.8 dB, the proposed circuit shows improved performance compared to other published sub-sampling mixers."
+    },
+    {
+      "id": "e7",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "The noise ﬁgure of the parallel resonant sampler is 17.6 dB, and the noise ﬁgure of the standard sampler is 21.9 dB."
+    },
+    {
+      "id": "e8",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "Noise Figure The measured noise ﬁgure at an output frequency of 20 MHz with a broadband noise input and a sampling frequency of 100 MHz was 21.8 dB and the simulated noise ﬁgure was 21.5 dB."
+    },
+    {
+      "id": "e9",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "With a noise ﬁgure of 21.8 dB, the mixer has a SFDR of 53.2 dBc with a signal bandwidth of 20 MHz. ��� 2 is less critical in this case due to the differential sub-sampling architecture where down- conversion is achieved by aliasing and the LC load attenuates the baseband second-order products generated by the transcon- ductors."
+    },
+    {
+      "id": "e10",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. VI",
+      "quote": "The measured noise ﬁgure of the circuit is 21.8 dB, an improvement over previously designed sub-sampling mixers which have demonstrated noise ﬁgures of up to 47 dB."
+    },
+    {
+      "id": "e11",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The simulated noise ﬁgure of the mixer excluding the output buffers was 20.4 dB."
+    },
+    {
+      "id": "e12",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "For the purposes of the noise ﬁgure comparison it was assumed that the hold capacitors were followed by output buffers with unity gain, inﬁnite input impedance and 50 Ω output impedance so that the voltage noise shown in Fig. 6 appeared across a matched 50 Ω load impedance."
+    },
+    {
+      "id": "e13",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "The sub-sampling mixer proposed in this work has a lower noise ﬁgure than the basic sub-sampling mixer because the proposed mixer has a gain of 4.6 dB whereas the standard mixer has a loss of 0.5 dB."
+    },
+    {
+      "id": "e14",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. V",
+      "quote": "The simulated sampled voltage gain of the mixer is 2.65 dB."
+    },
+    {
+      "id": "e15",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The measured gain of the mixer including the buffers is 2.1 dB."
+    },
+    {
+      "id": "e16",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "A simulation was done to examine transient voltage across the in- ductor in a parallel resonant sampler consisting of a 4.3 nH in- ductor, an nMOS switch with 60 ﬁngers of width 2.5 µm and length 180 nm, a 1 pF capacitor, an ideal 100 MHz clock signal with varying transition times, and an ideal 2.4 GHz sinusoidal current drive with an amplitude of 1 mA."
+    },
+    {
+      "id": "e17",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. V",
+      "quote": "The mixer gain is relatively low because the current to the differ- ential pair is 0.5 mA."
+    },
+    {
+      "id": "e18",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "Power Consumption The simulated current consumption of the mixer core and output buffers is 25 mA, of which 24.5 mA is consumed by the output buffers."
+    },
+    {
+      "id": "e19",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The measured cur- rent consumption of the mixer core and output buffers is 26 mA."
+    },
+    {
+      "id": "e20",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The simulated current consumption of the clock buffer is 21 mA and the measured current consumption is 19 mA."
+    },
+    {
+      "id": "e21",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "A simple in- verter-based clock buffer with a supply voltage of 1.5 V cannot be used to generate the required switching levels even if clock boosting is used."
+    },
+    {
+      "id": "e22",
+      "page": 4,
+      "pages": [
+        4,
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "A three stage clock buffer with a 5 V supply was used to gen- erate the clock signals for the nMOS and pMOS switches. 3.3 V devices were used throughout the buffer in such a way that the breakdown voltage was not exceeded under transient or static conditions."
+    },
+    {
+      "id": "e23",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "A 5 V supply was necessary for the test chip to allow sufﬁciently fast clock transitions to be obtained using a sinu- soidal clock input source."
+    },
+    {
+      "id": "e24",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE III",
+      "quote": "Proposed | Noise Figure (dB) Simulated With Output Buffer | 21.5"
+    },
+    {
+      "id": "e25",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE III",
+      "quote": "Proposed | Noise Figure (dB) Simulated Without Output Buffer | 20.4"
+    },
+    {
+      "id": "e26",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE IV",
+      "quote": "This Work | IIP3 (dBm) | -6dBm"
+    },
+    {
+      "id": "e0",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 3 caption",
+      "quote": "Fig. 3."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.power",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

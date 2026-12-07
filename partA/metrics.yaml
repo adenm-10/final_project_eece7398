@@ -1,0 +1,135 @@
+# Adds what partA/metric_vocabulary.csv lacks. Metric ids and their synonyms live in the CSV;
+# every id here must exist there.
+#   unit:     canonical units the value may have (same convention as the ground truth: SI without
+#             prefix; dB, dBm, %, deg kept as printed). A value whose unit is not listed does not
+#             fit the metric, so the keyword scan tries the next-nearest metric name instead.
+#   better:   higher | lower (kept for later rules; operators come from the printed text)
+#   analysis: simulation analysis the metric needs (dc, ac, tran, noise, pss, sp)
+metrics:
+  dc_gain:                {unit: [dB, V/V], better: higher, analysis: ac}
+  gain:                   {unit: [dB, V/V], better: higher, analysis: ac}
+  power_gain:             {unit: [dB], better: higher, analysis: sp}
+  maximum_available_gain: {unit: [dB], better: higher, analysis: sp}
+  conversion_gain:        {unit: [dB], better: higher, analysis: pss}
+  transimpedance_gain:    {unit: [dBΩ, dB, Ω], better: higher, analysis: ac}
+  gbw:                    {unit: [Hz], better: higher, analysis: ac}
+  bandwidth_3db:          {unit: [Hz], better: higher, analysis: ac}
+  phase_margin:           {unit: [deg], better: higher, analysis: ac}
+  slew_rate:              {unit: [V/s], better: higher, analysis: tran}
+  settling_time:          {unit: [s], better: lower, analysis: tran}
+  cmrr:                   {unit: [dB], better: higher, analysis: ac}
+  psrr:                   {unit: [dB], better: higher, analysis: ac}
+  power:                  {unit: [W], better: lower, analysis: dc}
+  supply_current:         {unit: [A], better: lower, analysis: dc}
+  quiescent_current:      {unit: [A], better: lower, analysis: dc}
+  area:                   {unit: [m²], better: lower}
+  noise_figure:           {unit: [dB], better: lower, analysis: noise}
+  noise_figure_min:       {unit: [dB], better: lower, analysis: noise}
+  input_noise:            {unit: [V/√Hz, A/√Hz, V], better: lower, analysis: noise}
+  output_noise:           {unit: [V/√Hz, V], better: lower, analysis: noise}
+  nef:                    {unit: [null], better: lower, analysis: noise}
+  iip3:                   {unit: [dBm], better: higher, analysis: pss}
+  oip3:                   {unit: [dBm], better: higher, analysis: pss}
+  iip2:                   {unit: [dBm], better: higher, analysis: pss}
+  p1db_in:                {unit: [dBm], better: higher, analysis: pss}
+  p1db_out:               {unit: [dBm], better: higher, analysis: pss}
+  psat:                   {unit: [dBm], better: higher, analysis: pss}
+  pae:                    {unit: ["%"], better: higher, analysis: pss}
+  drain_efficiency:       {unit: ["%"], better: higher, analysis: pss}
+  s11:                    {unit: [dB], better: lower, analysis: sp}
+  reverse_isolation:      {unit: [dB], better: lower, analysis: sp}
+  phase_noise:            {unit: [dBc/Hz], better: lower, analysis: pss}
+  tuning_range:           {unit: [Hz, "%"], better: higher, analysis: pss}
+  dropout_voltage:        {unit: [V], better: lower, analysis: dc}
+  line_regulation:        {unit: [V/V, "%/V"], better: lower, analysis: dc}
+  load_regulation:        {unit: [V/A, Ω, "%/A"], better: lower, analysis: dc}
+  reference_voltage:      {unit: [V], analysis: dc}
+  temperature_coefficient: {unit: [ppm/°C, ppm/K], better: lower, analysis: dc}
+  supply_dependence:      {unit: ["%/V", ppm/V, V/V], better: lower, analysis: dc}
+  offset:                 {unit: [V], better: lower, analysis: dc}
+  output_swing:           {unit: [V], better: higher, analysis: dc}
+  input_range:            {unit: [V], better: higher, analysis: dc}
+  snr:                    {unit: [dB], better: higher, analysis: tran}
+  sndr:                   {unit: [dB], better: higher, analysis: tran}
+  sfdr:                   {unit: [dB, dBc], better: higher, analysis: tran}
+  enob:                   {unit: [bit], better: higher, analysis: tran}
+  thd:                    {unit: [dB, "%"], better: lower, analysis: tran}
+  dnl:                    {unit: [LSB], better: lower, analysis: tran}
+  inl:                    {unit: [LSB], better: lower, analysis: tran}
+  sample_rate:            {unit: [S/s, Hz], better: higher, analysis: tran}
+  resolution:             {unit: [bit], better: higher}
+  dynamic_range:          {unit: [dB], better: higher, analysis: tran}
+  # added 2026-12-02 when the CSV grew to 78 ids
+  vco_gain:               {unit: [Hz/V], analysis: pss}
+  gain_range:             {unit: [dB], better: higher, analysis: ac}
+  gain_error:             {unit: [dB, "%"], better: lower, analysis: ac}
+  fractional_bandwidth:   {unit: ["%"], better: higher, analysis: sp}
+  cutoff_frequency:       {unit: [Hz], analysis: ac}
+  oscillation_frequency:  {unit: [Hz], analysis: pss}
+  transient_response_time: {unit: [s], better: lower, analysis: tran}
+  transient_deviation:    {unit: [V], better: lower, analysis: tran}
+  current_efficiency:     {unit: ["%"], better: higher, analysis: dc}
+  output_current:         {unit: [A], better: higher, analysis: dc}
+  transconductance:       {unit: [A/V], better: higher, analysis: ac}
+  im3:                    {unit: [dB, dBc], better: lower, analysis: pss}
+  hd3:                    {unit: [dB, dBc], better: lower, analysis: tran}
+  output_power:           {unit: [dBm, W], better: higher, analysis: pss}
+  evm:                    {unit: [dB, "%"], better: lower, analysis: pss}
+  s22:                    {unit: [dB], better: lower, analysis: sp}
+  vswr:                   {unit: [null], better: lower, analysis: sp}
+  stability_factor:       {unit: [null], better: higher, analysis: sp}
+  input_impedance:        {unit: [Ω], analysis: sp}
+  group_delay:            {unit: [s], analysis: sp}
+  group_delay_variation:  {unit: [s], better: lower, analysis: sp}
+  stopband_attenuation:   {unit: [dB], better: higher, analysis: ac}
+  crosstalk:              {unit: [dB], better: lower, analysis: ac}
+  supply_pushing:         {unit: [Hz/V, Hz], better: lower, analysis: pss}
+  output_variation:       {unit: [V, "%", Hz], better: lower, analysis: dc}
+
+# Fixed conditions of the design (schema: constraints[]) that S7 extracts. Their names (aliases) are in the CSV.
+# The CSV's other constraint ids (process, feature_size, source_impedance) are only used by the scorer for now;
+# the technology is found by its own pattern (extract.TECH_RE).
+constraints:
+  vdd:              {unit: [V]}
+  load_capacitance: {unit: [F]}
+  load_resistance:  {unit: [Ω]}
+
+# Test conditions (schema: simulation_conditions). Found by their own patterns in extract.py.
+test_conditions: [temperature, corner]
+
+# What every task must either fill or list in missing_information.
+# Keys are papers.csv circuit_type; "a|b" means any one of them counts. "common" applies to every type.
+# common entries name a task field; the others are metric ids (power is the metric id, supply current doesn't count).
+checklists:
+  common:            [constraints.process, constraints.vdd, simulation_conditions.temperature_C,
+                      simulation_conditions.corner, power]
+  op_amp:            [dc_gain, gbw, phase_margin, slew_rate, input_noise, offset]
+  ota:               [transconductance, bandwidth_3db, thd|im3|sfdr, input_noise]
+  ldo:               [dropout_voltage, quiescent_current, output_current, line_regulation, load_regulation,
+                      psrr, transient_deviation, output_noise]
+  bandgap:           [reference_voltage, temperature_coefficient, line_regulation|supply_dependence, psrr, output_noise]
+  voltage_reference: [reference_voltage, temperature_coefficient, line_regulation|supply_dependence, psrr, output_noise]
+  lna:               [power_gain, noise_figure, s11, iip3|p1db_in, bandwidth_3db]
+  mixer:             [conversion_gain, noise_figure, iip3|p1db_in]
+  pa:                [output_power|psat|p1db_out, pae|drain_efficiency, power_gain, bandwidth_3db]
+  vco:               [oscillation_frequency, tuning_range, phase_noise]
+  tia:               [transimpedance_gain, bandwidth_3db, input_noise]
+  adc:               [resolution, sample_rate, sndr|enob, sfdr, dnl, inl]
+  filter:            [cutoff_frequency, dynamic_range, iip3|thd, input_noise|output_noise]
+  comparator:        [sample_rate, offset]
+  pga_vga:           [gain_range, bandwidth_3db, thd|iip3]
+  other:             []
+
+# Metrics that mean little without a condition: a value without one gets the condition listed as missing.
+needs_condition:
+  phase_noise: offset frequency
+  psrr: frequency
+  noise_figure: frequency
+  power_gain: frequency
+  s11: frequency
+  sndr: input frequency
+  sfdr: input frequency
+  temperature_coefficient: temperature range
+  transient_deviation: load step
+  gbw: load capacitance
+  phase_margin: load capacitance

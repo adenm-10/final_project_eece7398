@@ -1,0 +1,464 @@
+{
+  "source": {
+    "paper_id": "1388645",
+    "title": "An Ultra-Wideband CMOS Low Noise Amplifier for 3–5-GHz UWB System",
+    "doi": "10.1109/JSSC.2004.840951",
+    "year": 2005
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "lna",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 2",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": " 3-dB gain bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "range",
+      "value": {
+        "min": 2000000000.0,
+        "max": 4600000000.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "2–4.6 GHz",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "NF",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 2.3,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "2.3 dB",
+      "conditions": "minimum",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e1"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "power gain",
+      "metric_id": "power_gain",
+      "operator": "=",
+      "value": 9.8,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "9.8 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e5"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "input IP3",
+      "metric_id": "iip3",
+      "operator": "=",
+      "value": -7.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "−7 dBm",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e6"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.0126,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "12.6 mW",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e1"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "input return loss",
+      "metric_id": "s11",
+      "operator": ">=",
+      "value": 9.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "higher than 9.0 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e3",
+        "e7"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "output return loss",
+      "metric_id": "s22",
+      "operator": ">=",
+      "value": 11.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "higher than 11 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e8"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "reverse isolation",
+      "metric_id": "reverse_isolation",
+      "operator": "=",
+      "value": 20.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "20-dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e9"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "NF",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 2.3,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "2.3 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e10",
+        "e11"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "NF",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 2.3,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "2.3 dB",
+      "conditions": "minimum; 3 GHz and stays at less than 3 dB up to 4 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e12"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": "range",
+      "value": {
+        "min": 2.3,
+        "max": 7.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "2.3 -7",
+      "conditions": "NF*",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e13"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "vdd",
+      "operator": "=",
+      "value": 1.8,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "1.8-V",
+      "status": "stated",
+      "evidence_ids": [
+        "e3"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 1.8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.18 μm",
+      "status": "stated",
+      "evidence_ids": [
+        "e14",
+        "e15",
+        "e16",
+        "e17"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "technology",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "e14",
+        "e15",
+        "e16",
+        "e17"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "both",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "Mea- surements show a − 3-dB gain bandwidth of 2–4.6 GHz, a min- imum NF of 2.3 dB, a power gain of 9.8 dB, better than − 9 dB of input matching, and an input IP3 of −7 dBm, while consuming only 12.6 mW of power."
+    },
+    {
+      "id": "e2",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "The maximum power gain (�21) +9.8 dB and the −3-dB bandwidth covers 2–4.6 GHz."
+    },
+    {
+      "id": "e3",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "The measured results shows more than 9 dB of input return loss, a higher than 11 dB output return loss, a peak gain of 9.8 dB over the − 3-dB bandwidth of 2–4.6 GHz, while dissipating 7 mA from a 1.8-V supply."
+    },
+    {
+      "id": "e4",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "With feedback re- sistor Rf, the bandwidth extends to cover 3–5 GHz."
+    },
+    {
+      "id": "e5",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "The size of the cascode transistor M2(2�0/0·1� µ ) is decided considering a trade-off between gain (�21) −3-dB bandwidth."
+    },
+    {
+      "id": "e6",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "The input referred IP3 is measured as − 7 dBm for the two-tone signals of 4 GHz and 4.5 GHz."
+    },
+    {
+      "id": "e7",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "As can be seen in Fig. 4, the measured input return loss (�11) is higher than 9.0 dB over a 3–5-GHz range."
+    },
+    {
+      "id": "e8",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "The output return loss (�22) is higher than 11 dB for the same frequency range due to the source follower output stage."
+    },
+    {
+      "id": "e9",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "As can be seen from Fig. 4, the re- verse isolation (�12) approaches the 20-dB range due to the feedback network."
+    },
+    {
+      "id": "e10",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "The measured NF shows a minimum value of 2.3 dB at 3 GHz and stays at less than 3 dB � are implemented as external components. up to 4 GHz, but rises up to 5.2 dB at 5 GHz."
+    },
+    {
+      "id": "e11",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "From the simulation, the feedback resistor Rf degrades the am- pliﬁer NF to approximately 0.6 dB."
+    },
+    {
+      "id": "e12",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "The minimum NF is 2.3 dB at 3 GHz and stays at less than 3 dB up to 4 GHz, but rises up to 5.2 dB at 5 GHz."
+    },
+    {
+      "id": "e13",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "This work 2~4.6 | NF* IIP3 (dB) (dBm) | 2.3 -7"
+    },
+    {
+      "id": "e14",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "This work 2~4.6 | Technology | 0.18 μm CMOS"
+    },
+    {
+      "id": "e15",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The proposed UWB ampliﬁer is implemented in 0.18-µ m CMOS technology for a 3.1–5-GHz UWB system."
+    },
+    {
+      "id": "e16",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. III",
+      "quote": "The proposed topology shown in Fig. 2(a) is applied to a 3.1–5-GHz wideband ampliﬁer based on 0.18-µ m CMOS technology."
+    },
+    {
+      "id": "e17",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "The proposed topology is applied for a 3.1–5-GHz UWB ampliﬁer implementation based on 0.18-µ m CMOS technology."
+    },
+    {
+      "id": "e0",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 2 caption",
+      "quote": "Fig. 2."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

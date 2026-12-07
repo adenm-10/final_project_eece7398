@@ -1,0 +1,399 @@
+{
+  "source": {
+    "paper_id": "1261293",
+    "title": "1.25-Gb/s Regulated Cascode CMOS Transimpedance Amplifier for Gigabit Ethernet Applications",
+    "doi": "10.1109/JSSC.2003.820884",
+    "year": 2004
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "tia",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 2",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "Transimpedance Gain",
+      "metric_id": "transimpedance_gain",
+      "operator": "=",
+      "value": 800.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Ω",
+      "raw": "800Ω",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e5",
+        "e6",
+        "e7"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "3-dB bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "=",
+      "value": 950000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "950 MHz",
+      "conditions": "0.5-pF photodiode capacitance",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e7"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "=",
+      "value": 860000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "860MHz",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e10",
+        "e11",
+        "e12"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "=",
+      "value": 1014000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "1.014 GHz",
+      "conditions": "With no photodiode capacitance",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e13"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "input resistance",
+      "metric_id": "input_impedance",
+      "operator": "=",
+      "value": 50.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Ω",
+      "raw": "50 Ω",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e14",
+        "e15"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Noise Current Density",
+      "metric_id": "input_noise",
+      "operator": "=",
+      "value": 6.2999999999999994e-12,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A/√Hz",
+      "raw": "6.3pA/sqrtHz",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e16",
+        "e17"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Power Consumption",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.085,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "85mW",
+      "conditions": "core",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e8",
+        "e9",
+        "e18"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 6e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.6μm",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "technology",
+      "operator": null,
+      "value": "digital CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "digital CMOS",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "vdd",
+      "operator": "=",
+      "value": 5.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "5-V",
+      "status": "stated",
+      "evidence_ids": [
+        "e8",
+        "e9"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "measured",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "This Work | Technologies | 0.6μm"
+    },
+    {
+      "id": "e2",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "A transimpedance amplifier (TIA) has been realized in a 0.6-µ m digital CMOS technology for Gigabit Ethernet applications."
+    },
+    {
+      "id": "e3",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "This proposed RGC TIA is realized in a 0.6-µ m CMOS technology for targeting 1.25-Gb/s Gigabit Ethernet applications."
+    },
+    {
+      "id": "e4",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. IV",
+      "quote": "Test chips of the RGC TIA were implemented in a 0.6- µm digital CMOS technology."
+    },
+    {
+      "id": "e5",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "This Work | Transimpedance Gain | 800Ω"
+    },
+    {
+      "id": "e6",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "Test chips were electrically measured on a FR-4 PC board, demonstrating tran- simpedance gain of 58 dB and −3-dB bandwidth of 950 MHz for 0.5-pF photodiode capacitance."
+    },
+    {
+      "id": "e7",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "Fig. 6 shows the measured results, achieving transimpedance gain of 58 dB −3-dB bandwidth of 950 MHz for 0.5-pF pho- todiode capacitance."
+    },
+    {
+      "id": "e8",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The chip core dissipates 85 mW from a single 5-V supply."
+    },
+    {
+      "id": "e9",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "The dc measurements show that the chip core dissipates 85 mW from a single 5-V supply."
+    },
+    {
+      "id": "e10",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "This Work | Bandwidth | 860MHz"
+    },
+    {
+      "id": "e11",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "Even with 1-pF photodiode capacitance, the bandwidth of the RGC TIA is measured to be 860 MHz, showing only 90-MHz reduction."
+    },
+    {
+      "id": "e12",
+      "page": 5,
+      "pages": [
+        5,
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The measured results of the RGC TIA demonstrate 58-dB 860-MHz bandwidth for 1-pF photodiode capacitance, and sensitivity of −20 dBm for a BER of 10−12 ."
+    },
+    {
+      "id": "e13",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. IV",
+      "quote": "With no photodiode capaci- tance, the bandwidth is measured to be 1.014 GHz."
+    },
+    {
+      "id": "e14",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "Fig. 10 shows the measured input impedance of the RGC TIA, where input resistance of 50 Ω is obtained."
+    },
+    {
+      "id": "e15",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "Although a slight peaking occurs around 500 MHz, the input impedance does not increase over 100 Ω within the bandwidth."
+    },
+    {
+      "id": "e16",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "This Work | Noise Current Density | 6.3pA/sqrtHz"
+    },
+    {
+      "id": "e17",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "In addition, the noise measurements show average noise current spectral density of 6.3 pA/ √Hz and sensitivity of −20-dBm for a bit-error rate of 10 −12."
+    },
+    {
+      "id": "e18",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II",
+      "quote": "This Work | Power Consumption (core) | 85mW"
+    },
+    {
+      "id": "e0",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 2 caption",
+      "quote": "Fig. 2."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

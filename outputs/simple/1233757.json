@@ -1,0 +1,258 @@
+{
+  "source": {
+    "paper": "1233757",
+    "title": "A Capacitor-Free CMOS Low-Dropout Regulator With Damping-Factor-Control Frequency Compensation"
+  },
+  "circuit_type": "ldo",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 4",
+    "evidence": [
+      "p. 4, Fig. 4 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "temperature_coefficient",
+      "operator": "=",
+      "value": 38.0,
+      "unit": "ppm/°C",
+      "evidence": [
+        "p. 8, TABLE I",
+        "p. 1, Abstract"
+      ]
+    },
+    {
+      "metric": "transconductance",
+      "operator": "range",
+      "value": {
+        "min": 0.005,
+        "max": 0.01
+      },
+      "unit": "A/V",
+      "evidence": [
+        "p. 3, Sec. III"
+      ]
+    },
+    {
+      "metric": "supply_current",
+      "operator": "=",
+      "value": 3.8e-05,
+      "unit": "A",
+      "evidence": [
+        "p. 8, TABLE I",
+        "p. 4, Sec. III"
+      ]
+    },
+    {
+      "metric": "phase_margin",
+      "operator": "=",
+      "value": 90.0,
+      "unit": "deg",
+      "evidence": [
+        "p. 7, Sec. III"
+      ]
+    },
+    {
+      "metric": "quiescent_current",
+      "operator": "=",
+      "value": 3.8e-05,
+      "unit": "A",
+      "evidence": [
+        "p. 10, Sec. IV"
+      ]
+    },
+    {
+      "metric": "output_current",
+      "operator": "=",
+      "value": 0.1,
+      "unit": "A",
+      "evidence": [
+        "p. 10, Sec. IV"
+      ]
+    },
+    {
+      "metric": "transient_deviation",
+      "operator": "<=",
+      "value": 0.15,
+      "unit": "V",
+      "evidence": [
+        "p. 11, Sec. IV"
+      ]
+    },
+    {
+      "metric": "dropout_voltage",
+      "operator": "=",
+      "value": 0.2,
+      "unit": "V",
+      "evidence": [
+        "p. 10, Sec. IV",
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "settling_time",
+      "operator": "=",
+      "value": 2e-06,
+      "unit": "s",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "psrr",
+      "operator": "=",
+      "value": -60.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "psrr",
+      "operator": "=",
+      "value": -60.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "psrr",
+      "operator": "=",
+      "value": -30.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 8, TABLE I",
+        "p. 1, Abstract"
+      ]
+    },
+    {
+      "metric": "output_noise",
+      "operator": "=",
+      "value": 1.8e-06,
+      "unit": "V/√Hz",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "output_noise",
+      "operator": "=",
+      "value": 3.8e-07,
+      "unit": "V/√Hz",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "settling_time",
+      "operator": "=",
+      "value": 1.6e-06,
+      "unit": "s",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "psrr",
+      "operator": "=",
+      "value": -60.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "psrr",
+      "operator": "=",
+      "value": -60.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "psrr",
+      "operator": "=",
+      "value": -38.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "output_noise",
+      "operator": "=",
+      "value": 1.8e-06,
+      "unit": "V/√Hz",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "metric": "output_noise",
+      "operator": "=",
+      "value": 2e-08,
+      "unit": "V/√Hz",
+      "evidence": [
+        "p. 8, TABLE I"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "parameter": "feature_size",
+      "value": 6e-07,
+      "unit": "m",
+      "evidence": [
+        "p. 1, Abstract"
+      ]
+    },
+    {
+      "parameter": "technology",
+      "value": "CMOS",
+      "unit": null,
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 8, TABLE I"
+      ]
+    },
+    {
+      "parameter": "vdd",
+      "value": {
+        "min": 1.5,
+        "max": 4.5
+      },
+      "unit": "V",
+      "evidence": [
+        "p. 8, TABLE I",
+        "p. 11, Sec. IV"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 1, Abstract",
+    "p. 8, TABLE I",
+    "p. 3, Sec. III",
+    "p. 4, Sec. III",
+    "p. 7, Sec. III",
+    "p. 10, Sec. IV",
+    "p. 11, Sec. IV",
+    "p. 4, Fig. 4 caption"
+  ],
+  "missing_information": [
+    "simulation_conditions.temperature_C: not_stated",
+    "simulation_conditions.corner: not_stated",
+    "objectives.power: not_stated",
+    "objectives.line_regulation: not_stated",
+    "objectives.load_regulation: not_stated"
+  ]
+}

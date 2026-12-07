@@ -1,0 +1,761 @@
+{
+  "source": {
+    "paper_id": "1208468",
+    "title": "A 1.5-V 75-dB Dynamic Range Third-Order Gm-C Filter Integrated in a 0.18-µm Standard Digital CMOS Process",
+    "doi": "10.1109/JSSC.2003.813293",
+    "year": 2003
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "filter",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 4",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "cutoff frequency",
+      "metric_id": "cutoff_frequency",
+      "operator": "range",
+      "value": {
+        "min": 15000.0,
+        "max": 85000.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "15 to 85 kHz",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e5",
+        "e10",
+        "e11",
+        "e12",
+        "e14",
+        "e16",
+        "e17"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "stopband attenuation",
+      "metric_id": "stopband_attenuation",
+      "operator": ">=",
+      "value": 70.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "higher than 70 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e19"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "=",
+      "value": 1000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "1 kHz",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e20"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "output noise",
+      "metric_id": "output_noise",
+      "operator": "=",
+      "value": 3.2999999999999996e-05,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "about 33 µV",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e9"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "HD3",
+      "metric_id": "hd3",
+      "operator": "=",
+      "value": -55.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "− 55 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e21"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "THD",
+      "metric_id": "thd",
+      "operator": "=",
+      "value": -40.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "− 40-dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "=",
+      "value": 50000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "50 kHz",
+      "conditions": "Nominal",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e24"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Tuning range",
+      "metric_id": "tuning_range",
+      "operator": "range",
+      "value": {
+        "min": 13000.0,
+        "max": 65000.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "13 - 65 kHz (1.2 V)",
+      "conditions": "1.2 V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e25"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Tuning range",
+      "metric_id": "tuning_range",
+      "operator": "range",
+      "value": {
+        "min": 20000.0,
+        "max": 86000.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "20 - 86 kHz (1.5 V)",
+      "conditions": "1.5 V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e26"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Tuning range",
+      "metric_id": "tuning_range",
+      "operator": "range",
+      "value": {
+        "min": 18000.0,
+        "max": 80000.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "18 - 80 kHz (1.8 V)",
+      "conditions": "1.8 V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e27"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Dynamic range",
+      "metric_id": "dynamic_range",
+      "operator": "=",
+      "value": 67.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "67 dB",
+      "conditions": "1%-THD; 20 kHz input",
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e12",
+        "e28",
+        "e29",
+        "e30"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "dynamic range",
+      "metric_id": "dynamic_range",
+      "operator": "=",
+      "value": 78.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "78 dB",
+      "conditions": "20 kHz input",
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e31",
+        "e32"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "CMRR",
+      "metric_id": "cmrr",
+      "operator": "=",
+      "value": 47.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "47 dB",
+      "conditions": "20 kHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e33"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "PSRR",
+      "metric_id": "psrr",
+      "operator": "=",
+      "value": -30.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "-30 dB",
+      "conditions": "+; DC",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e34"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Power consumption",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 167.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "167 W",
+      "conditions": "50 kHz cutoff",
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e16",
+        "e35",
+        "e36",
+        "e37"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Active area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 1.1299999999999999e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.113 mm2",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e38"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 1.8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.18 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "technology",
+      "operator": null,
+      "value": "standard digital CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "standard digital CMOS",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "vdd",
+      "operator": "=",
+      "value": 1.2,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "1.2-V",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9",
+        "e10",
+        "e11",
+        "e12",
+        "e13",
+        "e14",
+        "e15",
+        "e18"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "measured",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "Technology | 0.18 µm standard digital CMOS"
+    },
+    {
+      "id": "e2",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "A third-order Butterworth low-pass filter implemented with this transconductor is integrated in a 0.18-µ m standard digital CMOS process."
+    },
+    {
+      "id": "e3",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The third-order Butterworth low-pass filter is fabricated in the TSMC 0.18-µ m standard digital CMOS process."
+    },
+    {
+      "id": "e4",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. VI",
+      "quote": "A third-order Butterworth low-pass filter employing the proposed transconductor has been successfully integrated in a standard 0.18-µ m digital CMOS process."
+    },
+    {
+      "id": "e5",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The filter can operate down to 1.2-V supply voltage with a cutoff frequency ranging from 15 to 85 kHz."
+    },
+    {
+      "id": "e6",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. VI",
+      "quote": "The filter can operate with a supply voltage down to 1.2 V."
+    },
+    {
+      "id": "e7",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "Fig. 5 shows the simulated large-signal transconductance of the differential transconductor operating with 1.5-V supply voltage and ad- justing the control voltage from 0.55 to 0.9 V."
+    },
+    {
+      "id": "e8",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. III",
+      "quote": "For a supply voltage V�� of 1.5 V, a good tradeoff is obtained with the values given in Table I, resulting in a γ of the core transconductor of about 6.5, which is very close to the γ obtained from simulation of 6.6."
+    },
+    {
+      "id": "e9",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "This results in a total output noise rms voltage of about 33 µV��� for a 1.5-V supply voltage."
+    },
+    {
+      "id": "e10",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "Linearity Harmonic distortion of the filter was measured in two cases for 20- and 5-kHz input signals under nominal condition, i.e., 1.5-V supply voltage and 50-kHz cutoff frequency."
+    },
+    {
+      "id": "e11",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "The FOM of this filter (measured at the input frequency of 20 kHz, cutoff frequency of 50 kHz for three power supply voltages and at the input frequency of 5 kHz only for 1.5 V) are plotted versus the supply voltage in Fig. 11 (black circles) and favorably compared to other published works (white circles)."
+    },
+    {
+      "id": "e12",
+      "page": 9,
+      "pages": [
+        9
+      ],
+      "locator": "Sec. VI",
+      "quote": "A 1%-THD dynamic range of 75 dB can be obtained with 20-kHz input signal at 50-kHz cutoff frequency and 1.5-V supply."
+    },
+    {
+      "id": "e13",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The supply voltage can be adjusted from 1.2 to 1.8 V, whereas a common-mode bias voltage of 1 V and a bias current IO µA are used."
+    },
+    {
+      "id": "e14",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The measured output noise power spectral density for the supply voltage of 1.2, 1.5, and 1.8 V with 50-kHz cutoff fre- quency are shown in Fig. 9."
+    },
+    {
+      "id": "e15",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "The measured performance of the filter are summarized in Table II referred to three usable supply voltages of 1.2, 1.5, and 1.8 V."
+    },
+    {
+      "id": "e16",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The 1% total harmonic distortion dynamic range measured at 1.5 V for 20-kHz input signal and 50-kHz cutoff frequency is 75 dB, while dissipating 240 µW."
+    },
+    {
+      "id": "e17",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "According to the nominal cutoff frequency of 50 kHz, the �m,�n�t was selected to 10 µ of 31.8 pF is used."
+    },
+    {
+      "id": "e18",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "Assuming that the maximum drain voltage of M1 used for implementing a filter is 0.5 V, VS�2 is about 0.6 V and the saturation voltage of M3 in weak-inversion operation is 0.1 V, a minimum supply voltage of 1.2 V is achievable."
+    },
+    {
+      "id": "e19",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The measured stopband atten- uation is higher than 70 dB until limited by the measurement setup."
+    },
+    {
+      "id": "e20",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The total output noise rms voltage is obtained by first integrating the PSD on a sufficiently large bandwidth (in our case from 1 kHz to 1 MHz) and taking the square root."
+    },
+    {
+      "id": "e21",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "It can be seen in the case of the 20-kHz input frequency that, for input signal amplitudes smaller than 0.16 V (21% of the supply voltage), the filter provides very high linearity indicated by the HD3 staying smaller than − 55 dB."
+    },
+    {
+      "id": "e22",
+      "page": 7,
+      "pages": [
+        7,
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "Beyond this = 100 MHz �1�, 30 MHz�2� , 41 kHz�3� , 22 kHz��� = 5 kHz��� ). point, nonlinearity of the transconductor becomes the dominant source of distortion and the differential input peak signal ampli- tude of up to 0.265 V (35% of the supply voltage) corresponding to − 40-dB THD can be used."
+    },
+    {
+      "id": "e23",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "For 5 kHz input, the signal am- plitude can be increased to 0.315 V (42% of the supply voltage) keeping the THD below − 40 dB."
+    },
+    {
+      "id": "e24",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "Nominal bandwidth | 50 kHz"
+    },
+    {
+      "id": "e25",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "Tuning range | 13 - 65 kHz (1.2 V)"
+    },
+    {
+      "id": "e26",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "Tuning range | 20 - 86 kHz (1.5 V)"
+    },
+    {
+      "id": "e27",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "Tuning range | 18 - 80 kHz (1.8 V)"
+    },
+    {
+      "id": "e28",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "1%-THD Dynamic range (20 kHz input) | 67 dB"
+    },
+    {
+      "id": "e29",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "1%-THD Dynamic range (20 kHz input) | 75 dB"
+    },
+    {
+      "id": "e30",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "1%-THD Dynamic range (20 kHz input) | 76 dB"
+    },
+    {
+      "id": "e31",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "dynamic range (20 kHz input) | 78 dB"
+    },
+    {
+      "id": "e32",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "dynamic range (20 kHz input) | 80 dB"
+    },
+    {
+      "id": "e33",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "CMRR (20 kHz) | 47 dB"
+    },
+    {
+      "id": "e34",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "PSRR+ (DC) | -30 dB"
+    },
+    {
+      "id": "e35",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "Power consumption (50 kHz cutoff) | 167 W"
+    },
+    {
+      "id": "e36",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "Power consumption (50 kHz cutoff) | 240 µW"
+    },
+    {
+      "id": "e37",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "Power consumption (50 kHz cutoff) | 292 µW"
+    },
+    {
+      "id": "e38",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "Active area | 0.113 mm2"
+    },
+    {
+      "id": "e0",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Fig. 4 caption",
+      "quote": "Fig. 4."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

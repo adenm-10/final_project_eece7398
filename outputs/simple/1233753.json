@@ -1,0 +1,199 @@
+{
+  "source": {
+    "paper": "1233753",
+    "title": "A Highly Linear 125-MHz CMOS Switched-Resistor Programmable-Gain Amplifier"
+  },
+  "circuit_type": "pga_vga",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 5",
+    "evidence": [
+      "p. 2, Fig. 5 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "gain",
+      "operator": "range",
+      "value": {
+        "min": 0.0,
+        "max": 19.0
+      },
+      "unit": "dB",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 6, Sec. V",
+        "p. 7, Sec. VI",
+        "p. 6, Sec. V",
+        "p. 6, Sec. V",
+        "p. 6, Sec. V",
+        "p. 6, Sec. V",
+        "p. 6, Sec. V"
+      ]
+    },
+    {
+      "metric": "bandwidth_3db",
+      "operator": "=",
+      "value": 125000000.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 7, Sec. VI",
+        "p. 6, TABLE I",
+        "p. 6, Sec. V"
+      ]
+    },
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 0.021,
+      "unit": "W",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 5, Sec. V"
+      ]
+    },
+    {
+      "metric": "dc_gain",
+      "operator": "=",
+      "value": 94.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 3, Sec. III"
+      ]
+    },
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 0.0066,
+      "unit": "W",
+      "evidence": [
+        "p. 5, Sec. V"
+      ]
+    },
+    {
+      "metric": "gain_error",
+      "operator": "=",
+      "value": 1.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 6, Sec. V"
+      ]
+    },
+    {
+      "metric": "im3",
+      "operator": "=",
+      "value": -86.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 6, Sec. V",
+        "p. 6, Sec. VI"
+      ]
+    },
+    {
+      "metric": "iip3",
+      "operator": "=",
+      "value": 12.0,
+      "unit": "dBm",
+      "evidence": [
+        "p. 6, Sec. V"
+      ]
+    },
+    {
+      "metric": "input_noise",
+      "operator": "=",
+      "value": 8.63e-09,
+      "unit": "V/√Hz",
+      "evidence": [
+        "p. 6, Sec. V",
+        "p. 6, TABLE I"
+      ]
+    },
+    {
+      "metric": "supply_current",
+      "operator": "=",
+      "value": 0.0064,
+      "unit": "A",
+      "evidence": [
+        "p. 6, TABLE I"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "parameter": "feature_size",
+      "value": 3.5e-07,
+      "unit": "m",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 3, Sec. III",
+        "p. 3, Sec. III",
+        "p. 5, Sec. V",
+        "p. 7, Sec. VI"
+      ]
+    },
+    {
+      "parameter": "technology",
+      "value": "CMOS",
+      "unit": null,
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 3, Sec. III",
+        "p. 3, Sec. III",
+        "p. 5, Sec. V",
+        "p. 7, Sec. VI",
+        "p. 6, TABLE I"
+      ]
+    },
+    {
+      "parameter": "vdd",
+      "value": 3.3,
+      "unit": "V",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 5, Sec. V",
+        "p. 6, TABLE I"
+      ]
+    },
+    {
+      "parameter": "load_capacitance",
+      "value": 2e-12,
+      "unit": "F",
+      "evidence": [
+        "p. 5, Sec. IV"
+      ]
+    }
+  ],
+  "design_variables": [
+    {
+      "name": "CL",
+      "kind": "capacitance",
+      "value": 2e-12,
+      "unit": "F",
+      "evidence": [
+        "p. 5, Sec. IV"
+      ]
+    }
+  ],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 1, Abstract",
+    "p. 3, Sec. III",
+    "p. 5, Sec. V",
+    "p. 7, Sec. VI",
+    "p. 6, TABLE I",
+    "p. 6, Sec. V",
+    "p. 5, Sec. IV",
+    "p. 6, Sec. VI",
+    "p. 2, Fig. 5 caption"
+  ],
+  "missing_information": [
+    "simulation_conditions.temperature_C: not_stated",
+    "simulation_conditions.corner: not_stated",
+    "objectives.gain_range: not_stated"
+  ]
+}

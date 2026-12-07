@@ -1,0 +1,3094 @@
+{
+  "source": {
+    "paper_id": "1408078",
+    "title": "Single Miller Capacitor Frequency Compensation Technique for Low-Power Multistage Amplifiers",
+    "doi": "10.1109/JSSC.2005.843602",
+    "year": 2005
+  },
+  "designs": [
+    {
+      "variant": "SMC",
+      "role": "proposed",
+      "description": "Fabricated three-stage amplifier using single Miller compensation",
+      "circuit_type": "op_amp",
+      "function": "Error amplification for low-voltage LDOs driving large capacitive loads.",
+      "topology_ref": {
+        "value": "SMC Fig. 6 and SMFFC Fig. 7. Folded-cascode first stage, push-pull output; SMFFC adds an input-to-second-stage feedforward transconductor.",
+        "structures": null,
+        "figure": "Fig. 6",
+        "evidence_ids": [
+          "E01"
+        ]
+      }
+    },
+    {
+      "variant": "SMFFC",
+      "role": "proposed",
+      "description": "Fabricated three-stage amplifier using single Miller feedforward frequency compensation",
+      "circuit_type": "op_amp",
+      "function": "Error amplification for low-voltage LDOs driving large capacitive loads.",
+      "topology_ref": {
+        "value": "SMC Fig. 6 and SMFFC Fig. 7. Folded-cascode first stage, push-pull output; SMFFC adds an input-to-second-stage feedforward transconductor.",
+        "structures": null,
+        "figure": "Fig. 6",
+        "evidence_ids": [
+          "E01"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "all",
+      "metric": "compensation area (not in list)",
+      "metric_id": null,
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Reduce compensation area and improve bandwidth while preserving stability at large loads",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "compensation area (not in list)",
+        "printed_value": "minimize",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'compensation area (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "GBW",
+      "metric_id": "gbw",
+      "operator": "maximize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "maximize",
+      "conditions": "Qualitative target; Reduce compensation area and improve bandwidth while preserving stability at large loads",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 1,
+        "page": 1,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "GBW",
+        "printed_value": "maximize",
+        "metric_match": "gbw"
+      }
+    },
+    {
+      "variant": "SMC",
+      "metric": "dc gain",
+      "metric_id": "dc_gain",
+      "operator": ">=",
+      "value": 100.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": ">100 dB",
+      "conditions": "SMC / SMFFC",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMC dc gain",
+        "printed_value": ">100",
+        "metric_match": "dc gain"
+      }
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "dc gain",
+      "metric_id": "dc_gain",
+      "operator": ">=",
+      "value": 100.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": ">100 dB",
+      "conditions": "SMC / SMFFC",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMFFC dc gain",
+        "printed_value": ">100",
+        "metric_match": "dc gain"
+      }
+    },
+    {
+      "variant": "SMC",
+      "metric": "GBW",
+      "metric_id": "gbw",
+      "operator": "=",
+      "value": 4600000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "4.6 MHz",
+      "conditions": "SMC / SMFFC, design load",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMC GBW",
+        "printed_value": "4.6",
+        "metric_match": "gbw"
+      }
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "GBW",
+      "metric_id": "gbw",
+      "operator": "=",
+      "value": 9000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "9 MHz",
+      "conditions": "SMC / SMFFC, design load",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 3,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMFFC GBW",
+        "printed_value": "9",
+        "metric_match": "gbw"
+      }
+    },
+    {
+      "variant": "SMC",
+      "metric": "phase margin",
+      "metric_id": "phase_margin",
+      "operator": "=",
+      "value": 58.1,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "deg",
+      "raw": "58.1 deg",
+      "conditions": "Figs. 9–10 captions; Table II rounds",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 4,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMC phase margin",
+        "printed_value": "58.1",
+        "metric_match": "phase margin"
+      }
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "phase margin",
+      "metric_id": "phase_margin",
+      "operator": "=",
+      "value": 57.4,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "deg",
+      "raw": "57.4 deg",
+      "conditions": "Figs. 9–10 captions; Table II rounds",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 5,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMFFC phase margin",
+        "printed_value": "57.4",
+        "metric_match": "phase margin"
+      }
+    },
+    {
+      "variant": "SMC",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.00038,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "0.38 mW",
+      "conditions": "2 V total supply",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 6,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMC power",
+        "printed_value": "0.38",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.00041,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "0.41 mW",
+      "conditions": "2 V total supply",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 7,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMFFC power",
+        "printed_value": "0.41",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "SMC",
+      "metric": "slew rate",
+      "metric_id": "slew_rate",
+      "operator": "=",
+      "value": 3280000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/s",
+      "raw": "3.28 V/µs",
+      "conditions": "SMC / SMFFC; source metric: SMC Slew rate rising",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 8,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMC slew rate",
+        "printed_value": "3.28",
+        "metric_match": "slew rate"
+      }
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "slew rate",
+      "metric_id": "slew_rate",
+      "operator": "=",
+      "value": 4800000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/s",
+      "raw": "4.8 V/µs",
+      "conditions": "SMC / SMFFC; source metric: SMFFC Slew rate rising",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 9,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMFFC slew rate",
+        "printed_value": "4.8",
+        "metric_match": "slew rate"
+      }
+    },
+    {
+      "variant": "SMC",
+      "metric": "slew rate",
+      "metric_id": "slew_rate",
+      "operator": "=",
+      "value": 1310000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/s",
+      "raw": "1.31 V/µs",
+      "conditions": "SMC / SMFFC; source metric: SMC Slew rate falling magnitude",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 10,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMC slew rate",
+        "printed_value": "1.31",
+        "metric_match": "slew rate"
+      }
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "slew rate",
+      "metric_id": "slew_rate",
+      "operator": "=",
+      "value": 2000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/s",
+      "raw": "2 V/µs",
+      "conditions": "SMC / SMFFC; source metric: SMFFC Slew rate falling magnitude",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 11,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMFFC slew rate",
+        "printed_value": "2",
+        "metric_match": "slew rate"
+      }
+    },
+    {
+      "variant": "SMC",
+      "metric": "settling time",
+      "metric_id": "settling_time",
+      "operator": "=",
+      "value": 5.3e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "s",
+      "raw": "0.53 µs",
+      "conditions": "SMC / SMFFC; source metric: SMC +1% settling",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 12,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMC settling time",
+        "printed_value": "0.53",
+        "metric_match": "settling time"
+      }
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "settling time",
+      "metric_id": "settling_time",
+      "operator": "=",
+      "value": 5.8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "s",
+      "raw": "0.58 µs",
+      "conditions": "SMC / SMFFC; source metric: SMFFC +1% settling",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 13,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMFFC settling time",
+        "printed_value": "0.58",
+        "metric_match": "settling time"
+      }
+    },
+    {
+      "variant": "SMC",
+      "metric": "settling time",
+      "metric_id": "settling_time",
+      "operator": "=",
+      "value": 4e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "s",
+      "raw": "0.4 µs",
+      "conditions": "SMC / SMFFC; source metric: SMC −1% settling",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 14,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMC settling time",
+        "printed_value": "0.4",
+        "metric_match": "settling time"
+      }
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "settling time",
+      "metric_id": "settling_time",
+      "operator": "=",
+      "value": 4.3e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "s",
+      "raw": "0.43 µs",
+      "conditions": "SMC / SMFFC; source metric: SMFFC −1% settling",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 15,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMFFC settling time",
+        "printed_value": "0.43",
+        "metric_match": "settling time"
+      }
+    },
+    {
+      "variant": "SMC",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 2e-08,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.020 mm²",
+      "conditions": "Fig. 8 separate amplifiers; pad inclusion unspecified; fabricated layout; no area calculated; source metric: SMC Cell area",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 16,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMC area",
+        "printed_value": "0.020",
+        "metric_match": "area"
+      }
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 1.5e-08,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.015 mm²",
+      "conditions": "Fig. 8 separate amplifiers; pad inclusion unspecified; fabricated layout; no area calculated; source metric: SMFFC Cell area",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 17,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMFFC area",
+        "printed_value": "0.015",
+        "metric_match": "area"
+      }
+    },
+    {
+      "variant": "SMC",
+      "metric": "HD3",
+      "metric_id": "hd3",
+      "operator": "=",
+      "value": 60.9,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "60.9 dB",
+      "conditions": "400 kHz, 0.2 Vpp, Fig. 12; source metric: SMC HD3, reported magnitude",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 18,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMC HD3",
+        "printed_value": "60.9",
+        "metric_match": "hd3"
+      }
+    },
+    {
+      "variant": "SMFFC",
+      "metric": "HD3",
+      "metric_id": "hd3",
+      "operator": "=",
+      "value": 65.17,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "65.17 dB",
+      "conditions": "400 kHz, 0.2 Vpp, Fig. 12; source metric: SMFFC HD3, reported magnitude",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 19,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMFFC HD3",
+        "printed_value": "65.17",
+        "metric_match": "hd3"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "all",
+      "parameter": "load resistance",
+      "operator": "=",
+      "value": 25000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Ω",
+      "raw": "25 kΩ",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "load resistance",
+        "printed_value": "25"
+      }
+    },
+    {
+      "variant": "all",
+      "parameter": "load capacitance",
+      "operator": "=",
+      "value": 1.2e-10,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "F",
+      "raw": "120 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "load capacitance",
+        "printed_value": "120"
+      }
+    },
+    {
+      "variant": "all",
+      "parameter": "process",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "process",
+        "printed_value": "CMOS"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'CMOS' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "all",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 5e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.5 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "0.5"
+      }
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "all",
+      "name": "transistor size (2 in parallel)",
+      "kind": "transistor_W_L",
+      "component_ref": "Mb1",
+      "value": {
+        "W": 5.55e-06,
+        "L": 1.05e-06
+      },
+      "unit": "m",
+      "raw": "5.55/1.05 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "transistor size (2 in parallel)",
+        "printed_value": "5.55/1.05"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "transistor size (8 in parallel)",
+      "kind": "transistor_W_L",
+      "component_ref": "Mb2",
+      "value": {
+        "W": 5.55e-06,
+        "L": 1.05e-06
+      },
+      "unit": "m",
+      "raw": "5.55/1.05 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "transistor size (8 in parallel)",
+        "printed_value": "5.55/1.05"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "transistor size (8 in parallel)",
+      "kind": "transistor_W_L",
+      "component_ref": "M1",
+      "value": {
+        "W": 6.15e-06,
+        "L": 6e-07
+      },
+      "unit": "m",
+      "raw": "6.15/0.6 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "transistor size (8 in parallel)",
+        "printed_value": "6.15/0.6"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "transistor size (8 in parallel)",
+      "kind": "transistor_W_L",
+      "component_ref": "M2",
+      "value": {
+        "W": 6.15e-06,
+        "L": 6e-07
+      },
+      "unit": "m",
+      "raw": "6.15/0.6 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "transistor size (8 in parallel)",
+        "printed_value": "6.15/0.6"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "transistor size (6 in parallel)",
+      "kind": "transistor_W_L",
+      "component_ref": "M3",
+      "value": {
+        "W": 1.005e-05,
+        "L": 1.05e-06
+      },
+      "unit": "m",
+      "raw": "10.05/1.05 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 4,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "transistor size (6 in parallel)",
+        "printed_value": "10.05/1.05"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "transistor size (6 in parallel)",
+      "kind": "transistor_W_L",
+      "component_ref": "M4",
+      "value": {
+        "W": 1.005e-05,
+        "L": 1.05e-06
+      },
+      "unit": "m",
+      "raw": "10.05/1.05 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 5,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "transistor size (6 in parallel)",
+        "printed_value": "10.05/1.05"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "transistor size (2 in parallel)",
+      "kind": "transistor_W_L",
+      "component_ref": "M5",
+      "value": {
+        "W": 1.005e-05,
+        "L": 1.05e-06
+      },
+      "unit": "m",
+      "raw": "10.05/1.05 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 6,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "transistor size (2 in parallel)",
+        "printed_value": "10.05/1.05"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "transistor size (2 in parallel)",
+      "kind": "transistor_W_L",
+      "component_ref": "M6",
+      "value": {
+        "W": 1.005e-05,
+        "L": 1.05e-06
+      },
+      "unit": "m",
+      "raw": "10.05/1.05 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 7,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "transistor size (2 in parallel)",
+        "printed_value": "10.05/1.05"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "transistor size (6 in parallel)",
+      "kind": "transistor_W_L",
+      "component_ref": "M7",
+      "value": {
+        "W": 6.15e-06,
+        "L": 1.95e-06
+      },
+      "unit": "m",
+      "raw": "6.15/1.95 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 8,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "transistor size (6 in parallel)",
+        "printed_value": "6.15/1.95"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "transistor size (6 in parallel)",
+      "kind": "transistor_W_L",
+      "component_ref": "M8",
+      "value": {
+        "W": 6.15e-06,
+        "L": 1.95e-06
+      },
+      "unit": "m",
+      "raw": "6.15/1.95 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 9,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "transistor size (6 in parallel)",
+        "printed_value": "6.15/1.95"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "transistor size (6 in parallel)",
+      "kind": "transistor_W_L",
+      "component_ref": "M9",
+      "value": {
+        "W": 6.3e-06,
+        "L": 6e-07
+      },
+      "unit": "m",
+      "raw": "6.3/0.6 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 10,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "transistor size (6 in parallel)",
+        "printed_value": "6.3/0.6"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "transistor size (2 in parallel)",
+      "kind": "transistor_W_L",
+      "component_ref": "M10",
+      "value": {
+        "W": 9e-06,
+        "L": 7.5e-07
+      },
+      "unit": "m",
+      "raw": "9/0.75 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 11,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "transistor size (2 in parallel)",
+        "printed_value": "9/0.75"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "transistor size (2 in parallel)",
+      "kind": "transistor_W_L",
+      "component_ref": "M11",
+      "value": {
+        "W": 9e-06,
+        "L": 7.5e-07
+      },
+      "unit": "m",
+      "raw": "9/0.75 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 12,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "transistor size (2 in parallel)",
+        "printed_value": "9/0.75"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "transistor size (6 in parallel)",
+      "kind": "transistor_W_L",
+      "component_ref": "M12",
+      "value": {
+        "W": 5.55e-06,
+        "L": 6e-07
+      },
+      "unit": "m",
+      "raw": "5.55/0.6 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 13,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "transistor size (6 in parallel)",
+        "printed_value": "5.55/0.6"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "transistor size (2 in parallel)",
+      "kind": "transistor_W_L",
+      "component_ref": "M13",
+      "value": {
+        "W": 9.3e-06,
+        "L": 6e-07
+      },
+      "unit": "m",
+      "raw": "9.3/0.6 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 14,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "transistor size (2 in parallel)",
+        "printed_value": "9.3/0.6"
+      }
+    },
+    {
+      "variant": "all",
+      "name": "transistor size (10 in parallel)",
+      "kind": "transistor_W_L",
+      "component_ref": "M14",
+      "value": {
+        "W": 1.005e-05,
+        "L": 6e-07
+      },
+      "unit": "m",
+      "raw": "10.05/0.6 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 15,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "transistor size (10 in parallel)",
+        "printed_value": "10.05/0.6"
+      }
+    },
+    {
+      "variant": "SMFFC",
+      "name": "transistor size (6 in parallel)",
+      "kind": "transistor_W_L",
+      "component_ref": "Mf1",
+      "value": {
+        "W": 5.55e-06,
+        "L": 7.5e-07
+      },
+      "unit": "m",
+      "raw": "5.55/0.75 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 16,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMFFC transistor size (6 in parallel)",
+        "printed_value": "5.55/0.75"
+      }
+    },
+    {
+      "variant": "SMFFC",
+      "name": "transistor size (6 in parallel)",
+      "kind": "transistor_W_L",
+      "component_ref": "Mf2",
+      "value": {
+        "W": 5.55e-06,
+        "L": 7.5e-07
+      },
+      "unit": "m",
+      "raw": "5.55/0.75 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 17,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMFFC transistor size (6 in parallel)",
+        "printed_value": "5.55/0.75"
+      }
+    },
+    {
+      "variant": "SMFFC",
+      "name": "transistor size (6 in parallel)",
+      "kind": "transistor_W_L",
+      "component_ref": "Mb3",
+      "value": {
+        "W": 5.55e-06,
+        "L": 1.05e-06
+      },
+      "unit": "m",
+      "raw": "5.55/1.05 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 18,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMFFC transistor size (6 in parallel)",
+        "printed_value": "5.55/1.05"
+      }
+    },
+    {
+      "variant": "SMC",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "Cm",
+      "value": 7e-12,
+      "unit": "F",
+      "raw": "7 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 19,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMC capacitance",
+        "printed_value": "7"
+      }
+    },
+    {
+      "variant": "SMFFC",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "Cm",
+      "value": 4e-12,
+      "unit": "F",
+      "raw": "4 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E55",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E43",
+        "E44",
+        "E45",
+        "E46",
+        "E47",
+        "E48",
+        "E49",
+        "E50",
+        "E51",
+        "E52",
+        "E53"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 20,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "SMFFC capacitance",
+        "printed_value": "4"
+      }
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": null,
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [
+      "tran"
+    ],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Source and load: Both simulation and measurement. ±1 V supplies, 25 kΩ ∥ 120 pF. Fig. 11 uses a 0.5-V step.",
+        "evidence_ids": [
+          "E03",
+          "E55",
+          "E29",
+          "E30",
+          "E31",
+          "E32",
+          "E33",
+          "E34",
+          "E35",
+          "E36",
+          "E37",
+          "E38",
+          "E39",
+          "E40",
+          "E41",
+          "E42",
+          "E43",
+          "E44",
+          "E45",
+          "E46",
+          "E47",
+          "E48",
+          "E49",
+          "E50",
+          "E51",
+          "E52",
+          "E53"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Auxiliary simulated stage operating points: Sec.IV internal transconductance values for SMC and SMFFC are retained in E04. They are not whole-amplifier gain measurements or a separate500-pF configuration.",
+        "evidence_ids": [
+          "E04",
+          "E54"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "E03",
+      "E04",
+      "E29",
+      "E30",
+      "E31",
+      "E32",
+      "E33",
+      "E34",
+      "E35",
+      "E36",
+      "E37",
+      "E38",
+      "E39",
+      "E40",
+      "E41",
+      "E42",
+      "E43",
+      "E44",
+      "E45",
+      "E46",
+      "E47",
+      "E48",
+      "E49",
+      "E50",
+      "E51",
+      "E52",
+      "E53",
+      "E54",
+      "E55"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "Two low-power efficient three-stage amplifier topologies suitable for large capacitive load applications are introduced here: single Miller capacitor compensation (SMC) and single Miller capacitor feedforward compensation (SMFFC)."
+    },
+    {
+      "id": "E02",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMC Mb1 | 2*(5.55/1.05)"
+    },
+    {
+      "id": "E6",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMC Mb2 | 8*(5.55/1.05)"
+    },
+    {
+      "id": "E7",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMC M1,2 | 8*(6.15/0.6)"
+    },
+    {
+      "id": "E8",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMC M3,4 | 6*(10.05/1.05)"
+    },
+    {
+      "id": "E9",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMC M5,6 | 2*(10.05/1.05)"
+    },
+    {
+      "id": "E10",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMC M7,8 | 6*(6.15/1.95)"
+    },
+    {
+      "id": "E11",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMC M9 | 6*(6.3/0.6)"
+    },
+    {
+      "id": "E12",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMC M10,11 | 2*(9/0.75)"
+    },
+    {
+      "id": "E13",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMC M12 | 6*(5.55/0.6)"
+    },
+    {
+      "id": "E14",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMC M14 | 10*(10.05/0.6)"
+    },
+    {
+      "id": "E15",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMC M13 | 2*(9.3/0.6)"
+    },
+    {
+      "id": "E16",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC Mb1 | 2*(5.55/1.05)"
+    },
+    {
+      "id": "E17",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC Mb2 | 8*(5.55/1.05)"
+    },
+    {
+      "id": "E18",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC M1,2 | 8*(6.15/0.6)"
+    },
+    {
+      "id": "E19",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC M3,4 | 6*(10.05/1.05)"
+    },
+    {
+      "id": "E20",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC M5,6 | 2*(10.05/1.05)"
+    },
+    {
+      "id": "E21",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC M7,8 | 6*(6.15/1.95)"
+    },
+    {
+      "id": "E22",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC M9 | 6*(6.3/0.6)"
+    },
+    {
+      "id": "E23",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC M10,11 | 2*(9/0.75)"
+    },
+    {
+      "id": "E24",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC M12 | 6*(5.55/0.6)"
+    },
+    {
+      "id": "E25",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC M14 | 10*(10.05/0.6)"
+    },
+    {
+      "id": "E26",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC M13 | 2*(9.3/0.6)"
+    },
+    {
+      "id": "E27",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC Mf1,2 | 6*(5.55/0.75)"
+    },
+    {
+      "id": "E28",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "SMFFC Mb3 | 6*(5.55/1.05)"
+    },
+    {
+      "id": "E03",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMC Load pF/KΩ | 120/25"
+    },
+    {
+      "id": "E55",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "For a 400-kHz 0.2-Vpp input signal, SMC has HD3 = 60.9 dB, and for a 400-kHz 0.2-Vpp input signal, SMFFC has HD3 = 65.17 dB, which is shown in Fig. 12(a) and (b)."
+    },
+    {
+      "id": "E29",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMC DC gain(dB) | >100"
+    },
+    {
+      "id": "E30",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMC GBW(MHz) | 4.6"
+    },
+    {
+      "id": "E31",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMC Phase margin | 58°"
+    },
+    {
+      "id": "E32",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMC Power(mW@Vdd) | 0.38@2"
+    },
+    {
+      "id": "E33",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMC Capacitor Value (pF) | Cm=7 (one)"
+    },
+    {
+      "id": "E34",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMC SR+(V/µs) | 3.28"
+    },
+    {
+      "id": "E35",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMC SR−(V/µs) | 1.31"
+    },
+    {
+      "id": "E36",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMC +1% TS (µs) | 0.53"
+    },
+    {
+      "id": "E37",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMC −1% TS (µs) | 0.4"
+    },
+    {
+      "id": "E38",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMC Area(mm²) | 0.020"
+    },
+    {
+      "id": "E39",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMC Technology | 0.5µm CMOS"
+    },
+    {
+      "id": "E40",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMFFC Load pF/KΩ | 120/25"
+    },
+    {
+      "id": "E41",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMFFC DC gain(dB) | >100"
+    },
+    {
+      "id": "E42",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMFFC GBW(MHz) | 9"
+    },
+    {
+      "id": "E43",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMFFC Phase margin | 57°"
+    },
+    {
+      "id": "E44",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMFFC Power(mW@Vdd) | 0.41@2"
+    },
+    {
+      "id": "E45",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMFFC Capacitor Value (pF) | Cm=4 (one)"
+    },
+    {
+      "id": "E46",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMFFC SR+(V/µs) | 4.8"
+    },
+    {
+      "id": "E47",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMFFC SR−(V/µs) | 2"
+    },
+    {
+      "id": "E48",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMFFC +1% TS (µs) | 0.58"
+    },
+    {
+      "id": "E49",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMFFC −1% TS (µs) | 0.43"
+    },
+    {
+      "id": "E50",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMFFC Area(mm²) | 0.015"
+    },
+    {
+      "id": "E51",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE II",
+      "quote": "SMFFC Technology | 0.5µm CMOS"
+    },
+    {
+      "id": "E52",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Fig. 9 caption",
+      "quote": "(a) Frequency response of SMC amplifier with 25-kΩ//120-pF load (measurement result) with GBW = 4.6 MHz, and PM = 58.1°."
+    },
+    {
+      "id": "E53",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Fig. 10 caption",
+      "quote": "(a) Frequency response of SMFFC amplifier with 25-kΩ//120-pF load (measurement result) with GBW = 9 MHz, and PM = 57.4°."
+    },
+    {
+      "id": "E04",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. IV",
+      "quote": "From the simulation, for SMC, gm1 = 274.7 µA/V, gm2 = 271.1 µA/V, gmL = 695.9 µA/V, and gmf = 758 µA/V."
+    },
+    {
+      "id": "E54",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. IV",
+      "quote": "For SMFFC, gm1 = 274.7 µA/V, gm2 = 269.4 µA/V, gmL = 757.1 µA/V, gmf = 799 µA/V, and gmf1 = 175.3 µA/V."
+    },
+    {
+      "id": "E05",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "Increasing the value of the Miller capacitor Cm from 4 to 8 pF, with a 500-pF load capacitor, SMFFC achieves 4.64-MHz GBW, and 59° phase margin with the same power consumption as that for 25-kΩ//500-pF load."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "test conditions: temperature",
+      "reason": "not_stated",
+      "note": "No full-amplifier measurement temperature or named process corner."
+    },
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "No full-amplifier measurement temperature or named process corner."
+    },
+    {
+      "field": "objectives: Input offset",
+      "reason": "not_stated",
+      "note": "No offset or integrated input-noise specification identified."
+    },
+    {
+      "field": "objectives: noise",
+      "reason": "not_stated",
+      "note": "No offset or integrated input-noise specification identified."
+    },
+    {
+      "field": "objectives: SMFFC_500pF_result_origin",
+      "reason": "ambiguous",
+      "note": "The additional Cm=8pF, CL=500pF, GBW=4.64MHz and phase margin59° configuration remains in E05 only. The source does not identify measured or simulated origin. Annotation decision: do not force an Origin or add these values to Section7; retain the established baseline measurements."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/1408078.pdf",
+    "annotator": "AI-assisted reference extraction / 2026-11-25; First Pass completion and review checkboxes confirmed by user / 2026-11-29",
+    "verification": {
+      "Manual extraction completed": false,
+      "Values, units and classification checked": false,
+      "Evidence and missing information checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'compensation area (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 0,
+          "page": 1,
+          "rules": [
+            "shared_row"
+          ],
+          "name_as_written": "compensation area (not in list)",
+          "printed_value": "minimize",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'CMOS' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 2,
+          "page": 2,
+          "rules": [
+            "shared_row"
+          ],
+          "name_as_written": "process",
+          "printed_value": "CMOS"
+        }
+      }
+    ],
+    "features": [
+      "inequality",
+      "long_worksheet",
+      "name_prefix",
+      "no_metric_id",
+      "qualitative",
+      "shared_row",
+      "text_value",
+      "variant_labels",
+      "w_l_value"
+    ],
+    "corrections": []
+  }
+}

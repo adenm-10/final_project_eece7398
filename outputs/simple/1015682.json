@@ -1,0 +1,143 @@
+{
+  "source": {
+    "paper": "1015682",
+    "title": "A 7-GHz 1.8-dB NF CMOS Low-Noise Amplifier"
+  },
+  "circuit_type": "lna",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 2",
+    "evidence": [
+      "p. 2, Fig. 2 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "noise_figure_min",
+      "operator": "=",
+      "value": 1.8,
+      "unit": "dB",
+      "evidence": [
+        "p. 4, TABLE I",
+        "p. 1, Abstract",
+        "p. 3, Sec. III"
+      ]
+    },
+    {
+      "metric": "supply_current",
+      "operator": "=",
+      "value": 0.0069,
+      "unit": "A",
+      "evidence": [
+        "p. 3, Sec. III",
+        "p. 4, TABLE I"
+      ]
+    },
+    {
+      "metric": "iip3",
+      "operator": "=",
+      "value": 8.4,
+      "unit": "dBm",
+      "evidence": [
+        "p. 4, TABLE I",
+        "p. 3, Sec. III",
+        "p. 3, Sec. III"
+      ]
+    },
+    {
+      "metric": "noise_figure",
+      "operator": "=",
+      "value": 3.3,
+      "unit": "dB",
+      "evidence": [
+        "p. 4, TABLE I",
+        "p. 5, Sec. IV",
+        "p. 5, Sec. V"
+      ]
+    },
+    {
+      "metric": "power_gain",
+      "operator": "=",
+      "value": 4.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 5, Sec. V"
+      ]
+    },
+    {
+      "metric": "power_gain",
+      "operator": "=",
+      "value": 6.2,
+      "unit": "dB",
+      "evidence": [
+        "p. 4, TABLE I"
+      ]
+    },
+    {
+      "metric": "power_gain",
+      "operator": "=",
+      "value": 8.9,
+      "unit": "dB",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 5, Sec. IV",
+        "p. 4, TABLE I",
+        "p. 3, Sec. III"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "parameter": "feature_size",
+      "value": 2.5e-07,
+      "unit": "m",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 2, Sec. III",
+        "p. 5, Sec. V"
+      ]
+    },
+    {
+      "parameter": "technology",
+      "value": "CMOS",
+      "unit": null,
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 2, Sec. III",
+        "p. 5, Sec. V"
+      ]
+    },
+    {
+      "parameter": "vdd",
+      "value": 2.0,
+      "unit": "V",
+      "evidence": [
+        "p. 4, TABLE I",
+        "p. 1, Abstract",
+        "p. 3, Sec. III"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 1, Abstract",
+    "p. 2, Sec. III",
+    "p. 5, Sec. V",
+    "p. 4, TABLE I",
+    "p. 3, Sec. III",
+    "p. 5, Sec. IV",
+    "p. 2, Fig. 2 caption"
+  ],
+  "missing_information": [
+    "simulation_conditions.temperature_C: not_stated",
+    "simulation_conditions.corner: not_stated",
+    "objectives.power: not_stated",
+    "objectives.s11: only_in_plot",
+    "objectives.bandwidth_3db: not_stated"
+  ]
+}

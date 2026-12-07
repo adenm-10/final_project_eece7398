@@ -1,0 +1,541 @@
+paper,rung,run,field,stated,value_as_printed,numbers,unit,quote,value_key,grounded,answer_key,vs_key
+1233757,haiku,1,supply,True,1.5 to 4.5 V,"[1.5, 4.5]",V,Capacitor Free | Supply voltage | 1.5 to 4.5 V,1.5 4.5,True,1.5 4.5,match
+1233757,haiku,1,load_capacitance,True,10-µ F,[10],µF,with a 10-µ F ESR= 1Ω off-chip capacitor,1e-05,True,,no key
+1233757,haiku,1,load_resistance,False,,[],,,,,,
+1233757,haiku,1,source_impedance,False,,[],,,,,,
+1233757,haiku,1,temperature,False,,[],,,,,,
+1233757,haiku,1,corner,False,,[],,,,,,
+1233757,haiku,1,analysis,True,"dc, ac, tran, noise",[],,The measured load transient responses of the proposed LDO are measured under two conditions,"ac,dc,noise,tran",True,"ac,dc,noise,tran",match
+1233757,haiku,1,function,True,low-dropout regulator (LDO) for system-on-chip applications,[],,A 1.5-V 100-mA capacitor-free CMOS low-dropout regulator (LDO) for system-on-chip applications to reduce board space and external pins is presented.,low-dropoutregulator(ldo)forsystem-on-chipapplications,True,"Low-voltage regulation for system-on-chip local supplies, reducing board space and external pins.",
+1233757,haiku,1,topology,True,three-stage amplifier design,[],,The circuit architecture is based on a three-stage amplifier design,three-stageamplifierdesign,True,Three-stage amplifier architecture with power pMOS last stage; damping-factor-control (DFC) compensation and first-order high-pass resistive feedback.,
+1233757,haiku,2,supply,True,1.5 to 4.5 V,"[1.5, 4.5]",V,Capacitor Free | Supply voltage | 1.5 to 4.5 V,1.5 4.5,True,1.5 4.5,match
+1233757,haiku,2,load_capacitance,True,10-µ F,[10],µF,The measured load transient responses of the proposed LDO are measured under two conditions: with a 10-µ F ESR= 1Ω off-chip capacitor and capacitor-free condition.,1e-05,True,,no key
+1233757,haiku,2,load_resistance,False,,[],,,,,,
+1233757,haiku,2,source_impedance,False,,[],,,,,,
+1233757,haiku,2,temperature,False,,[],,,,,,
+1233757,haiku,2,corner,False,,[],,,,,,
+1233757,haiku,2,analysis,True,"dc, ac, tran, noise",[],,The measured line and load regulations are shown in Fig. 12.,"ac,dc,noise,tran",True,"ac,dc,noise,tran",match
+1233757,haiku,2,function,True,low-dropout regulator for system-on-chip applications,[],,A 1.5-V 100-mA capacitor-free CMOS low-dropout regulator (LDO) for system-on-chip applications to reduce board space and external pins is presented.,low-dropoutregulatorforsystem-on-chipapplications,True,"Low-voltage regulation for system-on-chip local supplies, reducing board space and external pins.",
+1233757,haiku,2,topology,True,three-stage amplifier design,[],,"The circuit architecture is based on a three-stage amplifier design, and it provides a capacitor-free feature to eliminate the need of bulky off-chip capacitor.",three-stageamplifierdesign,True,Three-stage amplifier architecture with power pMOS last stage; damping-factor-control (DFC) compensation and first-order high-pass resistive feedback.,
+1233757,haiku,3,supply,True,1.5 to 4.5 V,"[1.5, 4.5]",V,Capacitor Free | Supply voltage | 1.5 to 4.5 V,1.5 4.5,True,1.5 4.5,match
+1233757,haiku,3,load_capacitance,True,10-µ F,[10],µF,with a 10-µ F ESR= 1Ω off-chip capacitor,1e-05,True,,no key
+1233757,haiku,3,load_resistance,False,,[],,,,,,
+1233757,haiku,3,source_impedance,False,,[],,,,,,
+1233757,haiku,3,temperature,False,,[],,,,,,
+1233757,haiku,3,corner,False,,[],,,,,,
+1233757,haiku,3,analysis,True,"dc, ac, tran, noise",[],,The measured output spectral noise density of the proposed LDO is shown in Fig. 14.,"ac,dc,noise,tran",True,"ac,dc,noise,tran",match
+1233757,haiku,3,function,True,capacitor-free CMOS low-dropout regulator,[],,A 1.5-V 100-mA capacitor-free CMOS low-dropout regulator (LDO) for system-on-chip applications to reduce board space and external pins is presented.,capacitor-freecmoslow-dropoutregulator,True,"Low-voltage regulation for system-on-chip local supplies, reducing board space and external pins.",
+1233757,haiku,3,topology,True,three-stage amplifier design with power pMOS as last stage,[],,The circuit architecture is based on a three-stage amplifier design,three-stageamplifierdesignwithpowerpmosaslaststage,True,Three-stage amplifier architecture with power pMOS last stage; damping-factor-control (DFC) compensation and first-order high-pass resistive feedback.,
+1261293,haiku,1,supply,True,5-V,[5],V,The chip core dissipates 85 mW from a single 5-V supply.,5,True,5,match
+1261293,haiku,1,load_capacitance,False,,[],,,,,,
+1261293,haiku,1,load_resistance,False,,[],,,,,,
+1261293,haiku,1,source_impedance,False,,[],,,,,,
+1261293,haiku,1,temperature,False,,[],,,,,,
+1261293,haiku,1,corner,False,,[],,,,,,
+1261293,haiku,1,analysis,True,"dc, ac, noise",[],,"The frequency response is measured in the frequency range of 50 MHz–2 GHz, using an HP8753ES network analyzer.","ac,dc,noise",True,"ac,noise",partial
+1261293,haiku,1,function,True,transimpedance amplifier (TIA) for Gigabit Ethernet applications,[],,A transimpedance amplifier (TIA) has been realized in a 0.6-µ m digital CMOS technology for Gigabit Ethernet applications.,transimpedanceamplifier(tia)forgigabitethernetapplications,True,Optical-receiver photocurrent-to-voltage amplification for 1.25-Gb/s Gigabit Ethernet.,
+1261293,haiku,1,topology,True,RGC input stage with a second-voltage-gain stage,[],,"Fig. 2 shows the schematic diagram of the RGC TIA that consists of a photodiode, the RGC input stage, and a second-voltage-gain stage.",rgcinputstagewithasecond-voltage-gainstage,True,Regulated-cascode input current buffer plus common-drain-type voltage-gain stage with resistive feedback applied to high-impedance drain of M1.,
+1261293,haiku,2,supply,True,5-V,[5],V,The dc measurements show that the chip core dissipates 85 mW from a single 5-V supply.,5,True,5,match
+1261293,haiku,2,load_capacitance,False,,[],,,,,,
+1261293,haiku,2,load_resistance,False,,[],,,,,,
+1261293,haiku,2,source_impedance,False,,[],,,,,,
+1261293,haiku,2,temperature,False,,[],,,,,,
+1261293,haiku,2,corner,False,,[],,,,,,
+1261293,haiku,2,analysis,True,"ac, noise",[],,"The frequency response is measured in the frequency range of 50 MHz–2 GHz, using an HP8753ES network analyzer.","ac,noise",True,"ac,noise",match
+1261293,haiku,2,function,True,transimpedance amplifier for Gigabit Ethernet applications,[],,A transimpedance amplifier (TIA) has been realized in a 0.6-µ m digital CMOS technology for Gigabit Ethernet applications.,transimpedanceamplifierforgigabitethernetapplications,True,Optical-receiver photocurrent-to-voltage amplification for 1.25-Gb/s Gigabit Ethernet.,
+1261293,haiku,2,topology,True,regulated cascode (RGC) input stage plus a second voltage-gain stage,[],,"Fig. 2 shows the schematic diagram of the RGC TIA that consists of a photodiode, the RGC input stage, and a second-voltage-gain stage.",regulatedcascode(rgc)inputstageplusasecondvoltage-gainstage,True,Regulated-cascode input current buffer plus common-drain-type voltage-gain stage with resistive feedback applied to high-impedance drain of M1.,
+1261293,haiku,3,supply,True,5-V,[5],V,The dc measurements show that the chip core dissipates 85 mW from a single 5-V supply.,5,True,5,match
+1261293,haiku,3,load_capacitance,False,,[],,,,,,
+1261293,haiku,3,load_resistance,False,,[],,,,,,
+1261293,haiku,3,source_impedance,False,,[],,,,,,
+1261293,haiku,3,temperature,False,,[],,,,,,
+1261293,haiku,3,corner,False,,[],,,,,,
+1261293,haiku,3,analysis,True,"ac, noise, dc",[],,"The frequency response is measured in the frequency range of 50 MHz–2 GHz, using an HP8753ES network analyzer.","ac,dc,noise",True,"ac,noise",partial
+1261293,haiku,3,function,True,transimpedance amplifier (TIA) for Gigabit Ethernet applications,[],,A transimpedance amplifier (TIA) has been realized in a 0.6-µ m digital CMOS technology for Gigabit Ethernet applications.,transimpedanceamplifier(tia)forgigabitethernetapplications,True,Optical-receiver photocurrent-to-voltage amplification for 1.25-Gb/s Gigabit Ethernet.,
+1261293,haiku,3,topology,True,RGC input stage with second-voltage-gain stage (CD-type),[],,"Fig. 2 shows the schematic diagram of the RGC TIA that consists of a photodiode, the RGC input stage, and a second-voltage-gain stage.",rgcinputstagewithsecond-voltage-gainstage(cd-type),True,Regulated-cascode input current buffer plus common-drain-type voltage-gain stage with resistive feedback applied to high-impedance drain of M1.,
+1362834,haiku,1,supply,True,1.8 V,[1.8],V,"Using a power supply Vdd = 1.8 V, the core power consumption is 9 mW.",1.8,True,1.8,match
+1362834,haiku,1,load_capacitance,False,,[],,,,,,
+1362834,haiku,1,load_resistance,True,50 Ω,[50],Ω,The buffer must drive a 50- Ω external load.,50,True,,no key
+1362834,haiku,1,source_impedance,True,50 Ω,[50],Ω,The design employs the use of a three-section reactive input network to match an inductively degenerated MOS transistor to a 50- Ω source.,50,True,50,match
+1362834,haiku,1,temperature,False,,[],,,,,,
+1362834,haiku,1,corner,False,,[],,,,,,
+1362834,haiku,1,analysis,True,"sp, noise",[],,The measured NF of the two ampliﬁers is shown in Fig. 18 along with the simulated results.,"noise,sp",True,noise,partial
+1362834,haiku,1,function,True,low-noise amplifier for the receiver path of a UWB system,[],,This paper focuses on the design and implementation of a low-noise ampliﬁer (LNA) in a 0.18-µ m CMOS technology for the receiver path of a UWB system.,low-noiseamplifierforthereceiverpathofauwbsystem,True,"UWB receiver front-end, intended 3.1–10.6-GHz band and 50-Ω antenna matching.",
+1362834,haiku,1,topology,True,inductively degenerated common-source amplifier with three-section Chebyshev input filter,[],,An ultrawideband 3.1–10.6-GHz low-noise ampliﬁer employing an input three-section band-pass Chebyshev ﬁlter is presented.,inductivelydegeneratedcommon-sourceamplifierwiththree-sectionchebyshevinputfilter,True,"Inductively degenerated common-source cascode, with a three-section Chebyshev reactive input matching network and shunt-peaked load.",
+1362834,haiku,2,supply,True,1.8 V,[1.8],V,"Using a power supply Vdd = 1.8 V, the core power consumption is 9 mW.",1.8,True,1.8,match
+1362834,haiku,2,load_capacitance,False,,[],,,,,,
+1362834,haiku,2,load_resistance,True,50- Ω,[50],Ω,The buffer must drive a 50- Ω external load.,50,True,,no key
+1362834,haiku,2,source_impedance,True,50- Ω,[50],Ω,The design employs the use of a three-section reactive input network to match an inductively degenerated MOS transistor to a 50- Ω source.,50,True,50,match
+1362834,haiku,2,temperature,False,,[],,,,,,
+1362834,haiku,2,corner,False,,[],,,,,,
+1362834,haiku,2,analysis,True,"sp, noise",[],,"Figs. 12 and 13 show the measured and simulated input and output reﬂection coefﬁcients, both for the LNA with standard devices (STD LNA) and the one with triple-well devices (TW LNA).","noise,sp",True,noise,partial
+1362834,haiku,2,function,True,low-noise amplifier for the receiver path of a UWB system,[],,This paper focuses on the design and implementation of a low-noise ampliﬁer (LNA) in a 0.18-µ m CMOS technology for the receiver path of a UWB system.,low-noiseamplifierforthereceiverpathofauwbsystem,True,"UWB receiver front-end, intended 3.1–10.6-GHz band and 50-Ω antenna matching.",
+1362834,haiku,2,topology,True,three-section band-pass Chebyshev filter input network with inductively degenerated common-source amplifier,[],,An ultrawideband 3.1–10.6-GHz low-noise ampliﬁer employing an input three-section band-pass Chebyshev ﬁlter is presented.,three-sectionband-passchebyshevfilterinputnetworkwithinductivelydegeneratedcommon-sourceamplifier,True,"Inductively degenerated common-source cascode, with a three-section Chebyshev reactive input matching network and shunt-peaked load.",
+1362834,haiku,3,supply,True,1.8 V,[1.8],V,"Using a power supply Vdd = 1.8 V, the core power consumption is 9 mW.",1.8,True,1.8,match
+1362834,haiku,3,load_capacitance,False,,[],,,,,,
+1362834,haiku,3,load_resistance,True,50- Ω,[50],Ω,The buffer must drive a 50- Ω external load.,50,True,,no key
+1362834,haiku,3,source_impedance,True,50- Ω,[50],Ω,The design employs the use of a three-section reactive input network to match an inductively degenerated MOS transistor to a 50- Ω source.,50,True,50,match
+1362834,haiku,3,temperature,False,,[],,,,,,
+1362834,haiku,3,corner,False,,[],,,,,,
+1362834,haiku,3,analysis,True,"sp, noise",[],,The �-parameters were measured on six different parts for both the STD and the TW LNA.,"noise,sp",True,noise,partial
+1362834,haiku,3,function,True,low-noise amplifier for the receiver path of a UWB system,[],,This paper focuses on the design and implementation of a low-noise ampliﬁer (LNA) in a 0.18-µ m CMOS technology for the receiver path of a UWB system.,low-noiseamplifierforthereceiverpathofauwbsystem,True,"UWB receiver front-end, intended 3.1–10.6-GHz band and 50-Ω antenna matching.",
+1362834,haiku,3,topology,True,"inductively degenerated common-source amplifier with three-section Chebyshev input filter, cascode and source-follower buffer",[],,"The proposed solution, shown in Fig. 3, expands the use of an inductively degenerated common-source ampliﬁer","inductivelydegeneratedcommon-sourceamplifierwiththree-sectionchebyshevinputfilter,cascodeandsource-followerbuffer",True,"Inductively degenerated common-source cascode, with a three-section Chebyshev reactive input matching network and shunt-peaked load.",
+1408078,haiku,1,supply,True,±1 V,[1],V,each dissipates less than 0.42 mW of power with a ±1-V power supply,1,True,,no key
+1408078,haiku,1,load_capacitance,True,120 pF,[120],pF,All the results above are with a 25-k Ω//120-pF load.,1.2e-10,True,1.2e-10,match
+1408078,haiku,1,load_resistance,True,25 kΩ,[25],kΩ,All the results above are with a 25-k Ω//120-pF load.,2.5e+04,True,2.5e+04,match
+1408078,haiku,1,source_impedance,False,,[],,,,,,
+1408078,haiku,1,temperature,False,,[],,,,,,
+1408078,haiku,1,corner,False,,[],,,,,,
+1408078,haiku,1,analysis,True,"ac, tran",[],,Fig. 11 shows the tran- sient response for both ampliﬁers.,"ac,tran",True,tran,partial
+1408078,haiku,1,function,True,error ampliﬁers in low-voltage low-drop-out (LDO) regulators,[],,"High-gain wide-bandwidth ampliﬁers driving large capacitive loads serve as error ampliﬁers in low-voltage low-drop-out (LDO) regulators [2], [3] in portable devices, as shown in Fig. 1.",erroramplifiersinlow-voltagelow-drop-out(ldo)regulators,True,Error amplification for low-voltage LDOs driving large capacitive loads.,
+1408078,haiku,1,topology,True,three gain stages with only one compensation capacitor,[],,The structure has three gain stages with only one compensation capacitor.,threegainstageswithonlyonecompensationcapacitor,True,"SMC Fig. 6 and SMFFC Fig. 7. Folded-cascode first stage, push-pull output; SMFFC adds an input-to-second-stage feedforward transconductor.",
+1408078,haiku,2,supply,True,±1-V,[1],V,each dissipates less than 0.42 mW of power with a ±1-V power supply,1,True,,no key
+1408078,haiku,2,load_capacitance,True,120-pF,[120],pF,All the results above are with a 25-k Ω//120-pF load.,1.2e-10,True,1.2e-10,match
+1408078,haiku,2,load_resistance,True,25-k Ω,[25],kΩ,All the results above are with a 25-k Ω//120-pF load.,2.5e+04,True,2.5e+04,match
+1408078,haiku,2,source_impedance,False,,[],,,,,,
+1408078,haiku,2,temperature,False,,[],,,,,,
+1408078,haiku,2,corner,False,,[],,,,,,
+1408078,haiku,2,analysis,True,"ac, tran",[],,Fig. 11 shows the tran- sient response for both ampliﬁers.,"ac,tran",True,tran,partial
+1408078,haiku,2,function,True,error amplifier in low-voltage LDO regulators,[],,High-gain wide-bandwidth ampliﬁers driving large capac- itive loads serve as error ampliﬁers in low-voltage low-drop-out (LDO) regulators,erroramplifierinlow-voltageldoregulators,True,Error amplification for low-voltage LDOs driving large capacitive loads.,
+1408078,haiku,2,topology,True,three-stage amplifier with a single Miller compensation capacitor,[],,The structure has three gain stages with only one compensation capacitor.,three-stageamplifierwithasinglemillercompensationcapacitor,True,"SMC Fig. 6 and SMFFC Fig. 7. Folded-cascode first stage, push-pull output; SMFFC adds an input-to-second-stage feedforward transconductor.",
+1408078,haiku,3,supply,True,±1 V,[1],V,each dissipates less than 0.42 mW of power with a ±1-V power supply,1,True,,no key
+1408078,haiku,3,load_capacitance,True,120 pF,[120],pF,All the results above are with a 25-k Ω//120-pF load.,1.2e-10,True,1.2e-10,match
+1408078,haiku,3,load_resistance,True,25 kΩ,[25],kΩ,All the results above are with a 25-k Ω//120-pF load.,2.5e+04,True,2.5e+04,match
+1408078,haiku,3,source_impedance,False,,[],,,,,,
+1408078,haiku,3,temperature,False,,[],,,,,,
+1408078,haiku,3,corner,False,,[],,,,,,
+1408078,haiku,3,analysis,True,"ac, tran",[],,The measured results and the simulated frequency response of the SMC ampliﬁer are shown in Fig. 9(a) and (b) and those of the SMFFC ampliﬁer are shown in Fig. 10(a) and (b).,"ac,tran",True,tran,partial
+1408078,haiku,3,function,True,error ampliﬁers in low-voltage LDO regulators,[],,These ampliﬁers serve as error ampliﬁers in low-voltage LDO regulators.,erroramplifiersinlow-voltageldoregulators,True,Error amplification for low-voltage LDOs driving large capacitive loads.,
+1408078,haiku,3,topology,True,three-stage ampliﬁer with single Miller capacitor compensation (SMC) and feedforward (SMFFC),[],,Two low-power efﬁcient three-stage ampliﬁer topologies suitable for large capaci- tive load applications are introduced here: single Miller capacitor compensation (SMC) and single Miller capacitor feedforward compensation (SMFFC).,three-stageamplifierwithsinglemillercapacitorcompensation(smc)andfeedforward(smffc),True,"SMC Fig. 6 and SMFFC Fig. 7. Folded-cascode first stage, push-pull output; SMFFC adds an input-to-second-stage feedforward transconductor.",
+1424228,haiku,1,supply,True,0.9-V,[0.9],V,The total power consumption is 12 mW at 0.9-V supply and 5 MHz sampling frequency (30 MHz clock frequency).,0.9,True,,no key
+1424228,haiku,1,load_capacitance,False,,[],,,,,,
+1424228,haiku,1,load_resistance,False,,[],,,,,,
+1424228,haiku,1,source_impedance,False,,[],,,,,,
+1424228,haiku,1,temperature,False,,[],,,,,,
+1424228,haiku,1,corner,False,,[],,,,,,
+1424228,haiku,1,analysis,False,,[],,,,,,
+1424228,haiku,1,function,True,ultra-low-voltage CMOS two-stage algorithm ADC,[],,An ultra-low-voltage CMOS two-stage algorithm ADC featuring high SFDR and efﬁcient background calibration is presented.,ultra-low-voltagecmostwo-stagealgorithmadc,True,Low-voltage analog-to-digital conversion with background correction of capacitor mismatch and finite op-amp gain.,
+1424228,haiku,1,topology,True,two-stage algorithm ADC with two-channel architecture,[],,An ultra-low-voltage CMOS two-stage algorithm ADC featuring high SFDR and efﬁcient background calibration is presented.,two-stagealgorithmadcwithtwo-channelarchitecture,True,"Two parallel opposite-polarity channels, cyclic MDAC stages, digital correlation for radix estimation. Op-amp reset avoids clock boosting. Fig. 6 overall, Fig. 8 MDAC.",
+1424228,haiku,2,supply,True,0.9 V,[0.9],V,"The prototype ADC, fabricated in a 0.18 µm CMOS process, achieves 77-dB SFDR at 0.9 V and 5 MSPS (30 MHz clocking) after calibration.",0.9,True,,no key
+1424228,haiku,2,load_capacitance,False,,[],,,,,,
+1424228,haiku,2,load_resistance,False,,[],,,,,,
+1424228,haiku,2,source_impedance,False,,[],,,,,,
+1424228,haiku,2,temperature,False,,[],,,,,,
+1424228,haiku,2,corner,False,,[],,,,,,
+1424228,haiku,2,analysis,False,,[],,,,,,
+1424228,haiku,2,function,True,ultra-low-voltage ADC,[],,An ultra-low-voltage CMOS two-stage algorithm ADC featuring high SFDR and efﬁcient background calibra- tion is presented.,ultra-low-voltageadc,True,Low-voltage analog-to-digital conversion with background correction of capacitor mismatch and finite op-amp gain.,
+1424228,haiku,2,topology,True,two-stage algorithm ADC,[],,An ultra-low-voltage CMOS two-stage algorithm ADC featuring high SFDR and efﬁcient background calibra- tion is presented.,two-stagealgorithmadc,True,"Two parallel opposite-polarity channels, cyclic MDAC stages, digital correlation for radix estimation. Op-amp reset avoids clock boosting. Fig. 6 overall, Fig. 8 MDAC.",
+1424228,haiku,3,supply,True,0.9-V,[0.9],V,The total power consumption is 12 mW at 0.9-V supply and 5 MHz sampling frequency (30 MHz clock frequency).,0.9,True,,no key
+1424228,haiku,3,load_capacitance,False,,[],,,,,,
+1424228,haiku,3,load_resistance,False,,[],,,,,,
+1424228,haiku,3,source_impedance,False,,[],,,,,,
+1424228,haiku,3,temperature,False,,[],,,,,,
+1424228,haiku,3,corner,False,,[],,,,,,
+1424228,haiku,3,analysis,False,,[],,,,,,
+1424228,haiku,3,function,True,algorithmic ADC,[],,This paper presents a prototype algorithmic ADC design which directly addresses the low-voltage design issues men- tioned above.,algorithmicadc,True,Low-voltage analog-to-digital conversion with background correction of capacitor mismatch and finite op-amp gain.,
+1424228,haiku,3,topology,True,two-stage algorithmic ADC,[],,The prototype two-stage algorithmic ADC (design details to follow) demonstrates a 77-dB SFDR performance at 5 MSPS (30 MHz clocking) operation,two-stagealgorithmicadc,True,"Two parallel opposite-polarity channels, cyclic MDAC stages, digital correlation for radix estimation. Op-amp reset avoids clock boosting. Fig. 6 overall, Fig. 8 MDAC.",
+1501990,haiku,1,supply,True,2.8-V,[2.8],V,while drawing 100 mA from a 2.8-V supply,2.8,True,,no key
+1501990,haiku,1,load_capacitance,False,,[],,,,,,
+1501990,haiku,1,load_resistance,False,,[],,,,,,
+1501990,haiku,1,source_impedance,True,50 Ω,[50],Ω,"The output stage matching is designed to convert the 50 Ω antenna impedance to the proper impedance at the drain of M4, maximizing output power and efﬁciency.",50,True,,no key
+1501990,haiku,1,temperature,False,,[],,,,,,
+1501990,haiku,1,corner,False,,[],,,,,,
+1501990,haiku,1,analysis,True,sp,[],,Small-signal measurements were also done using the Agilent E8364A 50-GHz network analyzer.,sp,True,,no key
+1501990,haiku,1,function,True,24-GHz power amplifier,[24],GHz,The 24-GHz PA shown in Fig. 8 is a single-ended two-stage design,24-ghzpoweramplifier,True,24-GHz single-ended transmitter power amplification.,
+1501990,haiku,1,topology,True,single-ended two-stage design,[],,The 24-GHz PA shown in Fig. 8 is a single-ended two-stage design,single-endedtwo-stagedesign,True,"Two cascode stages with substrate-shielded CPW input, interstage and output matching, Fig. 8.",
+1501990,haiku,2,supply,True,2.8-V,[2.8],V,"The power ampliﬁer achieves a power gain of 7 dB and a maximum single-ended output power of +14.5-dBm with a 3-dB bandwidth of 3.1 GHz, while drawing 100 mA from a 2.8-V supply.",2.8,True,,no key
+1501990,haiku,2,load_capacitance,False,,[],,,,,,
+1501990,haiku,2,load_resistance,False,,[],,,,,,
+1501990,haiku,2,source_impedance,True,50- Ω,[50],Ω,"The 24-GHz PA shown in Fig. 8 is a single-ended two-stage design that can directly feed a single-ended 50- Ω antenna, thereby making a Balun or a differential antenna unnecessary.",50,True,,no key
+1501990,haiku,2,temperature,False,,[],,,,,,
+1501990,haiku,2,corner,False,,[],,,,,,
+1501990,haiku,2,analysis,True,sp,[],,Small-signal measurements were also done using the Agi- lent E8364A 50-GHz network analyzer.,sp,True,,no key
+1501990,haiku,2,function,True,fully integrated power amplifier,[],,A 24-GHz +14.5-dBm fully integrated power ampli- ﬁer with on-chip 50- input and output matching is demonstrated in 0.18-µ m CMOS.,fullyintegratedpoweramplifier,True,24-GHz single-ended transmitter power amplification.,
+1501990,haiku,2,topology,True,single-ended two-stage design,[],,The 24-GHz PA shown in Fig. 8 is a single-ended two-stage design,single-endedtwo-stagedesign,True,"Two cascode stages with substrate-shielded CPW input, interstage and output matching, Fig. 8.",
+1501990,haiku,3,supply,True,2.8 V,[2.8],V,while drawing 100 mA from a 2.8 V supply.,2.8,True,,no key
+1501990,haiku,3,load_capacitance,False,,[],,,,,,
+1501990,haiku,3,load_resistance,False,,[],,,,,,
+1501990,haiku,3,source_impedance,True,50 Ω,[50],Ω,The output stage matching is designed to convert the 50 Ω antenna impedance,50,True,,no key
+1501990,haiku,3,temperature,False,,[],,,,,,
+1501990,haiku,3,corner,False,,[],,,,,,
+1501990,haiku,3,analysis,True,sp,[],,Small-signal measurements were also done using the Agilent E8364A 50-GHz network analyzer.,sp,True,,no key
+1501990,haiku,3,function,True,power amplifier (PA),[],,the power amplifier (PA) reported in this paper,poweramplifier(pa),True,24-GHz single-ended transmitter power amplification.,
+1501990,haiku,3,topology,True,single-ended two-stage design,[],,The 24-GHz PA shown in Fig. 8 is a single-ended two-stage design that can directly feed a single-ended 50- Ω antenna,single-endedtwo-stagedesign,True,"Two cascode stages with substrate-shielded CPW input, interstage and output matching, Fig. 8.",
+1506898,haiku,1,supply,True,2.7-V,[2.7],V,"At 2.7-V power supply voltage and a total power dissipation of only 13.5 mW, the proposed VCO features a worst case phase noise of −97 dBc/Hz and −117 dBc/Hz at 100 kHz and 1 MHz frequency offset, respectively.",2.7,True,,no key
+1506898,haiku,1,load_capacitance,False,,[],,,,,,
+1506898,haiku,1,load_resistance,False,,[],,,,,,
+1506898,haiku,1,source_impedance,False,,[],,,,,,
+1506898,haiku,1,temperature,False,,[],,,,,,
+1506898,haiku,1,corner,False,,[],,,,,,
+1506898,haiku,1,analysis,True,noise,[],,Phase noise was measured using the delay line method and a battery is used as supply voltage to avoid external parasitic signals.,noise,True,noise,match
+1506898,haiku,1,function,True,differential voltage-controlled oscillator (VCO),[],,"A 5-GHz fully integrated, full PMOS, low-phase-noise and low-power differential voltage-controlled oscillator (VCO) is presented.",differentialvoltage-controlledoscillator(vco),True,Differential 5-GHz VCO for frequency synthesizers.,
+1506898,haiku,1,topology,True,full PMOS differential VCO,[],,"A 5-GHz fully integrated, full PMOS, low-phase-noise and low-power differential voltage-controlled oscillator (VCO) is presented.",fullpmosdifferentialvco,True,"Fig. 1: cross-coupled PMOS pair, PMOS tail source bypassed by CE, symmetric center-tapped tank and PMOS varactors.",
+1506898,haiku,2,supply,True,2.7 V,[2.7],V,"At 2.7-V power supply voltage and a total power dissipation of only 13.5 mW, the proposed VCO features a worst case phase noise of −97 dBc/Hz and −117 dBc/Hz at 100 kHz and 1 MHz frequency offset, respectively.",2.7,True,,no key
+1506898,haiku,2,load_capacitance,False,,[],,,,,,
+1506898,haiku,2,load_resistance,False,,[],,,,,,
+1506898,haiku,2,source_impedance,False,,[],,,,,,
+1506898,haiku,2,temperature,False,,[],,,,,,
+1506898,haiku,2,corner,False,,[],,,,,,
+1506898,haiku,2,analysis,False,,[],,,,,noise,missed
+1506898,haiku,2,function,True,differential voltage-controlled oscillator (VCO),[],,"This work presents the design of an original 5-GHz, full PMOS, low-phase-noise and low-power differential voltage-controlled oscillator (VCO) using a 0.35-µ m BiCMOS SiGe process of Jazz Semiconductor.",differentialvoltage-controlledoscillator(vco),True,Differential 5-GHz VCO for frequency synthesizers.,
+1506898,haiku,2,topology,True,differential-pair LC VCO with pMOS tail-current source,[],,"In this condition, the use of a pMOS tail-current source is justiﬁed since the pMOS transistors have lower 1/� noise than the nMOS [8], [9].",differential-pairlcvcowithpmostail-currentsource,True,"Fig. 1: cross-coupled PMOS pair, PMOS tail source bypassed by CE, symmetric center-tapped tank and PMOS varactors.",
+1506898,haiku,3,supply,True,2.7 V,[2.7],V,"At 2.7-V power supply voltage and a total power dissipation of only 13.5 mW, the proposed VCO features a worst case phase noise of −97 dBc/Hz and −117 dBc/Hz at 100 kHz and 1 MHz frequency offset, respectively.",2.7,True,,no key
+1506898,haiku,3,load_capacitance,False,,[],,,,,,
+1506898,haiku,3,load_resistance,False,,[],,,,,,
+1506898,haiku,3,source_impedance,False,,[],,,,,,
+1506898,haiku,3,temperature,False,,[],,,,,,
+1506898,haiku,3,corner,False,,[],,,,,,
+1506898,haiku,3,analysis,False,,[],,,,,noise,missed
+1506898,haiku,3,function,True,low-phase-noise and low-power differential voltage-controlled oscillator (VCO),[],,"A 5-GHz fully integrated, full PMOS, low-phase-noise and low-power differential voltage-controlled oscillator (VCO) is presented.",low-phase-noiseandlow-powerdifferentialvoltage-controlledoscillator(vco),True,Differential 5-GHz VCO for frequency synthesizers.,
+1506898,haiku,3,topology,True,symmetric center-tapped inductor,[],,The use of a symmetric center-tapped inductor as opposed to two “uncoupled” inductors exploits the beneﬁts of the cou-,symmetriccenter-tappedinductor,True,"Fig. 1: cross-coupled PMOS pair, PMOS tail source bypassed by CE, symmetric center-tapped tank and PMOS varactors.",
+974548,haiku,1,supply,True,3.7-V,[3.7],V,The power dissipation is 1.4 mW from a 3.7-V supply.,3.7,True,3.7,match
+974548,haiku,1,load_capacitance,False,,[],,,,,,
+974548,haiku,1,load_resistance,False,,[],,,,,,
+974548,haiku,1,source_impedance,False,,[],,,,,,
+974548,haiku,1,temperature,True,0 °C to 70 °C,"[0, 70]",°C,"After trimming, the peak-to-peak output voltage change is 9.4 mV from 0 °C to 70 °C.",0 70,True,,no key
+974548,haiku,1,corner,False,,[],,,,,,
+974548,haiku,1,analysis,True,"dc, ac, noise",[],,Fig. 7 shows a plot of supply rejection versus frequency.,"ac,dc,noise",True,noise,partial
+974548,haiku,1,function,True,bandgap reference,[],,This paper describes a bandgap reference fabricated in a 0.5-µ m digital CMOS technology without resistors.,bandgapreference,True,Temperature-insensitive reference compatible with a digital CMOS process without resistor models or an added silicide-block mask.,
+974548,haiku,1,topology,True,"ratioed transistors with inverse-function gain, no resistors",[],,"Since resistors are not used, the required gain is obtained by using ratioed transistors together with the inverse function technique [4].","ratioedtransistorswithinverse-functiongain,noresistors",True,Resistorless bandgap using ratioed strong-inversion MOS transistors and inverse-function technique to scale the PTAT voltage.,
+974548,haiku,2,supply,True,3.7-V,[3.7],V,The power dissipation is 1.4 mW from a 3.7-V supply.,3.7,True,3.7,match
+974548,haiku,2,load_capacitance,False,,[],,,,,,
+974548,haiku,2,load_resistance,False,,[],,,,,,
+974548,haiku,2,source_impedance,False,,[],,,,,,
+974548,haiku,2,temperature,True,0 °C to 70 °C,"[0, 70]",°C,"After trimming, the peak-to-peak output voltage change is 9.4 mV from 0 °C to 70 °C.",0 70,True,,no key
+974548,haiku,2,corner,False,,[],,,,,,
+974548,haiku,2,analysis,True,"dc, ac, noise",[],,Fig. 7 shows a plot of supply rejection versus frequency. | Noise Density (10 kHz) | 115 nV/√Hz,"ac,dc,noise",True,noise,partial
+974548,haiku,2,function,True,bandgap reference,[],,This paper describes a bandgap reference fabricated in a 0.5-µ m digital CMOS technology without resistors.,bandgapreference,True,Temperature-insensitive reference compatible with a digital CMOS process without resistor models or an added silicide-block mask.,
+974548,haiku,2,topology,True,resistorless bandgap with ratioed transistors and inverse-function gain,[],,"Since resistors are not used, the required gain is obtained by using ratioed transistors together with the inverse function technique [4].",resistorlessbandgapwithratioedtransistorsandinverse-functiongain,True,Resistorless bandgap using ratioed strong-inversion MOS transistors and inverse-function technique to scale the PTAT voltage.,
+974548,haiku,3,supply,True,3.7 V,[3.7],V,The power dissipation is 1.4 mW from a 3.7-V supply.,3.7,True,3.7,match
+974548,haiku,3,load_capacitance,False,,[],,,,,,
+974548,haiku,3,load_resistance,False,,[],,,,,,
+974548,haiku,3,source_impedance,False,,[],,,,,,
+974548,haiku,3,temperature,True,0 °C to 70 °C,"[0, 70]",°C,"After trimming, the peak-to-peak output voltage change is 9.4 mV from 0 °C to 70 °C.",0 70,True,,no key
+974548,haiku,3,corner,False,,[],,,,,,
+974548,haiku,3,analysis,True,"dc, ac, noise",[],,Fig. 7 shows a plot of supply rejection versus frequency.,"ac,dc,noise",True,noise,partial
+974548,haiku,3,function,True,bandgap reference,[],,This paper describes a bandgap reference fabricated in a 0.5-µ m digital CMOS technology without resistors.,bandgapreference,True,Temperature-insensitive reference compatible with a digital CMOS process without resistor models or an added silicide-block mask.,
+974548,haiku,3,topology,True,ratioed transistors biased in strong inversion with inverse-function technique,[],,The cir- cuit uses ratioed transistors biased in strong inversion together with the inverse-function technique to produce a temperature-in- sensitive gain applied to the proportional to absolute temperature (PTAT) term in the reference.,ratioedtransistorsbiasedinstronginversionwithinverse-functiontechnique,True,Resistorless bandgap using ratioed strong-inversion MOS transistors and inverse-function technique to scale the PTAT voltage.,
+987079,haiku,1,supply,True,0.9 V,[0.9],V,operates with a bias current of 0.5 µ A from a 0.9-V supply,0.9,True,0.9 6,partial
+987079,haiku,1,load_capacitance,True,12pF,[12],pF,"Unity Gain Bandwidth (VIN = 0.45V, ZL = 1MΩ//12pF) | 5.6kHz",1.2e-11,True,,no key
+987079,haiku,1,load_resistance,True,100-kΩ,[100],kΩ,within 10 mV of the supplies into a 100-kΩ load,1e+05,True,,no key
+987079,haiku,1,source_impedance,False,,[],,,,,,
+987079,haiku,1,temperature,True,25 C,[25],C,"TABLE I PERFORMANCE SUMMARY, V = 0:9 V, V = 0 V, T = 25 C",25,True,,no key
+987079,haiku,1,corner,False,,[],,,,,,
+987079,haiku,1,analysis,True,"dc, ac, tran",[],,"Unity Gain Bandwidth (VIN = 0.45V, ZL = 1MΩ//12pF) | 5.6kHz","ac,dc,tran",True,,no key
+987079,haiku,1,function,True,rail-to-rail CMOS operational amplifier,[],,"A 0.9-V 0.5- µA, rail-to-rail CMOS operational amplifier designed with weak inversion techniques is presented.",rail-to-railcmosoperationalamplifier,True,Low-power precision DC applications in portable systems,
+987079,haiku,1,topology,True,bulk-driven pMOS differential pair with depletion-mode nMOS buffers and class-AB output stage,[],,"Depletion-mode nMOS transistors buffer a bulk-driven pMOS differential pair to realize wide input dynamic range, while the output stage architecture provides symmetric rail-to-rail output drive through the use of a low-voltage translinear control circuit.",bulk-drivenpmosdifferentialpairwithdepletion-modenmosbuffersandclass-aboutputstage,True,Rail-to-rail CMOS op-amp using weak inversion techniques,
+987079,haiku,2,supply,True,0.9-V,[0.9],V,operates with a bias current of 0.5 µ A from a 0.9-V supply.,0.9,True,0.9 6,partial
+987079,haiku,2,load_capacitance,True,12pF,[12],pF," | Unity Gain Bandwidth (VIN = 0.45V, ZL = 1MΩ//12pF) | 5.6kHz",1.2e-11,True,,no key
+987079,haiku,2,load_resistance,True,100-kΩ,[100],kΩ,a rail-to-rail output range within 10 mV of the supplies into a 100-kΩ load,1e+05,True,,no key
+987079,haiku,2,source_impedance,False,,[],,,,,,
+987079,haiku,2,temperature,True,25 C,[25],C,"TABLE I PERFORMANCE SUMMARY, V = 0:9 V, V = 0 V, T = 25 C",25,True,,no key
+987079,haiku,2,corner,False,,[],,,,,,
+987079,haiku,2,analysis,True,"dc, ac, tran",[],,Fig. 10 shows the input and output waveforms of the amplifier in a unity-gain buffer configuration with a single 0.9-V supply.,"ac,dc,tran",True,,no key
+987079,haiku,2,function,True,rail-to-rail CMOS operational amplifier,[],,"A 0.9-V 0.5- µA, rail-to-rail CMOS operational amplifier designed with weak inversion techniques is presented.",rail-to-railcmosoperationalamplifier,True,Low-power precision DC applications in portable systems,
+987079,haiku,2,topology,True,"depletion-mode nMOS buffers, bulk-driven pMOS differential pair, class-AB output stage",[],,"Depletion-mode nMOS transistors buffer a bulk-driven pMOS differential pair to realize wide input dynamic range, while the output stage architecture provides symmetric rail-to-rail output drive through the use of a low-voltage translinear control circuit.","depletion-modenmosbuffers,bulk-drivenpmosdifferentialpair,class-aboutputstage",True,Rail-to-rail CMOS op-amp using weak inversion techniques,
+987079,haiku,3,supply,True,0.9 V,[0.9],V,and operates with a bias current of 0.5 µ A from a 0.9-V supply.,0.9,True,0.9 6,partial
+987079,haiku,3,load_capacitance,True,12pF,[12],pF," | Unity Gain Bandwidth (VIN = 0.45V, ZL = 1MΩ//12pF) | 5.6kHz",1.2e-11,True,,no key
+987079,haiku,3,load_resistance,True,100 kΩ,[100],kΩ,a rail-to-rail output range within 10 mV of the supplies into a 100-kΩ load,1e+05,True,,no key
+987079,haiku,3,source_impedance,False,,[],,,,,,
+987079,haiku,3,temperature,True,25 C,[25],C,"TABLE I PERFORMANCE SUMMARY, V = 0:9 V, V = 0 V, T = 25 C",25,True,,no key
+987079,haiku,3,corner,False,,[],,,,,,
+987079,haiku,3,analysis,False,,[],,,,,,
+987079,haiku,3,function,True,low power precision dc applications,[],,Since the amplifier was designed with low power precision dc applications in mind,lowpowerprecisiondcapplications,True,Low-power precision DC applications in portable systems,
+987079,haiku,3,topology,True,"bulk-driven pMOS differential pair buffered by depletion-mode nMOS transistors, with class-AB rail-to-rail output stage",[],,Depletion-mode nMOS transistors buffer a bulk-driven pMOS differential pair to realize wide input dynamic range,"bulk-drivenpmosdifferentialpairbufferedbydepletion-modenmostransistors,withclass-abrail-to-railoutputstage",True,Rail-to-rail CMOS op-amp using weak inversion techniques,
+ieee_10398190,haiku,1,supply,False,,[],,,,,,
+ieee_10398190,haiku,1,load_capacitance,False,,[],,,,,,
+ieee_10398190,haiku,1,load_resistance,False,,[],,,,,,
+ieee_10398190,haiku,1,source_impedance,True,50,[50],,"ZIN of the proposed LNA incorporates an additional real part, resulting in a more relaxed realization of 50  input conjugate matching.",50,True,,no key
+ieee_10398190,haiku,1,temperature,False,,[],,,,,,
+ieee_10398190,haiku,1,corner,False,,[],,,,,,
+ieee_10398190,haiku,1,analysis,True,"sp, noise",[],,Fig. 13(c) and (d) shows the measured and simulated S-parameter results.,"noise,sp",True,noise,partial
+ieee_10398190,haiku,1,function,True,broadband low-noise amplifier,[],,This article presents a broadband low-noise ampli- fier (LNA) based on tri-coupled transformer (XFMR) for Gm boosting and enhanced noise canceling (NC).,broadbandlow-noiseamplifier,True,Millimeter-wave broadband low-noise amplification,
+ieee_10398190,haiku,1,topology,True,four-stage LNA with tri-coupled transformer,[],,The proposed four-stage LNA with tri-coupled transformer for Gm boosting and enhanced NC occupies a significantly smaller area,four-stagelnawithtri-coupledtransformer,True,Tri-coupled transformer couples the gate and source to the primary.,
+ieee_10398190,haiku,2,supply,False,,[],,,,,,
+ieee_10398190,haiku,2,load_capacitance,False,,[],,,,,,
+ieee_10398190,haiku,2,load_resistance,False,,[],,,,,,
+ieee_10398190,haiku,2,source_impedance,True,50,[50],,resulting in a more relaxed realization of 50  input conjugate matching.,50,True,,no key
+ieee_10398190,haiku,2,temperature,False,,[],,,,,,
+ieee_10398190,haiku,2,corner,False,,[],,,,,,
+ieee_10398190,haiku,2,analysis,True,"sp, noise",[],,Fig. 13(c) and (d) shows the measured and simulated S-parameter results.,"noise,sp",True,noise,partial
+ieee_10398190,haiku,2,function,True,broadband low-noise amplifier,[],,This article presents a broadband low-noise ampli- fier (LNA) based on tri-coupled transformer (XFMR) for Gm boosting and enhanced noise canceling (NC).,broadbandlow-noiseamplifier,True,Millimeter-wave broadband low-noise amplification,
+ieee_10398190,haiku,2,topology,True,four-stage LNA with tri-coupled transformer,[],,The proposed four-stage LNA with tri-coupled transformer for Gm boosting and enhanced NC occupies a significantly smaller area compared with those of the existing NC LNAs in the literature.,four-stagelnawithtri-coupledtransformer,True,Tri-coupled transformer couples the gate and source to the primary.,
+ieee_10398190,haiku,3,supply,False,,[],,,,,,
+ieee_10398190,haiku,3,load_capacitance,False,,[],,,,,,
+ieee_10398190,haiku,3,load_resistance,False,,[],,,,,,
+ieee_10398190,haiku,3,source_impedance,True,50,[50],Ω,"Therefore, ZIN of the proposed LNA incorporates an additional real part, resulting in a more relaxed realization of 50  input conjugate matching.",50,True,,no key
+ieee_10398190,haiku,3,temperature,False,,[],,,,,,
+ieee_10398190,haiku,3,corner,False,,[],,,,,,
+ieee_10398190,haiku,3,analysis,True,"sp, noise",[],,"As shown in Fig. 14(b) and (d), the measured NF of this design is less than 6 dB within the 3-dB bandwidth with a minimum value of 3.78 dB at 68.5 GHz.","noise,sp",True,noise,partial
+ieee_10398190,haiku,3,function,True,broadband low-noise amplifier (LNA),[],,This article presents a broadband low-noise ampli- fier (LNA) based on tri-coupled transformer (XFMR) for Gm boosting and enhanced noise canceling (NC).,broadbandlow-noiseamplifier(lna),True,Millimeter-wave broadband low-noise amplification,
+ieee_10398190,haiku,3,topology,True,four-stage LNA with tri-coupled transformer,[],,The proposed four-stage LNA with tri-coupled transformer for Gm boosting and enhanced NC occupies a significantly smaller area compared with those of the existing NC LNAs in the literature.,four-stagelnawithtri-coupledtransformer,True,Tri-coupled transformer couples the gate and source to the primary.,
+1233757,opus,1,supply,True,1.5 to 4.5 V,"[1.5, 4.5]",V,Capacitor Free | Supply voltage | 1.5 to 4.5 V,1.5 4.5,True,1.5 4.5,match
+1233757,opus,1,load_capacitance,True,10-µ F,[10],µF,The measured load transient responses of the proposed LDO are measured under two conditions: with a 10-µ F ESR= 1Ω off-chip capacitor and capacitor-free condition.,1e-05,True,,no key
+1233757,opus,1,load_resistance,False,,[],,,,,,
+1233757,opus,1,source_impedance,False,,[],,,,,,
+1233757,opus,1,temperature,False,,[],,,,,,
+1233757,opus,1,corner,False,,[],,,,,,
+1233757,opus,1,analysis,True,"dc, ac, tran, noise",[],,"Finally, the measurement results on some important specifications of the proposed LDO such as line and load transient responses, as well as PSRR, will be presented in Section IV.","ac,dc,noise,tran",True,"ac,dc,noise,tran",match
+1233757,opus,1,function,True,capacitor-free CMOS low-dropout regulator (LDO) for system-on-chip applications,[],,A 1.5-V 100-mA capacitor-free CMOS low-dropout regulator (LDO) for system-on-chip applications to reduce board space and external pins is presented.,capacitor-freecmoslow-dropoutregulator(ldo)forsystem-on-chipapplications,True,"Low-voltage regulation for system-on-chip local supplies, reducing board space and external pins.",
+1233757,opus,1,topology,True,three-stage amplifier with DFC frequency compensation,[],,"A CMOS LDO, which has the capacitor-free feature, based on the architecture of a three-stage amplifier and DFC frequency compensation, has been presented.",three-stageamplifierwithdfcfrequencycompensation,True,Three-stage amplifier architecture with power pMOS last stage; damping-factor-control (DFC) compensation and first-order high-pass resistive feedback.,
+1233757,opus,2,supply,True,1.5 to 4.5 V,"[1.5, 4.5]",V,Supply voltage | 1.5 to 4.5 V,1.5 4.5,True,1.5 4.5,match
+1233757,opus,2,load_capacitance,True,10-µ F,[10],µF,The measured load transient responses of the proposed LDO are measured under two conditions: with a 10-µ F ESR= 1Ω off-chip capacitor and capacitor-free condition.,1e-05,True,,no key
+1233757,opus,2,load_resistance,False,,[],,,,,,
+1233757,opus,2,source_impedance,False,,[],,,,,,
+1233757,opus,2,temperature,False,,[],,,,,,
+1233757,opus,2,corner,False,,[],,,,,,
+1233757,opus,2,analysis,True,"dc, ac, tran, noise",[],,"The power-supply rejection ratio at 1 MHz is −30 dB, and the output noise spectral densities at 100 Hz and 100 kHz are 1.8 and 0.38 µ V/ √Hz, respectively.","ac,dc,noise,tran",True,"ac,dc,noise,tran",match
+1233757,opus,2,function,True,capacitor-free CMOS low-dropout regulator (LDO) for system-on-chip applications,[],,A 1.5-V 100-mA capacitor-free CMOS low-dropout regulator (LDO) for system-on-chip applications to reduce board space and external pins is presented.,capacitor-freecmoslow-dropoutregulator(ldo)forsystem-on-chipapplications,True,"Low-voltage regulation for system-on-chip local supplies, reducing board space and external pins.",
+1233757,opus,2,topology,True,three-stage amplifier with damping-factor-control frequency compensation,[],,"The circuit architecture is based on a three-stage amplifier design, and it provides a capacitor-free feature to eliminate the need of bulky off-chip capacitor.",three-stageamplifierwithdamping-factor-controlfrequencycompensation,True,Three-stage amplifier architecture with power pMOS last stage; damping-factor-control (DFC) compensation and first-order high-pass resistive feedback.,
+1233757,opus,3,supply,True,1.5 to 4.5 V,"[1.5, 4.5]",V,Capacitor Free | Supply voltage | 1.5 to 4.5 V,1.5 4.5,True,1.5 4.5,match
+1233757,opus,3,load_capacitance,True,10-µ F,[10],µF,The measured load transient responses of the proposed LDO are measured under two conditions: with a 10-µ F ESR= 1Ω off-chip capacitor and capacitor-free condition.,1e-05,True,,no key
+1233757,opus,3,load_resistance,False,,[],,,,,,
+1233757,opus,3,source_impedance,False,,[],,,,,,
+1233757,opus,3,temperature,False,,[],,,,,,
+1233757,opus,3,corner,False,,[],,,,,,
+1233757,opus,3,analysis,True,"dc, ac, tran, noise",[],,"The simulated loop gain with and without an off-chip capacitor are shown in Figs. 7 and 8, respectively.","ac,dc,noise,tran",True,"ac,dc,noise,tran",match
+1233757,opus,3,function,True,capacitor-free CMOS low-dropout regulator (LDO) for system-on-chip applications,[],,A 1.5-V 100-mA capacitor-free CMOS low-dropout regulator (LDO) for system-on-chip applications to reduce board space and external pins is presented.,capacitor-freecmoslow-dropoutregulator(ldo)forsystem-on-chipapplications,True,"Low-voltage regulation for system-on-chip local supplies, reducing board space and external pins.",
+1233757,opus,3,topology,True,three-stage amplifier design,[],,"The circuit architecture is based on a three-stage amplifier design, and it provides a capacitor-free feature to eliminate the need of bulky off-chip capacitor.",three-stageamplifierdesign,True,Three-stage amplifier architecture with power pMOS last stage; damping-factor-control (DFC) compensation and first-order high-pass resistive feedback.,
+1261293,opus,1,supply,True,5 V,[5],V,The dc measurements show that the chip core dissipates 85 mW from a single 5-V supply.,5,True,5,match
+1261293,opus,1,load_capacitance,False,,[],,,,,,
+1261293,opus,1,load_resistance,False,,[],,,,,,
+1261293,opus,1,source_impedance,False,,[],,,,,,
+1261293,opus,1,temperature,False,,[],,,,,,
+1261293,opus,1,corner,False,,[],,,,,,
+1261293,opus,1,analysis,True,"dc, ac, tran, noise",[],,"The frequency response is measured in the frequency range of 50 MHz–2 GHz, using an HP8753ES network analyzer.","ac,dc,noise,tran",True,"ac,noise",partial
+1261293,opus,1,function,True,transimpedance amplifier for Gigabit Ethernet applications,[],,A transimpedance amplifier (TIA) has been realized in a 0.6-µ m digital CMOS technology for Gigabit Ethernet applications.,transimpedanceamplifierforgigabitethernetapplications,True,Optical-receiver photocurrent-to-voltage amplification for 1.25-Gb/s Gigabit Ethernet.,
+1261293,opus,1,topology,True,RGC input stage and a second-voltage-gain stage,[],,"Fig. 2 shows the schematic diagram of the RGC TIA that consists of a photodiode, the RGC input stage, and a second-voltage-gain stage.",rgcinputstageandasecond-voltage-gainstage,True,Regulated-cascode input current buffer plus common-drain-type voltage-gain stage with resistive feedback applied to high-impedance drain of M1.,
+1261293,opus,2,supply,True,5 V,[5],V,The dc measurements show that the chip core dissipates 85 mW from a single 5-V supply.,5,True,5,match
+1261293,opus,2,load_capacitance,False,,[],,,,,,
+1261293,opus,2,load_resistance,False,,[],,,,,,
+1261293,opus,2,source_impedance,False,,[],,,,,,
+1261293,opus,2,temperature,False,,[],,,,,,
+1261293,opus,2,corner,False,,[],,,,,,
+1261293,opus,2,analysis,True,"sp, noise, tran, dc",[],,"The frequency response is measured in the frequency range of 50 MHz–2 GHz, using an HP8753ES network analyzer.","dc,noise,sp,tran",True,"ac,noise",partial
+1261293,opus,2,function,True,transimpedance amplifier for Gigabit Ethernet applications,[],,A transimpedance amplifier (TIA) has been realized in a 0.6-µ m digital CMOS technology for Gigabit Ethernet applications.,transimpedanceamplifierforgigabitethernetapplications,True,Optical-receiver photocurrent-to-voltage amplification for 1.25-Gb/s Gigabit Ethernet.,
+1261293,opus,2,topology,True,RGC input stage and a second-voltage-gain stage (CD-type) with feedback,[],,"Fig. 2 shows the schematic diagram of the RGC TIA that consists of a photodiode, the RGC input stage, and a second-voltage-gain stage.",rgcinputstageandasecond-voltage-gainstage(cd-type)withfeedback,True,Regulated-cascode input current buffer plus common-drain-type voltage-gain stage with resistive feedback applied to high-impedance drain of M1.,
+1261293,opus,3,supply,True,5 V,[5],V,The dc measurements show that the chip core dissipates 85 mW from a single 5-V supply.,5,True,5,match
+1261293,opus,3,load_capacitance,False,,[],,,,,,
+1261293,opus,3,load_resistance,False,,[],,,,,,
+1261293,opus,3,source_impedance,False,,[],,,,,,
+1261293,opus,3,temperature,False,,[],,,,,,
+1261293,opus,3,corner,False,,[],,,,,,
+1261293,opus,3,analysis,True,"ac, noise, tran, dc",[],,"The frequency response is measured in the frequency range of 50 MHz–2 GHz, using an HP8753ES network analyzer.","ac,dc,noise,tran",True,"ac,noise",partial
+1261293,opus,3,function,True,transimpedance amplifier for Gigabit Ethernet applications,[],,A transimpedance amplifier (TIA) has been realized in a 0.6-µ m digital CMOS technology for Gigabit Ethernet applications.,transimpedanceamplifierforgigabitethernetapplications,True,Optical-receiver photocurrent-to-voltage amplification for 1.25-Gb/s Gigabit Ethernet.,
+1261293,opus,3,topology,True,RGC input stage and a second-voltage-gain stage,[],,"Fig. 2 shows the schematic diagram of the RGC TIA that consists of a photodiode, the RGC input stage, and a second-voltage-gain stage.",rgcinputstageandasecond-voltage-gainstage,True,Regulated-cascode input current buffer plus common-drain-type voltage-gain stage with resistive feedback applied to high-impedance drain of M1.,
+1362834,opus,1,supply,True,1.8 V,[1.8],V,"Using a power supply Vdd = 1.8 V, the core power consumption is 9 mW.",1.8,True,1.8,match
+1362834,opus,1,load_capacitance,False,,[],,,,,,
+1362834,opus,1,load_resistance,True,50 Ω,[50],Ω,The buffer must drive a 50- Ω external load.,50,True,,no key
+1362834,opus,1,source_impedance,True,50 Ω,[50],Ω,The design employs the use of a three-section reactive input network to match an inductively degenerated MOS transistor to a 50- Ω source.,50,True,50,match
+1362834,opus,1,temperature,False,,[],,,,,,
+1362834,opus,1,corner,False,,[],,,,,,
+1362834,opus,1,analysis,True,"sp, noise, tran",[],,"Figs. 12 and 13 show the measured and simulated input and output reﬂection coefﬁcients, both for the LNA with standard devices (STD LNA) and the one with triple-well devices (TW LNA).","noise,sp,tran",True,noise,partial
+1362834,opus,1,function,True,ultrawideband 3.1–10.6-GHz low-noise amplifier,"[3.1, 10.6]",GHz,An ultrawideband 3.1–10.6-GHz low-noise ampliﬁer employing an input three-section band-pass Chebyshev ﬁlter is presented.,ultrawideband3.1–10.6-ghzlow-noiseamplifier,True,"UWB receiver front-end, intended 3.1–10.6-GHz band and 50-Ω antenna matching.",
+1362834,opus,1,topology,True,"inductively degenerated cascode common-source amplifier with input three-section band-pass Chebyshev filter, shunt-peaking load and source-follower buffer",[],,"The proposed solution, shown in Fig. 3, expands the use of an inductively degenerated common-source ampliﬁer, a tech- nique widely used in narrow-band designs [13] by embedding the input network of the amplifying device in a multisection reactive network so that the overall input reactance is resonated over a wider bandwidth.","inductivelydegeneratedcascodecommon-sourceamplifierwithinputthree-sectionband-passchebyshevfilter,shunt-peakingloadandsource-followerbuffer",True,"Inductively degenerated common-source cascode, with a three-section Chebyshev reactive input matching network and shunt-peaked load.",
+1362834,opus,2,supply,True,1.8 V,[1.8],V,"Using a power supply Vdd = 1.8 V, the core power consumption is 9 mW.",1.8,True,1.8,match
+1362834,opus,2,load_capacitance,False,,[],,,,,,
+1362834,opus,2,load_resistance,True,50 Ω,[50],Ω,The buffer must drive a 50- Ω external load.,50,True,,no key
+1362834,opus,2,source_impedance,True,50 Ω,[50],Ω,The design employs the use of a three-section reactive input network to match an inductively degenerated MOS transistor to a 50- Ω source.,50,True,50,match
+1362834,opus,2,temperature,False,,[],,,,,,
+1362834,opus,2,corner,False,,[],,,,,,
+1362834,opus,2,analysis,True,"sp, noise, tran",[],,"Figs. 12 and 13 show the measured and simulated input and output reﬂection coefﬁcients, both for the LNA with standard devices (STD LNA) and the one with triple-well devices (TW LNA).","noise,sp,tran",True,noise,partial
+1362834,opus,2,function,True,ultrawideband 3.1–10.6-GHz low-noise ampliﬁer,"[3.1, 10.6]",GHz,An ultrawideband 3.1–10.6-GHz low-noise ampliﬁer employing an input three-section band-pass Chebyshev ﬁlter is presented.,ultrawideband3.1–10.6-ghzlow-noiseamplifier,True,"UWB receiver front-end, intended 3.1–10.6-GHz band and 50-Ω antenna matching.",
+1362834,opus,2,topology,True,"inductively degenerated cascode common-source LNA with three-section band-pass Chebyshev input filter, shunt-peaked load and source-follower buffer",[],,An ultrawideband 3.1–10.6-GHz low-noise ampliﬁer employing an input three-section band-pass Chebyshev ﬁlter is presented.,"inductivelydegeneratedcascodecommon-sourcelnawiththree-sectionband-passchebyshevinputfilter,shunt-peakedloadandsource-followerbuffer",True,"Inductively degenerated common-source cascode, with a three-section Chebyshev reactive input matching network and shunt-peaked load.",
+1362834,opus,3,supply,True,1.8 V,[1.8],V,"Using a power supply Vdd = 1.8 V, the core power consumption is 9 mW.",1.8,True,1.8,match
+1362834,opus,3,load_capacitance,False,,[],,,,,,
+1362834,opus,3,load_resistance,True,50 Ω,[50],Ω,"is the external load resistance, i.e., 50 Ω.",50,True,,no key
+1362834,opus,3,source_impedance,True,50-Ω,[50],Ω,Such an ampliﬁer must feature wideband input matching to a 50-Ω antenna for noise optimization and ﬁltering of out-of-band interferers.,50,True,50,match
+1362834,opus,3,temperature,False,,[],,,,,,
+1362834,opus,3,corner,False,,[],,,,,,
+1362834,opus,3,analysis,True,"sp, noise",[],,The measured NF of the two ampliﬁers is shown in Fig. 18 along with the simulated results.,"noise,sp",True,noise,partial
+1362834,opus,3,function,True,ultrawideband 3.1–10.6-GHz low-noise ampliﬁer,[],,An ultrawideband 3.1–10.6-GHz low-noise ampliﬁer employing an input three-section band-pass Chebyshev ﬁlter is presented.,ultrawideband3.1–10.6-ghzlow-noiseamplifier,True,"UWB receiver front-end, intended 3.1–10.6-GHz band and 50-Ω antenna matching.",
+1362834,opus,3,topology,True,"inductively degenerated cascode common-source LNA with input three-section band-pass Chebyshev ﬁlter, shunt-peaked load and source-follower buffer",[],,"The proposed solution, shown in Fig. 3, expands the use of an inductively degenerated common-source ampliﬁer, a tech- nique widely used in narrow-band designs [13] by embedding the input network of the amplifying device in a multisection reactive network so that the overall input reactance is resonated over a wider bandwidth.","inductivelydegeneratedcascodecommon-sourcelnawithinputthree-sectionband-passchebyshevfilter,shunt-peakedloadandsource-followerbuffer",True,"Inductively degenerated common-source cascode, with a three-section Chebyshev reactive input matching network and shunt-peaked load.",
+1408078,opus,1,supply,True,±1 V,[1],V,"The 0.5-µ m CMOS ampliﬁers, SMC, and SMFFC driving a 25-k //120-pF load achieve 4.6-MHz and 9-MHz gain-bandwidth product, respectively, each dissipates less than 0.42 mW of power with a ±1-V power supply, and each occupies less than 0.02 mm2 of silicon area.",1,True,,no key
+1408078,opus,1,load_capacitance,True,120 pF,[120],pF,The proposed SMC and SMFFC ampliﬁers were designed for 25 k Ω//120 pF.,1.2e-10,True,1.2e-10,match
+1408078,opus,1,load_resistance,True,25 kΩ,[25],kΩ,The proposed SMC and SMFFC ampliﬁers were designed for 25 k Ω//120 pF.,2.5e+04,True,2.5e+04,match
+1408078,opus,1,source_impedance,False,,[],,,,,,
+1408078,opus,1,temperature,False,,[],,,,,,
+1408078,opus,1,corner,False,,[],,,,,,
+1408078,opus,1,analysis,True,"ac, tran",[],,The measured results and the simulated frequency response of the SMC ampliﬁer are shown in Fig. 9(a) and (b) and those of the SMFFC ampliﬁer are shown in Fig. 10(a) and (b). Deviations between experimental and simulated results are within 15%. Fig. 11 shows the tran- sient response for both ampliﬁers.,"ac,tran",True,tran,partial
+1408078,opus,1,function,True,error amplifier for low-voltage LDO regulators driving large capacitive loads,[],,These ampliﬁers serve as error ampliﬁers in low-voltage LDO regulators.,erroramplifierforlow-voltageldoregulatorsdrivinglargecapacitiveloads,True,Error amplification for low-voltage LDOs driving large capacitive loads.,
+1408078,opus,1,topology,True,three-stage amplifier with single Miller capacitor compensation (SMC) and single Miller capacitor feedforward compensation (SMFFC),[],,Two low-power efﬁcient three-stage ampliﬁer topologies suitable for large capaci- tive load applications are introduced here: single Miller capacitor compensation (SMC) and single Miller capacitor feedforward compensation (SMFFC).,three-stageamplifierwithsinglemillercapacitorcompensation(smc)andsinglemillercapacitorfeedforwardcompensation(smffc),True,"SMC Fig. 6 and SMFFC Fig. 7. Folded-cascode first stage, push-pull output; SMFFC adds an input-to-second-stage feedforward transconductor.",
+1408078,opus,2,supply,True,±1 V,[1],V,"The 0.5-µ m CMOS ampliﬁers, SMC, and SMFFC driving a 25-k //120-pF load achieve 4.6-MHz and 9-MHz gain-bandwidth product, respectively, each dissipates less than 0.42 mW of power with a ±1-V power supply, and each occupies less than 0.02 mm2 of silicon area.",1,True,,no key
+1408078,opus,2,load_capacitance,True,120 pF,[120],pF,The proposed SMC and SMFFC ampliﬁers were designed for 25 k Ω//120 pF.,1.2e-10,True,1.2e-10,match
+1408078,opus,2,load_resistance,True,25 kΩ,[25],kΩ,The proposed SMC and SMFFC ampliﬁers were designed for 25 k Ω//120 pF.,2.5e+04,True,2.5e+04,match
+1408078,opus,2,source_impedance,False,,[],,,,,,
+1408078,opus,2,temperature,False,,[],,,,,,
+1408078,opus,2,corner,False,,[],,,,,,
+1408078,opus,2,analysis,True,"ac, tran",[],,The measured results and the simulated frequency response of the SMC ampliﬁer are shown in Fig. 9(a) and (b) and those of the SMFFC ampliﬁer are shown in Fig. 10(a) and (b). Deviations between experimental and simulated results are within 15%. Fig. 11 shows the tran- sient response for both ampliﬁers.,"ac,tran",True,tran,partial
+1408078,opus,2,function,True,error ampliﬁers in low-voltage LDO regulators,[],,These ampliﬁers serve as error ampliﬁers in low-voltage LDO regulators.,erroramplifiersinlow-voltageldoregulators,True,Error amplification for low-voltage LDOs driving large capacitive loads.,
+1408078,opus,2,topology,True,three gain stages with only one compensation capacitor,[],,The structure has three gain stages with only one compensation capacitor.,threegainstageswithonlyonecompensationcapacitor,True,"SMC Fig. 6 and SMFFC Fig. 7. Folded-cascode first stage, push-pull output; SMFFC adds an input-to-second-stage feedforward transconductor.",
+1408078,opus,3,supply,True,±1 V,[1],V,"The 0.5-µ m CMOS ampliﬁers, SMC, and SMFFC driving a 25-k //120-pF load achieve 4.6-MHz and 9-MHz gain-bandwidth product, respectively, each dissipates less than 0.42 mW of power with a ±1-V power supply, and each occupies less than 0.02 mm2 of silicon area.",1,True,,no key
+1408078,opus,3,load_capacitance,True,120 pF,[120],pF,The proposed SMC and SMFFC ampliﬁers were designed for 25 k Ω//120 pF.,1.2e-10,True,1.2e-10,match
+1408078,opus,3,load_resistance,True,25 kΩ,[25],kΩ,The proposed SMC and SMFFC ampliﬁers were designed for 25 k Ω//120 pF.,2.5e+04,True,2.5e+04,match
+1408078,opus,3,source_impedance,False,,[],,,,,,
+1408078,opus,3,temperature,False,,[],,,,,,
+1408078,opus,3,corner,False,,[],,,,,,
+1408078,opus,3,analysis,True,"ac, tran",[],,The measured results and the simulated frequency response of the SMC ampliﬁer are shown in Fig. 9(a) and (b) and those of the SMFFC ampliﬁer are shown in Fig. 10(a) and (b). Deviations between experimental and simulated results are within 15%. Fig. 11 shows the tran- sient response for both ampliﬁers.,"ac,tran",True,tran,partial
+1408078,opus,3,function,True,error amplifier for low-voltage LDO regulators driving large capacitive loads,[],,These ampliﬁers serve as error ampliﬁers in low-voltage LDO regulators.,erroramplifierforlow-voltageldoregulatorsdrivinglargecapacitiveloads,True,Error amplification for low-voltage LDOs driving large capacitive loads.,
+1408078,opus,3,topology,True,three-stage amplifier with single Miller capacitor compensation (SMC) and single Miller capacitor feedforward compensation (SMFFC),[],,Two low-power efﬁcient three-stage ampliﬁer topologies suitable for large capaci- tive load applications are introduced here: single Miller capacitor compensation (SMC) and single Miller capacitor feedforward compensation (SMFFC).,three-stageamplifierwithsinglemillercapacitorcompensation(smc)andsinglemillercapacitorfeedforwardcompensation(smffc),True,"SMC Fig. 6 and SMFFC Fig. 7. Folded-cascode first stage, push-pull output; SMFFC adds an input-to-second-stage feedforward transconductor.",
+1424228,opus,1,supply,True,0.9 V,[0.9],V,The total power consumption is 12 mW at 0.9-V supply and 5 MHz sampling frequency (30 MHz clock frequency).,0.9,True,,no key
+1424228,opus,1,load_capacitance,False,,[],,,,,,
+1424228,opus,1,load_resistance,False,,[],,,,,,
+1424228,opus,1,source_impedance,False,,[],,,,,,
+1424228,opus,1,temperature,False,,[],,,,,,
+1424228,opus,1,corner,False,,[],,,,,,
+1424228,opus,1,analysis,True,"dc, tran",[],,Fig. 17 shows a typical mea- sured frequency spectrum with 80 kHz input and 30 MHz clock (5 MSPS).,"dc,tran",True,,no key
+1424228,opus,1,function,True,ultra-low-voltage algorithmic ADC with background calibration,[],,An ultra-low-voltage CMOS two-stage algorithm ADC featuring high SFDR and efﬁcient background calibra- tion is presented.,ultra-low-voltagealgorithmicadcwithbackgroundcalibration,True,Low-voltage analog-to-digital conversion with background correction of capacitor mismatch and finite op-amp gain.,
+1424228,opus,1,topology,True,"two-channel two-stage algorithmic ADC, 1.5-bit/stage pseudodifferential MDACs",[],,A prototype two-channel algorithm ADC as shown in Fig. 6 was designed in a 0.18 µ m CMOS technology.,"two-channeltwo-stagealgorithmicadc,1.5-bit/stagepseudodifferentialmdacs",True,"Two parallel opposite-polarity channels, cyclic MDAC stages, digital correlation for radix estimation. Op-amp reset avoids clock boosting. Fig. 6 overall, Fig. 8 MDAC.",
+1424228,opus,2,supply,True,0.9 V,[0.9],V,The total power consumption is 12 mW at 0.9-V supply and 5 MHz sampling frequency (30 MHz clock frequency).,0.9,True,,no key
+1424228,opus,2,load_capacitance,False,,[],,,,,,
+1424228,opus,2,load_resistance,False,,[],,,,,,
+1424228,opus,2,source_impedance,False,,[],,,,,,
+1424228,opus,2,temperature,False,,[],,,,,,
+1424228,opus,2,corner,False,,[],,,,,,
+1424228,opus,2,analysis,False,,[],,,,,,
+1424228,opus,2,function,True,algorithmic ADC,[],,An ultra-low-voltage CMOS two-stage algorithm ADC featuring high SFDR and efﬁcient background calibra- tion is presented.,algorithmicadc,True,Low-voltage analog-to-digital conversion with background correction of capacitor mismatch and finite op-amp gain.,
+1424228,opus,2,topology,True,two-channel two-stage algorithmic ADC (1.5-bit/stage) with pseudodifferential MDACs,[],,A prototype two-channel algorithm ADC as shown in Fig. 6 was designed in a 0.18 µ m CMOS technology.,two-channeltwo-stagealgorithmicadc(1.5-bit/stage)withpseudodifferentialmdacs,True,"Two parallel opposite-polarity channels, cyclic MDAC stages, digital correlation for radix estimation. Op-amp reset avoids clock boosting. Fig. 6 overall, Fig. 8 MDAC.",
+1424228,opus,3,supply,True,0.9 V,[0.9],V,The total power consumption is 12 mW at 0.9-V supply and 5 MHz sampling frequency (30 MHz clock frequency).,0.9,True,,no key
+1424228,opus,3,load_capacitance,False,,[],,,,,,
+1424228,opus,3,load_resistance,False,,[],,,,,,
+1424228,opus,3,source_impedance,False,,[],,,,,,
+1424228,opus,3,temperature,False,,[],,,,,,
+1424228,opus,3,corner,False,,[],,,,,,
+1424228,opus,3,analysis,False,,[],,,,,,
+1424228,opus,3,function,True,algorithmic ADC,[],,The CMOS design of a 0.9-V 5-MSPS (30 MHz clock) algorithmic ADC demonstrating 77-dB SFDR was presented.,algorithmicadc,True,Low-voltage analog-to-digital conversion with background correction of capacitor mismatch and finite op-amp gain.,
+1424228,opus,3,topology,True,two-channel two-stage algorithm ADC (1.5-bit/stage),[],,A prototype two-channel algorithm ADC as shown in Fig. 6 was designed in a 0.18 µ m CMOS technology.,two-channeltwo-stagealgorithmadc(1.5-bit/stage),True,"Two parallel opposite-polarity channels, cyclic MDAC stages, digital correlation for radix estimation. Op-amp reset avoids clock boosting. Fig. 6 overall, Fig. 8 MDAC.",
+1501990,opus,1,supply,True,2.8 V,[2.8],V,"As shown in Fig. 12, at 24 GHz the ampliﬁer has a small- signal gain of 7 dB and can produce + 14.5 dBm of output power, while drawing 100 mA from a 2.8 V supply.",2.8,True,,no key
+1501990,opus,1,load_capacitance,False,,[],,,,,,
+1501990,opus,1,load_resistance,True,50 Ω,[50],Ω,"The output stage matching is designed to convert the 50 Ω antenna impedance to the proper impedance at the drain of M4, maximizing output power and efﬁciency.",50,True,,no key
+1501990,opus,1,source_impedance,False,,[],,,,,,
+1501990,opus,1,temperature,False,,[],,,,,,
+1501990,opus,1,corner,False,,[],,,,,,
+1501990,opus,1,analysis,True,"sp, pss",[],,Small-signal measurements were also done using the Agi- lent E8364A 50-GHz network analyzer.,"pss,sp",True,,no key
+1501990,opus,1,function,True,24-GHz fully integrated power amplifier,[],,A 24-GHz +14.5-dBm fully integrated power ampli- ﬁer with on-chip 50- input and output matching is demonstrated in 0.18-µ m CMOS.,24-ghzfullyintegratedpoweramplifier,True,24-GHz single-ended transmitter power amplification.,
+1501990,opus,1,topology,True,single-ended two-stage cascode design,[],,"The 24-GHz PA shown in Fig. 8 is a single-ended two-stage design that can directly feed a single-ended 50- Ω antenna, thereby making a Balun or a differential antenna unnecessary.",single-endedtwo-stagecascodedesign,True,"Two cascode stages with substrate-shielded CPW input, interstage and output matching, Fig. 8.",
+1501990,opus,2,supply,True,2.8 V,[2.8],V,"As shown in Fig. 12, at 24 GHz the ampliﬁer has a small- signal gain of 7 dB and can produce + 14.5 dBm of output power, while drawing 100 mA from a 2.8 V supply.",2.8,True,,no key
+1501990,opus,2,load_capacitance,False,,[],,,,,,
+1501990,opus,2,load_resistance,True,50 Ω,[50],Ω,"The output stage matching is designed to convert the 50 Ω antenna impedance to the proper impedance at the drain of M4, maximizing output power and efﬁciency.",50,True,,no key
+1501990,opus,2,source_impedance,False,,[],,,,,,
+1501990,opus,2,temperature,False,,[],,,,,,
+1501990,opus,2,corner,False,,[],,,,,,
+1501990,opus,2,analysis,True,"sp, pss",[],,Small-signal measurements were also done using the Agi- lent E8364A 50-GHz network analyzer.,"pss,sp",True,,no key
+1501990,opus,2,function,True,24-GHz fully integrated power amplifier,[],,A 24-GHz +14.5-dBm fully integrated power ampli- ﬁer with on-chip 50- input and output matching is demonstrated in 0.18-µ m CMOS.,24-ghzfullyintegratedpoweramplifier,True,24-GHz single-ended transmitter power amplification.,
+1501990,opus,2,topology,True,single-ended two-stage cascode design,[],,"The 24-GHz PA shown in Fig. 8 is a single-ended two-stage design that can directly feed a single-ended 50- Ω antenna, thereby making a Balun or a differential antenna unnecessary.",single-endedtwo-stagecascodedesign,True,"Two cascode stages with substrate-shielded CPW input, interstage and output matching, Fig. 8.",
+1501990,opus,3,supply,True,2.8 V,[2.8],V,"As shown in Fig. 12, at 24 GHz the ampliﬁer has a small- signal gain of 7 dB and can produce + 14.5 dBm of output power, while drawing 100 mA from a 2.8 V supply.",2.8,True,,no key
+1501990,opus,3,load_capacitance,False,,[],,,,,,
+1501990,opus,3,load_resistance,True,50 Ω,[50],Ω,"The output stage matching is designed to convert the 50 Ω antenna impedance to the proper impedance at the drain of M4, maximizing output power and efﬁciency.",50,True,,no key
+1501990,opus,3,source_impedance,False,,[],,,,,,
+1501990,opus,3,temperature,False,,[],,,,,,
+1501990,opus,3,corner,False,,[],,,,,,
+1501990,opus,3,analysis,True,"sp, tran",[],,"A Thru-Reﬂection-Line (TRL) calibration was performed at the probe tips using CPW calibration standards on an Alumina substrate to measure the �-parameters of the ampliﬁer, shown in Fig. 14.","sp,tran",True,,no key
+1501990,opus,3,function,True,24-GHz fully integrated power amplifier,[24],GHz,A 24-GHz +14.5-dBm fully integrated power ampli- ﬁer with on-chip 50- input and output matching is demonstrated in 0.18-µ m CMOS.,24-ghzfullyintegratedpoweramplifier,True,24-GHz single-ended transmitter power amplification.,
+1501990,opus,3,topology,True,single-ended two-stage cascode design,[],,"The 24-GHz PA shown in Fig. 8 is a single-ended two-stage design that can directly feed a single-ended 50- Ω antenna, thereby making a Balun or a differential antenna unnecessary.",single-endedtwo-stagecascodedesign,True,"Two cascode stages with substrate-shielded CPW input, interstage and output matching, Fig. 8.",
+1506898,opus,1,supply,True,2.7 V,[2.7],V,"At 2.7-V power supply voltage and a total power dissipation of only 13.5 mW, the proposed VCO features a worst case phase noise of −97 dBc/Hz and −117 dBc/Hz at 100 kHz and 1 MHz frequency offset, respectively.",2.7,True,,no key
+1506898,opus,1,load_capacitance,False,,[],,,,,,
+1506898,opus,1,load_resistance,False,,[],,,,,,
+1506898,opus,1,source_impedance,False,,[],,,,,,
+1506898,opus,1,temperature,False,,[],,,,,,
+1506898,opus,1,corner,False,,[],,,,,,
+1506898,opus,1,analysis,True,noise,[],,Phase noise was measured using the delay line method and a battery is used as supply voltage to avoid external parasitic signals.,noise,True,noise,match
+1506898,opus,1,function,True,low-phase-noise and low-power differential voltage-controlled oscillator (VCO),[],,"A 5-GHz fully integrated, full PMOS, low-phase-noise and low-power differential voltage-controlled oscillator (VCO) is presented.",low-phase-noiseandlow-powerdifferentialvoltage-controlledoscillator(vco),True,Differential 5-GHz VCO for frequency synthesizers.,
+1506898,opus,1,topology,True,"full PMOS differential LC VCO with pMOS tail-current source, center-tapped inductor and PMOS varactors",[],,"In this condition, the use of a pMOS tail-current source is justiﬁed since the pMOS transistors have lower 1/� noise than the nMOS [8], [9].","fullpmosdifferentiallcvcowithpmostail-currentsource,center-tappedinductorandpmosvaractors",True,"Fig. 1: cross-coupled PMOS pair, PMOS tail source bypassed by CE, symmetric center-tapped tank and PMOS varactors.",
+1506898,opus,2,supply,True,2.7 V,[2.7],V,"At 2.7-V power supply voltage and a total power dissipation of only 13.5 mW, the proposed VCO features a worst case phase noise of −97 dBc/Hz and −117 dBc/Hz at 100 kHz and 1 MHz frequency offset, respectively.",2.7,True,,no key
+1506898,opus,2,load_capacitance,False,,[],,,,,,
+1506898,opus,2,load_resistance,False,,[],,,,,,
+1506898,opus,2,source_impedance,False,,[],,,,,,
+1506898,opus,2,temperature,False,,[],,,,,,
+1506898,opus,2,corner,False,,[],,,,,,
+1506898,opus,2,analysis,True,noise,[],,Fig. 8 shows the plot of the measured phase noise at 100 kHz frequency offset versus the tuning voltage and Fig. 9 shows the plot of the phase noise versus offset frequency for a tuning voltage of 0.5 V.,noise,True,noise,match
+1506898,opus,2,function,True,low-phase-noise and low-power differential voltage-controlled oscillator (VCO),[],,"A 5-GHz fully integrated, full PMOS, low-phase-noise and low-power differential voltage-controlled oscillator (VCO) is presented.",low-phase-noiseandlow-powerdifferentialvoltage-controlledoscillator(vco),True,Differential 5-GHz VCO for frequency synthesizers.,
+1506898,opus,2,topology,True,"full PMOS differential LC VCO with center-tapped inductor, PMOS varactors and pMOS tail-current source",[],,"A 5-GHz fully integrated, full PMOS, low-phase-noise and low-power differential voltage-controlled oscillator (VCO) is presented.","fullpmosdifferentiallcvcowithcenter-tappedinductor,pmosvaractorsandpmostail-currentsource",True,"Fig. 1: cross-coupled PMOS pair, PMOS tail source bypassed by CE, symmetric center-tapped tank and PMOS varactors.",
+1506898,opus,3,supply,True,2.7 V,[2.7],V,"At 2.7-V power supply voltage and a total power dissipation of only 13.5 mW, the proposed VCO features a worst case phase noise of −97 dBc/Hz and −117 dBc/Hz at 100 kHz and 1 MHz frequency offset, respectively.",2.7,True,,no key
+1506898,opus,3,load_capacitance,False,,[],,,,,,
+1506898,opus,3,load_resistance,False,,[],,,,,,
+1506898,opus,3,source_impedance,False,,[],,,,,,
+1506898,opus,3,temperature,False,,[],,,,,,
+1506898,opus,3,corner,False,,[],,,,,,
+1506898,opus,3,analysis,True,noise,[],,Phase noise was measured using the delay line method and a battery is used as supply voltage to avoid external parasitic signals.,noise,True,noise,match
+1506898,opus,3,function,True,low-phase-noise and low-power differential voltage-controlled oscillator (VCO),[],,"A 5-GHz fully integrated, full PMOS, low-phase-noise and low-power differential voltage-controlled oscillator (VCO) is presented.",low-phase-noiseandlow-powerdifferentialvoltage-controlledoscillator(vco),True,Differential 5-GHz VCO for frequency synthesizers.,
+1506898,opus,3,topology,True,full PMOS differential LC VCO,[],,"A 5-GHz fully integrated, full PMOS, low-phase-noise and low-power differential voltage-controlled oscillator (VCO) is presented.",fullpmosdifferentiallcvco,True,"Fig. 1: cross-coupled PMOS pair, PMOS tail source bypassed by CE, symmetric center-tapped tank and PMOS varactors.",
+974548,opus,1,supply,True,3.7 V,[3.7],V,It occupies 0.4 mm2 and dissipates 1.4 mW from a 3.7-V supply.,3.7,True,3.7,match
+974548,opus,1,load_capacitance,False,,[],,,,,,
+974548,opus,1,load_resistance,False,,[],,,,,,
+974548,opus,1,source_impedance,False,,[],,,,,,
+974548,opus,1,temperature,True,0 °C to 70 °C,"[0, 70]",°C,"After trimming, the peak-to-peak output voltage change is 9.4 mV from 0 °C to 70 °C.",0 70,True,,no key
+974548,opus,1,corner,False,,[],,,,,,
+974548,opus,1,analysis,True,"dc, ac, noise",[],,Fig. 7 shows a plot of supply rejection versus frequency.,"ac,dc,noise",True,noise,partial
+974548,opus,1,function,True,bandgap reference without resistors,[],,This paper presents a circuit solution to the above problems: a bandgap reference without resistors [3].,bandgapreferencewithoutresistors,True,Temperature-insensitive reference compatible with a digital CMOS process without resistor models or an added silicide-block mask.,
+974548,opus,1,topology,True,ratioed transistors biased in strong inversion with inverse-function technique,[],,The cir- cuit uses ratioed transistors biased in strong inversion together with the inverse-function technique to produce a temperature-in- sensitive gain applied to the proportional to absolute temperature (PTAT) term in the reference.,ratioedtransistorsbiasedinstronginversionwithinverse-functiontechnique,True,Resistorless bandgap using ratioed strong-inversion MOS transistors and inverse-function technique to scale the PTAT voltage.,
+974548,opus,2,supply,True,3.7 V,[3.7],V,The power dissipation is 1.4 mW from a 3.7-V supply.,3.7,True,3.7,match
+974548,opus,2,load_capacitance,False,,[],,,,,,
+974548,opus,2,load_resistance,False,,[],,,,,,
+974548,opus,2,source_impedance,False,,[],,,,,,
+974548,opus,2,temperature,True,0 °C to 70 °C,"[0, 70]",°C,"After trimming, the peak-to-peak output voltage change is 9.4 mV from 0 °C to 70 °C.",0 70,True,,no key
+974548,opus,2,corner,False,,[],,,,,,
+974548,opus,2,analysis,True,"dc, ac, noise",[],,Fig. 7 shows a plot of supply rejection versus frequency.,"ac,dc,noise",True,noise,partial
+974548,opus,2,function,True,bandgap reference without resistors,[],,This paper presents a circuit solution to the above problems: a bandgap reference without resistors [3].,bandgapreferencewithoutresistors,True,Temperature-insensitive reference compatible with a digital CMOS process without resistor models or an added silicide-block mask.,
+974548,opus,2,topology,True,"ratioed transistors biased in strong inversion with inverse-function technique, self-bias configuration",[],,The cir- cuit uses ratioed transistors biased in strong inversion together with the inverse-function technique to produce a temperature-in- sensitive gain applied to the proportional to absolute temperature (PTAT) term in the reference.,"ratioedtransistorsbiasedinstronginversionwithinverse-functiontechnique,self-biasconfiguration",True,Resistorless bandgap using ratioed strong-inversion MOS transistors and inverse-function technique to scale the PTAT voltage.,
+974548,opus,3,supply,True,3.7 V,[3.7],V,The power dissipation is 1.4 mW from a 3.7-V supply.,3.7,True,3.7,match
+974548,opus,3,load_capacitance,False,,[],,,,,,
+974548,opus,3,load_resistance,False,,[],,,,,,
+974548,opus,3,source_impedance,False,,[],,,,,,
+974548,opus,3,temperature,True,0 °C to 70 °C,"[0, 70]",°C,"After trimming, the peak-to-peak output voltage change is 9.4 mV from 0 °C to 70 °C.",0 70,True,,no key
+974548,opus,3,corner,False,,[],,,,,,
+974548,opus,3,analysis,True,"dc, ac, noise",[],,Fig. 7 shows a plot of supply rejection versus frequency.,"ac,dc,noise",True,noise,partial
+974548,opus,3,function,True,bandgap reference without resistors,[],,This paper presents a circuit solution to the above problems: a bandgap reference without resistors [3].,bandgapreferencewithoutresistors,True,Temperature-insensitive reference compatible with a digital CMOS process without resistor models or an added silicide-block mask.,
+974548,opus,3,topology,True,"ratioed transistors biased in strong inversion with inverse-function technique, self-bias configuration",[],,The cir- cuit uses ratioed transistors biased in strong inversion together with the inverse-function technique to produce a temperature-in- sensitive gain applied to the proportional to absolute temperature (PTAT) term in the reference.,"ratioedtransistorsbiasedinstronginversionwithinverse-functiontechnique,self-biasconfiguration",True,Resistorless bandgap using ratioed strong-inversion MOS transistors and inverse-function technique to scale the PTAT voltage.,
+987079,opus,1,supply,True,0.9 V,[0.9],V,The amplifier’s characteristics are summarized in Table I for a 0.9-V supply.,0.9,True,0.9 6,partial
+987079,opus,1,load_capacitance,True,12pF,[12],pF," | Unity Gain Bandwidth (VIN = 0.45V, ZL = 1MΩ//12pF) | 5.6kHz",1.2e-11,True,,no key
+987079,opus,1,load_resistance,True,100kΩ,[100],kΩ, | Output Voltage Swing (RL=100kΩ to Vcc/2) | +0.89V/+0.01,1e+05,True,,no key
+987079,opus,1,source_impedance,False,,[],,,,,,
+987079,opus,1,temperature,True,25 C,[25],C,"TABLE I PERFORMANCE SUMMARY, V = 0:9 V, V = 0 V, T = 25 C",25,True,,no key
+987079,opus,1,corner,False,,[],,,,,,
+987079,opus,1,analysis,True,"dc, ac, tran",[],,Fig. 10 shows the input and output waveforms of the amplifier in a unity-gain buffer configuration with a single 0.9-V supply.,"ac,dc,tran",True,,no key
+987079,opus,1,function,True,rail-to-rail CMOS operational amplifier,[],,"A 0.9-V 0.5- µA, rail-to-rail CMOS operational amplifier designed with weak inversion techniques is presented.",rail-to-railcmosoperationalamplifier,True,Low-power precision DC applications in portable systems,
+987079,opus,1,topology,True,depletion-mode nMOS buffered bulk-driven pMOS differential pair input stage with class-AB translinear rail-to-rail output stage,[],,"Depletion-mode nMOS transistors buffer a bulk-driven pMOS differential pair to realize wide input dynamic range, while the output stage architecture provides symmetric rail-to-rail output drive through the use of a low-voltage translinear control circuit.",depletion-modenmosbufferedbulk-drivenpmosdifferentialpairinputstagewithclass-abtranslinearrail-to-railoutputstage,True,Rail-to-rail CMOS op-amp using weak inversion techniques,
+987079,opus,2,supply,True,0.9-V,[0.9],V,The amplifier’s characteristics are summarized in Table I for a 0.9-V supply.,0.9,True,0.9 6,partial
+987079,opus,2,load_capacitance,True,12pF,[12],pF,"Unity Gain Bandwidth (VIN = 0.45V, ZL = 1MΩ//12pF) | 5.6kHz",1.2e-11,True,,no key
+987079,opus,2,load_resistance,True,1-MΩ,[1],MΩ,"The amplifier has a dc gain of 70 dB with a 1-MΩ load, and drives over 30 µA from a 0.9-V supply.",1e+06,True,,no key
+987079,opus,2,source_impedance,False,,[],,,,,,
+987079,opus,2,temperature,True,25 C,[25],C,"TABLE I PERFORMANCE SUMMARY, V = 0:9 V, V = 0 V, T = 25 C",25,True,,no key
+987079,opus,2,corner,False,,[],,,,,,
+987079,opus,2,analysis,True,"dc, ac, tran",[],,Fig. 10 shows the input and output waveforms of the amplifier in a unity-gain buffer configuration with a single 0.9-V supply.,"ac,dc,tran",True,,no key
+987079,opus,2,function,True,rail-to-rail CMOS operational amplifier,[],,A 0.9-V 0.5- µA rail-to-rail CMOS operational amplifier has been presented.,rail-to-railcmosoperationalamplifier,True,Low-power precision DC applications in portable systems,
+987079,opus,2,topology,True,depletion-mode nMOS followers buffering a bulk-driven pMOS differential pair input stage with class-AB rail-to-rail output stage using translinear control,[],,"Depletion-mode nMOS transistors buffer a bulk-driven pMOS differential pair to realize wide input dynamic range, while the output stage architecture provides symmetric rail-to-rail output drive through the use of a low-voltage translinear control circuit.",depletion-modenmosfollowersbufferingabulk-drivenpmosdifferentialpairinputstagewithclass-abrail-to-railoutputstageusingtranslinearcontrol,True,Rail-to-rail CMOS op-amp using weak inversion techniques,
+987079,opus,3,supply,True,0.9-V,[0.9],V,The amplifier’s characteristics are summarized in Table I for a 0.9-V supply.,0.9,True,0.9 6,partial
+987079,opus,3,load_capacitance,True,12pF,[12],pF," | Unity Gain Bandwidth (VIN = 0.45V, ZL = 1MΩ//12pF) | 5.6kHz",1.2e-11,True,,no key
+987079,opus,3,load_resistance,True,1-MΩ,[1],MΩ,"The amplifier has a dc gain of 70 dB with a 1-MΩ load, and drives over 30 µA from a 0.9-V supply.",1e+06,True,,no key
+987079,opus,3,source_impedance,False,,[],,,,,,
+987079,opus,3,temperature,True,25 C,[25],C,"TABLE I PERFORMANCE SUMMARY, V = 0:9 V, V = 0 V, T = 25 C",25,True,,no key
+987079,opus,3,corner,False,,[],,,,,,
+987079,opus,3,analysis,True,"dc, ac, tran",[],,Fig. 10 shows the input and output waveforms of the amplifier in a unity-gain buffer configuration with a single 0.9-V supply.,"ac,dc,tran",True,,no key
+987079,opus,3,function,True,rail-to-rail CMOS operational amplifier,[],,"A 0.9-V 0.5- µA, rail-to-rail CMOS operational amplifier designed with weak inversion techniques is presented.",rail-to-railcmosoperationalamplifier,True,Low-power precision DC applications in portable systems,
+987079,opus,3,topology,True,"depletion-mode nMOS followers buffering a bulk-driven pMOS differential pair, with class-AB rail-to-rail output stage using translinear control",[],,"Depletion-mode nMOS transistors buffer a bulk-driven pMOS differential pair to realize wide input dynamic range, while the output stage architecture provides symmetric rail-to-rail output drive through the use of a low-voltage translinear control circuit.","depletion-modenmosfollowersbufferingabulk-drivenpmosdifferentialpair,withclass-abrail-to-railoutputstageusingtranslinearcontrol",True,Rail-to-rail CMOS op-amp using weak inversion techniques,
+ieee_10398190,opus,1,supply,False,,[],,,,,,
+ieee_10398190,opus,1,load_capacitance,False,,[],,,,,,
+ieee_10398190,opus,1,load_resistance,False,,[],,,,,,
+ieee_10398190,opus,1,source_impedance,True,50,[50],Ω,"Therefore, ZIN of the proposed LNA incorporates an additional real part, resulting in a more relaxed realization of 50  input conjugate matching.",50,True,,no key
+ieee_10398190,opus,1,temperature,False,,[],,,,,,
+ieee_10398190,opus,1,corner,False,,[],,,,,,
+ieee_10398190,opus,1,analysis,True,"sp, noise",[],,Fig. 13(c) and (d) shows the measured and simulated S-parameter results.,"noise,sp",True,noise,partial
+ieee_10398190,opus,1,function,True,broadband low-noise amplifier (LNA),[],,This article presents a broadband low-noise ampli- fier (LNA) based on tri-coupled transformer (XFMR) for Gm boosting and enhanced noise canceling (NC).,broadbandlow-noiseamplifier(lna),True,Millimeter-wave broadband low-noise amplification,
+ieee_10398190,opus,1,topology,True,four-stage LNA with tri-coupled transformer for Gm boosting and enhanced NC,[],,The proposed four-stage LNA with tri-coupled transformer for Gm boosting and enhanced NC occupies a significantly smaller area compared with those of the existing NC LNAs in the literature.,four-stagelnawithtri-coupledtransformerforgmboostingandenhancednc,True,Tri-coupled transformer couples the gate and source to the primary.,
+ieee_10398190,opus,2,supply,False,,[],,,,,,
+ieee_10398190,opus,2,load_capacitance,False,,[],,,,,,
+ieee_10398190,opus,2,load_resistance,False,,[],,,,,,
+ieee_10398190,opus,2,source_impedance,True,50,[50],Ω,"Therefore, ZIN of the proposed LNA incorporates an additional real part, resulting in a more relaxed realization of 50  input conjugate matching.",50,True,,no key
+ieee_10398190,opus,2,temperature,False,,[],,,,,,
+ieee_10398190,opus,2,corner,False,,[],,,,,,
+ieee_10398190,opus,2,analysis,True,"sp, noise",[],,"Due to equipment limitation, two measurement setups were adopted for the NF measurement, as shown in Fig. 14.","noise,sp",True,noise,partial
+ieee_10398190,opus,2,function,True,broadband low-noise amplifier (LNA),[],,This article presents a broadband low-noise ampli- fier (LNA) based on tri-coupled transformer (XFMR) for Gm boosting and enhanced noise canceling (NC).,broadbandlow-noiseamplifier(lna),True,Millimeter-wave broadband low-noise amplification,
+ieee_10398190,opus,2,topology,True,four-stage LNA with tri-coupled transformer for Gm boosting and enhanced NC,[],,The proposed four-stage LNA with tri-coupled transformer for Gm boosting and enhanced NC occupies a significantly smaller area compared with those of the existing NC LNAs in the literature.,four-stagelnawithtri-coupledtransformerforgmboostingandenhancednc,True,Tri-coupled transformer couples the gate and source to the primary.,
+ieee_10398190,opus,3,supply,False,,[],,,,,,
+ieee_10398190,opus,3,load_capacitance,False,,[],,,,,,
+ieee_10398190,opus,3,load_resistance,False,,[],,,,,,
+ieee_10398190,opus,3,source_impedance,True,50,[50],Ω,"Therefore, ZIN of the proposed LNA incorporates an additional real part, resulting in a more relaxed realization of 50  input conjugate matching.",50,True,,no key
+ieee_10398190,opus,3,temperature,False,,[],,,,,,
+ieee_10398190,opus,3,corner,False,,[],,,,,,
+ieee_10398190,opus,3,analysis,True,"sp, noise",[],,Fig. 13(c) and (d) shows the measured and simulated S-parameter results.,"noise,sp",True,noise,partial
+ieee_10398190,opus,3,function,True,broadband low-noise amplifier (LNA),[],,This article presents a broadband low-noise ampli- fier (LNA) based on tri-coupled transformer (XFMR) for Gm boosting and enhanced noise canceling (NC).,broadbandlow-noiseamplifier(lna),True,Millimeter-wave broadband low-noise amplification,
+ieee_10398190,opus,3,topology,True,four-stage LNA with tri-coupled transformer for Gm boosting and enhanced NC,[],,The proposed four-stage LNA with tri-coupled transformer for Gm boosting and enhanced NC occupies a significantly smaller area compared with those of the existing NC LNAs in the literature.,four-stagelnawithtri-coupledtransformerforgmboostingandenhancednc,True,Tri-coupled transformer couples the gate and source to the primary.,

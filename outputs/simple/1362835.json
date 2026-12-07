@@ -1,0 +1,165 @@
+{
+  "source": {
+    "paper": "1362835",
+    "title": "A 3–10-GHz Low-Noise Amplifier With Wideband LC-Ladder Matching Network"
+  },
+  "circuit_type": "lna",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 17",
+    "evidence": [
+      "p. 6, Fig. 17 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "power_gain",
+      "operator": "=",
+      "value": 21.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 7, TABLE I",
+        "p. 8, TABLE II",
+        "p. 1, Abstract",
+        "p. 7, Sec. VII",
+        "p. 1, Sec. I"
+      ]
+    },
+    {
+      "metric": "noise_figure",
+      "operator": "range",
+      "value": {
+        "min": 2.5,
+        "max": 4.2
+      },
+      "unit": "dB",
+      "evidence": [
+        "p. 1, Sec. I",
+        "p. 7, TABLE I"
+      ]
+    },
+    {
+      "metric": "noise_figure",
+      "operator": "=",
+      "value": 2.5,
+      "unit": "dB",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "metric": "input_impedance",
+      "operator": "=",
+      "value": 50.0,
+      "unit": "Ω",
+      "evidence": [
+        "p. 1, Sec. II",
+        "p. 2, Sec. II",
+        "p. 2, Sec. II",
+        "p. 2, Sec. II",
+        "p. 5, Sec. III"
+      ]
+    },
+    {
+      "metric": "s11",
+      "operator": "<=",
+      "value": -10.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 7, TABLE I",
+        "p. 7, Sec. VII"
+      ]
+    },
+    {
+      "metric": "iip3",
+      "operator": "=",
+      "value": -5.5,
+      "unit": "dBm",
+      "evidence": [
+        "p. 7, TABLE I"
+      ]
+    },
+    {
+      "metric": "iip3",
+      "operator": "=",
+      "value": -1.0,
+      "unit": "dBm",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 7, TABLE I"
+      ]
+    },
+    {
+      "metric": "supply_current",
+      "operator": "=",
+      "value": 0.01,
+      "unit": "A",
+      "evidence": [
+        "p. 7, TABLE I"
+      ]
+    },
+    {
+      "metric": "bandwidth_3db",
+      "operator": "range",
+      "value": {
+        "min": 3000000000.0,
+        "max": 10000000000.0
+      },
+      "unit": "Hz",
+      "evidence": [
+        "p. 7, TABLE I"
+      ]
+    },
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 0.03,
+      "unit": "W",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "parameter": "vdd",
+      "value": 3.0,
+      "unit": "V",
+      "evidence": [
+        "p. 7, TABLE I",
+        "p. 6, Sec. V"
+      ]
+    },
+    {
+      "parameter": "technology",
+      "value": "SiGe",
+      "unit": null,
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 7, TABLE I",
+    "p. 8, TABLE II",
+    "p. 1, Abstract",
+    "p. 7, Sec. VII",
+    "p. 1, Sec. I",
+    "p. 1, Sec. II",
+    "p. 2, Sec. II",
+    "p. 5, Sec. III",
+    "p. 6, Sec. V",
+    "p. 6, Fig. 17 caption"
+  ],
+  "missing_information": [
+    "simulation_conditions.temperature_C: not_stated",
+    "simulation_conditions.corner: not_stated"
+  ]
+}

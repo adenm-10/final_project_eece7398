@@ -1,0 +1,254 @@
+{
+  "source": {
+    "paper": "1424228",
+    "title": "A 0.9-V 12-mW 5-MSPS Algorithmic ADC With 77-dB SFDR"
+  },
+  "circuit_type": "adc",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 10",
+    "evidence": [
+      "p. 6, Fig. 10 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 0.012,
+      "unit": "W",
+      "evidence": [
+        "p. 9, Sec. V",
+        "p. 9, TABLE II",
+        "p. 1, Abstract",
+        "p. 8, Sec. IV",
+        "p. 1, Sec. I",
+        "p. 9, Sec. V"
+      ]
+    },
+    {
+      "metric": "area",
+      "operator": "=",
+      "value": 1.4e-06,
+      "unit": "m²",
+      "evidence": [
+        "p. 1, Abstract"
+      ]
+    },
+    {
+      "metric": "sample_rate",
+      "operator": "=",
+      "value": 5000000.0,
+      "unit": "S/s",
+      "evidence": [
+        "p. 1, Sec. I",
+        "p. 9, Sec. V",
+        "p. 9, TABLE II",
+        "p. 4, Sec. II",
+        "p. 8, Sec. IV",
+        "p. 9, Sec. IV",
+        "p. 9, Sec. IV",
+        "p. 9, Sec. V",
+        "p. 1, Sec. I",
+        "p. 9, Sec. IV",
+        "p. 9, Sec. IV"
+      ]
+    },
+    {
+      "metric": "supply_current",
+      "operator": "=",
+      "value": 0.0001,
+      "unit": "A",
+      "evidence": [
+        "p. 7, Sec. III"
+      ]
+    },
+    {
+      "metric": "snr",
+      "operator": "=",
+      "value": 58.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 9, Sec. IV"
+      ]
+    },
+    {
+      "metric": "resolution",
+      "operator": "=",
+      "value": 12.0,
+      "unit": "bit",
+      "evidence": [
+        "p. 9, TABLE II"
+      ]
+    },
+    {
+      "metric": "dnl",
+      "operator": "=",
+      "value": 1.1,
+      "unit": "LSB",
+      "evidence": [
+        "p. 9, TABLE II",
+        "p. 8, Sec. IV"
+      ]
+    },
+    {
+      "metric": "inl",
+      "operator": "=",
+      "value": 19.0,
+      "unit": "LSB",
+      "evidence": [
+        "p. 9, TABLE II",
+        "p. 8, Sec. IV"
+      ]
+    },
+    {
+      "metric": "dnl",
+      "operator": "=",
+      "value": 0.6,
+      "unit": "LSB",
+      "evidence": [
+        "p. 9, TABLE II",
+        "p. 1, Abstract",
+        "p. 8, Sec. IV"
+      ]
+    },
+    {
+      "metric": "inl",
+      "operator": "=",
+      "value": 1.4,
+      "unit": "LSB",
+      "evidence": [
+        "p. 9, TABLE II",
+        "p. 1, Abstract",
+        "p. 8, Sec. IV"
+      ]
+    },
+    {
+      "metric": "sfdr",
+      "operator": "=",
+      "value": 48.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 9, TABLE II",
+        "p. 8, Sec. IV"
+      ]
+    },
+    {
+      "metric": "snr",
+      "operator": "=",
+      "value": 47.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 9, TABLE II",
+        "p. 8, Sec. IV"
+      ]
+    },
+    {
+      "metric": "sndr",
+      "operator": "=",
+      "value": 44.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 9, TABLE II",
+        "p. 8, Sec. IV"
+      ]
+    },
+    {
+      "metric": "sfdr",
+      "operator": "=",
+      "value": 77.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 1, Sec. I",
+        "p. 9, Sec. IV",
+        "p. 9, Sec. V",
+        "p. 9, TABLE II",
+        "p. 8, Sec. IV"
+      ]
+    },
+    {
+      "metric": "snr",
+      "operator": "=",
+      "value": 50.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 9, TABLE II",
+        "p. 8, Sec. IV"
+      ]
+    },
+    {
+      "metric": "sndr",
+      "operator": "=",
+      "value": 50.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 9, TABLE II",
+        "p. 8, Sec. IV"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "parameter": "feature_size",
+      "value": 1.8e-07,
+      "unit": "m",
+      "evidence": [
+        "p. 9, TABLE II",
+        "p. 1, Abstract",
+        "p. 5, Sec. III",
+        "p. 8, Sec. IV",
+        "p. 9, Sec. V"
+      ]
+    },
+    {
+      "parameter": "technology",
+      "value": "CMOS",
+      "unit": null,
+      "evidence": [
+        "p. 9, TABLE II",
+        "p. 1, Abstract",
+        "p. 5, Sec. III",
+        "p. 8, Sec. IV",
+        "p. 9, Sec. V"
+      ]
+    },
+    {
+      "parameter": "vdd",
+      "value": 0.9,
+      "unit": "V",
+      "evidence": [
+        "p. 9, Sec. V",
+        "p. 8, Sec. IV",
+        "p. 1, Sec. I",
+        "p. 9, Sec. V",
+        "p. 9, TABLE II",
+        "p. 5, Sec. III"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 9, TABLE II",
+    "p. 1, Abstract",
+    "p. 5, Sec. III",
+    "p. 8, Sec. IV",
+    "p. 9, Sec. V",
+    "p. 1, Sec. I",
+    "p. 4, Sec. II",
+    "p. 9, Sec. IV",
+    "p. 7, Sec. III",
+    "p. 6, Fig. 10 caption"
+  ],
+  "missing_information": [
+    "simulation_conditions.temperature_C: not_stated",
+    "simulation_conditions.corner: not_stated"
+  ]
+}

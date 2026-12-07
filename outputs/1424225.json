@@ -1,0 +1,542 @@
+{
+  "source": {
+    "paper_id": "1424225",
+    "title": "Area-Efficient Linear Regulator With Ultra-Fast Load Regulation",
+    "doi": "10.1109/JSSC.2004.842831",
+    "year": 2005
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "ldo",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 2",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 8e-09,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.008 mm2",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "dropout voltage",
+      "metric_id": "dropout_voltage",
+      "operator": "=",
+      "value": 0.2,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "0.2 V",
+      "conditions": "minimum",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e1"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 9e-08,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.090 mm2",
+      "conditions": "the 0.6-nF MOS capacitor",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e5"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "open-loop gain",
+      "metric_id": "dc_gain",
+      "operator": ">=",
+      "value": 40.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": ">40 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e8",
+        "e9"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "gain",
+      "metric_id": "gain",
+      "operator": "=",
+      "value": 20.0,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "about 20 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e10",
+        "e11"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "output current",
+      "metric_id": "output_current",
+      "operator": "=",
+      "value": 0.005,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "5-mA",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "output variation",
+      "metric_id": "output_variation",
+      "operator": "=",
+      "value": 90.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "%",
+      "raw": "90%",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e14"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "phase margin",
+      "metric_id": "phase_margin",
+      "operator": "=",
+      "value": 86.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "deg",
+      "raw": "86 °",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e9"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "unity gain frequency",
+      "metric_id": "gbw",
+      "operator": "=",
+      "value": 330000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "330 MHz",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e9"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "=",
+      "value": 20000000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "20-GHz",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e15"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Current efficiency",
+      "metric_id": "current_efficiency",
+      "operator": "=",
+      "value": 94.3,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "%",
+      "raw": "94.3",
+      "conditions": "n",
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e16",
+        "e17",
+        "e18",
+        "e19",
+        "e20",
+        "e21",
+        "e22",
+        "e23"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Response time",
+      "metric_id": "transient_response_time",
+      "operator": "=",
+      "value": 5.4e-10,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "s",
+      "raw": "0.00054",
+      "conditions": "TR",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e17",
+        "e24",
+        "e25",
+        "e26"
+      ]
+    }
+  ],
+  "constraints": [],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "measured",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "By using a PMOS pull-up transistor in the output stage we achieved a small regulator area of 0.008 mm2 and a minimum dropout voltage of 0.2 V for 100 mA of output current."
+    },
+    {
+      "id": "e2",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "The capacitor was integrated on-chip in 0.090 mm2 of area."
+    },
+    {
+      "id": "e3",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. VI",
+      "quote": "The regulator occupies 0.008 mm 2 of silicon area and is fully integrated with a 0.6-nF decoupling capacitor that consumes 0.090 mm2 ."
+    },
+    {
+      "id": "e4",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "For a 100-mA rating, the total regulator area is 0.008 mm 2, where 0.004 mm2 of area is con- sumed by the output stages."
+    },
+    {
+      "id": "e5",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The area for the 0.6-nF MOS capacitor is 0.090 mm2."
+    },
+    {
+      "id": "e8",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "In order to solve the ﬁrst problem, the control loop must have a sufﬁcient open-loop gain, typi- cally >40 dB, but the bandwidth is not critical."
+    },
+    {
+      "id": "e9",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "The ampliﬁer has an open-loop dc gain of 43 dB, phase margin of 86 °, and unity gain frequency of 330 MHz."
+    },
+    {
+      "id": "e10",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "The second problem requires a much smaller gain, about 20 dB, but very high bandwidth is essential."
+    },
+    {
+      "id": "e11",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. III",
+      "quote": "The resulting high-frequency supply noise gain from −16 dB."
+    },
+    {
+      "id": "e12",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. II",
+      "quote": "Each P-stage was rated for a 5-mA output current."
+    },
+    {
+      "id": "e13",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. VI",
+      "quote": "Output current density of 100 A/mm 2 is achievable for output rating larger than 1 A."
+    },
+    {
+      "id": "e14",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "The ������� signal can also be used to place some of the output buffers into a standby mode. �� and output variation \u0001V� �T for current efﬁciencies 90%–97%."
+    },
+    {
+      "id": "e15",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "The on-die voltages V��, V��T were connected to three 50- Ω RF probes with a 20-GHz bandwidth."
+    },
+    {
+      "id": "e16",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "this work | Current efficiency n [%] | 94.3"
+    },
+    {
+      "id": "e17",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "Ultra-fast single-stage load regulation achieves a 0.54-ns response time at 94% current efﬁciency."
+    },
+    {
+      "id": "e18",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "For a realistic linear regulator with 95% current efﬁciency, the power efﬁciency is 71.25% and the power savings are 21.4%."
+    },
+    {
+      "id": "e19",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "We demonstrate a linear regulator implemented in a 90-nm CMOS technology that converts from 1.2 to 0.9 V with 94% current efﬁciency."
+    },
+    {
+      "id": "e20",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "DC Characteristic and current efﬁciency as a func- tion of load current in the active mode with the output rating of 100 mA and current efﬁciency of 94%, in the turbo mode with the rating of 100 mA and current efﬁciency of 89%, and in the standby mode with the rating reduced to 10 mA by keeping only two P-stages active."
+    },
+    {
+      "id": "e21",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "For a droop of 80 mV, the regulator achieves a 90% current efﬁciency with only 0.3 nF of decoupling."
+    },
+    {
+      "id": "e22",
+      "page": 6,
+      "pages": [
+        6,
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "Therefore, this design is not suitable for a 90-mV droop as it would lead to a current efﬁciency of <90%."
+    },
+    {
+      "id": "e23",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "For higher current efﬁciency, e.g., 97%, the required decoupling capaci- tance increases to 0.8 nF."
+    },
+    {
+      "id": "e24",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "this work | Response time TR [μs] | 0.00054"
+    },
+    {
+      "id": "e25",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "The response time of 0.54 ns guarantees 10%��� output voltage variations under a 100% load step with only a small decoupling capacitor of 0.6 nF."
+    },
+    {
+      "id": "e26",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. VI",
+      "quote": "Compared to other designs suitable for 1.2–0.9 V conversion, the proposed regulator achieves a very fast response time of 0.54 ns, and best ﬁgure of merit which accounts for the decoupling capacitance, output droop, current efﬁciency, and current rating."
+    },
+    {
+      "id": "e0",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 2 caption",
+      "quote": "Fig. 2."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "constraints.process",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "constraints.vdd",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.power",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.quiescent_current",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.line_regulation",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.load_regulation",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.psrr",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.transient_deviation",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.output_noise",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

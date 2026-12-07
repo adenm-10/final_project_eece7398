@@ -1,0 +1,865 @@
+{
+  "source": {
+    "paper_id": "987089",
+    "title": "A CMOS Transconductor With 80-dB SFDR up to 10 MHz",
+    "doi": null,
+    "year": 2002
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": "One fabricated transconductor with a common-mode feedback network for testing.",
+      "circuit_type": "ota",
+      "function": "Linear voltage-to-current conversion for analog signal processing.",
+      "topology_ref": {
+        "value": "Resistive inputs and unity-feedback OTA; mirrored feedback currents supply output, with local source degeneration, Fig. 3.",
+        "structures": null,
+        "figure": "Fig. 3",
+        "evidence_ids": [
+          "E01",
+          "E5",
+          "E6",
+          "E7",
+          "E8"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "linearity (not in list)",
+      "metric_id": null,
+      "operator": "maximize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "maximize",
+      "conditions": "Qualitative target; Improve linearity and reduce sensitivity to transistor mismatch",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "linearity (not in list)",
+        "printed_value": "maximize",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'linearity (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "mismatch sensitivity (not in list)",
+      "metric_id": null,
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Improve linearity and reduce sensitivity to transistor mismatch",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 1,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "mismatch sensitivity (not in list)",
+        "printed_value": "minimize",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'mismatch sensitivity (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.01056,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "10.56 mW",
+      "conditions": "core only; supply voltage = 3.3 V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E9",
+        "E10",
+        "E11",
+        "E12"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power",
+        "printed_value": "10.56",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.0528,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "52.8 mW",
+      "conditions": "total with CMFB; supply voltage = 3.3 V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E9",
+        "E10",
+        "E11",
+        "E12"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power",
+        "printed_value": "52.8",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 4e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.4 mm²",
+      "conditions": "Die active area, Fig. 6; core-only boundary uncertain; fabricated layout; no area calculated; source metric: Active area",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E9",
+        "E10",
+        "E11",
+        "E12"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "area",
+        "printed_value": "0.4",
+        "metric_match": "area"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "SFDR",
+      "metric_id": "sfdr",
+      "operator": "=",
+      "value": 80.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "80 dB",
+      "conditions": "1 / 10 / 20 MHz, 3.6 Vpp differential input; frequency = 1 MHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "SFDR",
+        "printed_value": "80",
+        "metric_match": "sfdr"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "SFDR",
+      "metric_id": "sfdr",
+      "operator": "=",
+      "value": 79.5,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "79.5 dB",
+      "conditions": "1 / 10 / 20 MHz, 3.6 Vpp differential input; frequency = 10 MHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 4,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "SFDR",
+        "printed_value": "79.5",
+        "metric_match": "sfdr"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "SFDR",
+      "metric_id": "sfdr",
+      "operator": "=",
+      "value": 65.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "65 dB",
+      "conditions": "1 / 10 / 20 MHz, 3.6 Vpp differential input; frequency = 20 MHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 5,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "SFDR",
+        "printed_value": "65",
+        "metric_match": "sfdr"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "THD",
+      "metric_id": "thd",
+      "operator": "=",
+      "value": -79.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "-79 dB",
+      "conditions": "1 / 10 / 20 MHz, 3.6 Vpp differential input; frequency = 1 MHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 6,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "THD",
+        "printed_value": "-79",
+        "metric_match": "thd"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "THD",
+      "metric_id": "thd",
+      "operator": "=",
+      "value": -77.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "-77 dB",
+      "conditions": "1 / 10 / 20 MHz, 3.6 Vpp differential input; frequency = 10 MHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 7,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "THD",
+        "printed_value": "-77",
+        "metric_match": "thd"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "THD",
+      "metric_id": "thd",
+      "operator": "=",
+      "value": -61.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "-61 dB",
+      "conditions": "1 / 10 / 20 MHz, 3.6 Vpp differential input; frequency = 20 MHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 8,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "THD",
+        "printed_value": "-61",
+        "metric_match": "thd"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "IM3",
+      "metric_id": "im3",
+      "operator": "=",
+      "value": -79.4,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBc",
+      "raw": "-79.4 dBc",
+      "conditions": "1.8 Vpp differential input tones centered at 1 MHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 9,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "IM3",
+        "printed_value": "-79.4",
+        "metric_match": "im3"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "process",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E9",
+        "E10",
+        "E11",
+        "E12"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "process",
+        "printed_value": "CMOS"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'CMOS' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 3.5e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.35 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E9",
+        "E10",
+        "E11",
+        "E12"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "0.35"
+      }
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "measured",
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Analysis Type",
+        "value": "Not stated",
+        "evidence_ids": [
+          "E02",
+          "E9",
+          "E10",
+          "E11",
+          "E12",
+          "E01",
+          "E5",
+          "E6",
+          "E7",
+          "E8"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Test setup: Filtered differential input, packaged V–I converter on four-layer PCB, RF probes and spectrum analyzer. Fig. 8(b) uses 950 kHz and 1.05 MHz.",
+        "evidence_ids": [
+          "E02",
+          "E9",
+          "E10",
+          "E11",
+          "E12"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Current mirror gain — M3–M5 and M4–M6: 3 ratio",
+        "evidence_ids": [
+          "E01",
+          "E5",
+          "E6",
+          "E7",
+          "E8"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Source metadata — DOI: CSV blank. Paper gives a publisher item identifier rather than an explicit DOI.",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Gate length: Core PMOS / NMOS; 1.2 / 0.8; µm",
+        "evidence_ids": [
+          "E01",
+          "E5",
+          "E6",
+          "E7",
+          "E8"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Overdrive / input common mode: PMOS / input; 0.5 / 2; V",
+        "evidence_ids": [
+          "E01",
+          "E5",
+          "E6",
+          "E7",
+          "E8"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "E01",
+      "E02",
+      "E10",
+      "E11",
+      "E12",
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "E9"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. II",
+      "quote": "It uses two resistors and an operational transconductance amplifier (OTA) in unity-gain feedback, as shown in Fig. 2."
+    },
+    {
+      "id": "E5",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. III",
+      "quote": "A gain of three is used in the current mirrors M3–M5 and M4–M6."
+    },
+    {
+      "id": "E6",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. III",
+      "quote": "To allow sufficient headroom for these current sources, a common-mode input voltage of 2 V is used."
+    },
+    {
+      "id": "E7",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. III",
+      "quote": "To increase the impedance, all the pMOS transistor lengths are chosen as 1.2 µm and the nMOS transistor lengths as 0.8 µm."
+    },
+    {
+      "id": "E8",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. III",
+      "quote": "Also, VGS–Vt for all the pMOS transistors are chosen as 0.5 V so that the sizes and hence the parasitic capacitances are reduced."
+    },
+    {
+      "id": "E02",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "The output common-mode voltage is chosen as 2 V and the current through transistors MC12 and MC15 as one-third of the current through the current copiers M13 and M14 in Fig. 3."
+    },
+    {
+      "id": "E9",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "To reduce offsets due to random mismatch, a channel length of 1.2 µm is used for all the transistors in the common-mode feedback circuit [10]."
+    },
+    {
+      "id": "E10",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. V",
+      "quote": "The V–I converter has been fabricated in a 0.35-µm quad-metal double-poly CMOS process."
+    },
+    {
+      "id": "E11",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. V",
+      "quote": "Fig. 6 is a micrograph of the die, whose active area measures 0.4 mm²."
+    },
+    {
+      "id": "E12",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. V",
+      "quote": "The total power consumption is 52.8 mW from a 3.3-V supply, of which the transconductance core consumes 10.56 mW."
+    },
+    {
+      "id": "E03",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE I",
+      "quote": "SFDR (3.6Vpp diff. input) | 80dB @ fin = 1MHz"
+    },
+    {
+      "id": "E13",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE I",
+      "quote": "SFDR (3.6Vpp diff. input) | 79.5dB @ fin = 10MHz"
+    },
+    {
+      "id": "E14",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE I",
+      "quote": "SFDR (3.6Vpp diff. input) | 65dB @ fin = 20MHz"
+    },
+    {
+      "id": "E15",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE I",
+      "quote": "IM3 (1.8Vpp diff. inputs) | −79.4dBc @ fin = 1MHz"
+    },
+    {
+      "id": "E16",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II, This work",
+      "quote": "THD | −79dB, 1MHz, 3.6Vpp"
+    },
+    {
+      "id": "E17",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II, This work",
+      "quote": "THD | −77dB, 10MHz, 3.6Vpp"
+    },
+    {
+      "id": "E18",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "TABLE II, This work",
+      "quote": "THD | −61dB, 20MHz, 3.6Vpp"
+    },
+    {
+      "id": "E04",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The combination of resistors at the input and negative feedback around the operational transconductance amplifier (OTA) allows this transconductor to accommodate a differential input swing of 4 V with a 3.3-V supply."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "test conditions: temperature",
+      "reason": "not_stated",
+      "note": "No bench temperature or named process corner."
+    },
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "No bench temperature or named process corner."
+    },
+    {
+      "field": "design variables: input resistance",
+      "reason": "not_stated",
+      "note": "Input resistors and feedback ratio determine Gm; no fabricated scalar identified."
+    },
+    {
+      "field": "objectives: measured transconductance",
+      "reason": "not_stated",
+      "note": "Input resistors and feedback ratio determine Gm; no fabricated scalar identified."
+    },
+    {
+      "field": "objectives: linearity_at_stated_4V_swing",
+      "reason": "unsupported",
+      "note": "E04: 4 V is an author-stated differential input capability at 3.3-V supply. The numerical THD/SFDR results use 3.6 Vpp (E03, E13–E18); the same distortion criterion at 4 V is not established."
+    },
+    {
+      "field": "design variables: core gate-length part references",
+      "reason": "not_stated",
+      "note": "P- and nMOS lengths are stated by device class; do not invent transistor labels."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/987089.pdf",
+    "annotator": "AI-assisted reference extraction / 2026-11-25; First Pass completion and review checkboxes confirmed by user / 2026-11-29",
+    "verification": {
+      "Manual extraction completed": false,
+      "Values, units and classification checked": false,
+      "Evidence and missing information checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'linearity (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 0,
+          "page": 1,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "linearity (not in list)",
+          "printed_value": "maximize",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'mismatch sensitivity (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 1,
+          "page": 1,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "mismatch sensitivity (not in list)",
+          "printed_value": "minimize",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'CMOS' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 0,
+          "page": 2,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "process",
+          "printed_value": "CMOS"
+        }
+      }
+    ],
+    "features": [
+      "long_worksheet",
+      "no_metric_id",
+      "qualitative",
+      "single_design",
+      "text_value"
+    ],
+    "corrections": []
+  }
+}

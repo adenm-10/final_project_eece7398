@@ -1,0 +1,288 @@
+paper,label,gt_role,gt_variant,gt_id,gt_raw,gt_value,gt_unit,out_role,out_variant,out_id,out_raw,out_value,out_unit
+1233757,correct,objective,main,quiescent_current,38 µA,3.8e-05,A,objective,main,quiescent_current,38- µA,3.7999999999999995e-05,A
+1233757,correct,objective,main,dropout_voltage,200 mV,0.2,V,objective,main,dropout_voltage,200 mV@100 mA,0.2,V
+1233757,correct,objective,main,output_current,100 mA,0.1,A,objective,main,output_current,100 mA,0.1,A
+1233757,correct,objective,main,temperature_coefficient,38 ppm/°C,38.0,ppm/°C,objective,main,temperature_coefficient,38 ppm/°C,38.0,ppm/°C
+1233757,missed,objective,main,settling_time,~2.0 µs,2e-06,s,,,,,,
+1233757,correct,objective,main,settling_time,~1.6 µs,1.6e-06,s,objective,main,settling_time,~1.6 µs,1.6e-06,s
+1233757,correct,objective,main,psrr,-60 dB,-60.0,dB,objective,main,psrr,-60 dB@1 kHz,-60.0,dB
+1233757,correct,objective,main,psrr,-60 dB,-60.0,dB,objective,main,psrr,-60 dB@10 Hz,-60.0,dB
+1233757,correct,objective,main,psrr,-30 dB,-30.0,dB,objective,main,psrr,-30 dB@1 MHz,-30.0,dB
+1233757,correct,objective,main,psrr,-60 dB,-60.0,dB,objective,main,psrr,-60 dB@1 kHz,-60.0,dB
+1233757,correct,objective,main,psrr,-60 dB,-60.0,dB,objective,main,psrr,-60 dB@10 Hz,-60.0,dB
+1233757,correct,objective,main,psrr,-38 dB,-38.0,dB,objective,main,psrr,-38 dB@1 MHz,-38.0,dB
+1233757,correct,objective,main,output_noise,1.8 µV/√Hz,1.8e-06,V/√Hz,objective,main,output_noise,1.8 µV/sqrt Hz@100 Hz,1.8e-06,V/√Hz
+1233757,correct,objective,main,output_noise,0.38 µV/√Hz,3.8e-07,V/√Hz,objective,main,output_noise,0.38 µV/sqrt Hz@100 kHz,3.7999999999999996e-07,V/√Hz
+1233757,correct,objective,main,output_noise,1.8 µV/√Hz,1.8e-06,V/√Hz,objective,main,output_noise,1.8 µV/sqrt Hz@100 Hz,1.8e-06,V/√Hz
+1233757,correct,objective,main,output_noise,0.02 µV/√Hz,2e-08,V/√Hz,objective,main,output_noise,0.02 µV/sqrt Hz@100 kHz,2e-08,V/√Hz
+1233757,missed,objective,main,transient_response_time,≤ 0.5 µs,5e-07,s,,,,,,
+1233757,correct,objective,main,settling_time,≤ 2 µs,2e-06,s,objective,main,settling_time,~2.0 µs,2e-06,s
+1233757,correct,objective,main,transient_deviation,< 150 mV,0.15,V,objective,main,transient_deviation,less than 150-mV,0.15,V
+1233757,missed,objective,main,output_variation,~7 mV,0.007,V,,,,,,
+1233757,correct,constraint,main,process,CMOS,CMOS,,constraint,main,process,CMOS,CMOS,
+1233757,correct,constraint,main,feature_size,0.6 µm,6e-07,m,constraint,main,feature_size,0.6-µm,6e-07,m
+1233757,missed,design_variable,main,cf1,~5 pF,5e-12,F,,,,,,
+1233757,extra,,,,,,,objective,main,transconductance,about 5–10 mA/V,"{'min': 0.005, 'max': 0.01}",A/V
+1233757,extra,,,,,,,objective,main,supply_current,38 µA,3.7999999999999995e-05,A
+1233757,extra,,,,,,,objective,main,phase_margin,90 °,90.0,deg
+1261293,missed,objective,main,,1.25 Gb/s,1.25,Gb/s,,,,,,
+1261293,missed,objective,main,transimpedance_gain,58 dBΩ,58.0,dBΩ,,,,,,
+1261293,correct,objective,main,bandwidth_3db,950 MHz,950000000.0,Hz,objective,main,bandwidth_3db,950 MHz,950000000.0,Hz
+1261293,correct,objective,main,bandwidth_3db,860 MHz,860000000.0,Hz,objective,main,bandwidth_3db,860MHz,860000000.0,Hz
+1261293,correct,objective,main,bandwidth_3db,1.014 GHz,1014000000.0,Hz,objective,main,bandwidth_3db,1.014 GHz,1014000000.0,Hz
+1261293,correct,objective,main,input_noise,6.3 pA/√Hz,6.3e-12,A/√Hz,objective,main,input_noise,6.3pA/sqrtHz,6.2999999999999994e-12,A/√Hz
+1261293,missed,objective,main,,5 µA,5e-06,A,,,,,,
+1261293,correct,objective,main,input_impedance,50 Ω,50.0,Ω,objective,main,input_impedance,50 Ω,50.0,Ω
+1261293,missed,objective,main,input_impedance,≤100 Ω,100.0,Ω,,,,,,
+1261293,correct,objective,main,power,85 mW,0.085,W,objective,main,power,85mW,0.085,W
+1261293,correct,objective,main,transimpedance_gain,800 Ω,800.0,Ω,objective,main,transimpedance_gain,800Ω,800.0,Ω
+1261293,wrong_value,constraint,main,process,CMOS,CMOS,,constraint,main,process,digital CMOS,digital CMOS,
+1261293,correct,constraint,main,feature_size,0.6 µm,6e-07,m,constraint,main,feature_size,0.6μm,6e-07,m
+1261293,missed,design_variable,main,m1,60 µm,6e-05,m,,,,,,
+1261293,missed,design_variable,main,mb,120 µm,0.00012,m,,,,,,
+1261293,missed,design_variable,main,m2,40 µm,4e-05,m,,,,,,
+1362834,missed,objective,all,s11,< -10 dB,-10.0,dB,,,,,,
+1362834,correct,objective,all,,3.1–10.6 GHz,"{'min': 3100000000.0, 'max': 10600000000.0}",Hz,objective,all,bandwidth_3db,3.1–10.6 GHz,"{'min': 3100000000.0, 'max': 10600000000.0}",Hz
+1362834,correct,objective,STD,power_gain,9.3 dB,9.3,dB,objective,STD,power_gain,9.3,9.3,dB
+1362834,correct,objective,TW,power_gain,10.4 dB,10.4,dB,objective,TW,power_gain,10.4,10.4,dB
+1362834,correct,objective,STD,bandwidth_3db,2.3 to 9.2 GHz,"{'min': 2300000000.0, 'max': 9200000000.0}",Hz,objective,STD,bandwidth_3db,2.3–9.2 GHz,"{'min': 2300000000.0, 'max': 9200000000.0}",Hz
+1362834,missed,objective,TW,bandwidth_3db,2.4 to 9.5 GHz,"{'min': 2400000000.0, 'max': 9500000000.0}",Hz,,,,,,
+1362834,correct,objective,STD,s11,<-9.9 dB,-9.9,dB,objective,STD,s11,< −9.9,-9.9,dB
+1362834,correct,objective,TW,s11,<-9.4 dB,-9.4,dB,objective,TW,s11,< −9.4,-9.4,dB
+1362834,correct,objective,STD,noise_figure_min,4.0 dB,4.0,dB,objective,STD,noise_figure_min,4.0,4.0,dB
+1362834,correct,objective,TW,noise_figure_min,4.2 dB,4.2,dB,objective,TW,noise_figure_min,4.2,4.2,dB
+1362834,correct,objective,STD,noise_figure,5.2 dB,5.2,dB,objective,STD,noise_figure,5.2 dB,5.2,dB
+1362834,correct,objective,TW,noise_figure,5.3 dB,5.3,dB,objective,TW,noise_figure,5.3 dB,5.3,dB
+1362834,correct,objective,STD,iip3,-6.7 dBm,-6.7,dBm,objective,STD,iip3,-6.7*,-6.7,dBm
+1362834,correct,objective,TW,iip3,-8.8 dBm,-8.8,dBm,objective,TW,iip3,-8.8*,-8.8,dBm
+1362834,correct,objective,STD,p1db_in,-15 dBm,-15.0,dBm,objective,STD,p1db_in,-15*,-15.0,dBm
+1362834,correct,objective,TW,p1db_in,-18 dBm,-18.0,dBm,objective,TW,p1db_in,-18*,-18.0,dBm
+1362834,correct,objective,STD,iip3,>-8.2 dBm,-8.2,dBm,objective,STD,iip3,higher than − 8.2 dBm,-8.2,dBm
+1362834,correct,objective,TW,iip3,>-10.8 dBm,-10.8,dBm,objective,TW,iip3,−10.8 dBm,-10.8,dBm
+1362834,correct,objective,STD,iip2,>-3 dBm,-3.0,dBm,objective,STD,iip2,higher than − 3 dBm,-3.0,dBm
+1362834,correct,objective,TW,iip2,>-10 dBm,-10.0,dBm,objective,TW,iip2,−10 dBm,-10.0,dBm
+1362834,missed,objective,STD,reverse_isolation,<-43 dB,-43.0,dB,,,,,,
+1362834,missed,objective,TW,reverse_isolation,<-35 dB,-35.0,dB,,,,,,
+1362834,wrong_value,objective,all,group_delay,200 ps,2e-10,s,objective,all,group_delay,200 to 130 ps,"{'min': 2e-10, 'max': 1.3e-10}",s
+1362834,missed,objective,all,group_delay,130 ps,1.3e-10,s,,,,,,
+1362834,missed,objective,all,group_delay,120 ps,1.2e-10,s,,,,,,
+1362834,missed,objective,all,group_delay_variation,10 ps,1e-11,s,,,,,,
+1362834,correct,objective,STD,power,9 mW,0.009,W,objective,STD,power,9,0.009000000000000001,W
+1362834,correct,objective,TW,power,9 mW,0.009,W,objective,TW,power,9,0.009000000000000001,W
+1362834,missed,objective,STD,area,1.1 mm²,1.1e-06,m²,,,,,,
+1362834,correct,constraint,all,process,CMOS,CMOS,,constraint,all,process,CMOS,CMOS,
+1362834,correct,constraint,all,feature_size,0.18 µm,1.8e-07,m,constraint,all,feature_size,0.18 µm,1.8e-07,m
+1362834,missed,design_variable,all,m1,240/0.18 µm,"{'W': 0.00024, 'L': 1.8e-07}",m,,,,,,
+1362834,missed,design_variable,all,m2,60/0.18 µm,"{'W': 6e-05, 'L': 1.8e-07}",m,,,,,,
+1362834,correct,design_variable,all,lg,1.4 nH,1.4e-09,H,design_variable,all,lg,1.4 nH,1.4e-09,H
+1362834,correct,design_variable,all,ls,680 pH,6.8e-10,H,design_variable,all,ls,680 pH,6.8e-10,H
+1362834,correct,design_variable,all,cp,100 fF,1e-13,F,design_variable,all,cp,100 fF,1e-13,F
+1362834,correct,design_variable,all,ll,2.6 nH,2.6e-09,H,design_variable,all,ll,2.6 nH,2.6e-09,H
+1362834,missed,design_variable,all,rl,90 Ω,90.0,Ω,,,,,,
+1362834,missed,design_variable,all,m3,5 mA,0.005,A,,,,,,
+1362834,missed,design_variable,all,m3,60 µm,6e-05,m,,,,,,
+1362834,extra,,,,,,,objective,all,noise_figure,3 dB,3.0,dB
+1362834,extra,,,,,,,objective,all,supply_current,5 mA,0.005,A
+1362834,extra,,,,,,,objective,STD,noise_figure,4.0 dB,4.0,dB
+1362834,extra,,,,,,,objective,TW,noise_figure,4.2 dB,4.2,dB
+1362834,extra,,,,,,,design_variable,all,id,5 mA,0.005,A
+1408078,correct,objective,SMC,dc_gain,>100 dB,100.0,dB,objective,SMC,dc_gain,>100,100.0,dB
+1408078,correct,objective,SMFFC,dc_gain,>100 dB,100.0,dB,objective,SMFFC,dc_gain,>100,100.0,dB
+1408078,correct,objective,SMC,gbw,4.6 MHz,4600000.0,Hz,objective,SMC,gbw,4.6,4600000.0,Hz
+1408078,correct,objective,SMFFC,gbw,9 MHz,9000000.0,Hz,objective,SMFFC,gbw,9,9000000.0,Hz
+1408078,wrong_value,objective,SMC,phase_margin,58.1 deg,58.1,deg,objective,all,phase_margin,50°,50.0,deg
+1408078,wrong_value,objective,SMFFC,phase_margin,57.4 deg,57.4,deg,objective,SMC,phase_margin,58°,58.0,deg
+1408078,correct,objective,SMC,power,0.38 mW,0.00038,W,objective,SMC,power,0.38@2,0.00038,W
+1408078,correct,objective,SMFFC,power,0.41 mW,0.00041,W,objective,SMFFC,power,0.41@2,0.00041,W
+1408078,correct,objective,SMC,slew_rate,3.28 V/µs,3280000.0,V/s,objective,SMC,slew_rate,3.28,3280000.0,V/s
+1408078,correct,objective,SMFFC,slew_rate,4.8 V/µs,4800000.0,V/s,objective,SMFFC,slew_rate,4.8,4800000.0,V/s
+1408078,correct,objective,SMC,slew_rate,1.31 V/µs,1310000.0,V/s,objective,SMC,slew_rate,1.31,1310000.0,V/s
+1408078,correct,objective,SMFFC,slew_rate,2 V/µs,2000000.0,V/s,objective,SMFFC,slew_rate,2,2000000.0,V/s
+1408078,correct,objective,SMC,settling_time,0.53 µs,5.3e-07,s,objective,SMC,settling_time,0.53,5.3e-07,s
+1408078,correct,objective,SMFFC,settling_time,0.58 µs,5.8e-07,s,objective,SMFFC,settling_time,0.58,5.8e-07,s
+1408078,correct,objective,SMC,settling_time,0.4 µs,4e-07,s,objective,SMC,settling_time,0.4,4e-07,s
+1408078,correct,objective,SMFFC,settling_time,0.43 µs,4.3e-07,s,objective,SMFFC,settling_time,0.43,4.2999999999999996e-07,s
+1408078,correct,objective,SMC,area,0.020 mm²,2e-08,m²,objective,SMC,area,0.020,2e-08,m²
+1408078,correct,objective,SMFFC,area,0.015 mm²,1.5e-08,m²,objective,SMFFC,area,0.015,1.5e-08,m²
+1408078,missed,objective,SMC,hd3,60.9 dB,60.9,dB,,,,,,
+1408078,missed,objective,SMFFC,hd3,65.17 dB,65.17,dB,,,,,,
+1408078,correct,constraint,all,process,CMOS,CMOS,,constraint,all,process,CMOS,CMOS,
+1408078,correct,constraint,all,feature_size,0.5 µm,5e-07,m,constraint,all,feature_size,0.5μm,5e-07,m
+1408078,wrong_value,design_variable,all,mb1,5.55/1.05 µm,"{'W': 5.55e-06, 'L': 1.05e-06}",m,design_variable,all,mb1,2*(5.55/1.05),"{'W': 1.11e-05, 'L': 1.05e-06}",m
+1408078,wrong_value,design_variable,all,mb2,5.55/1.05 µm,"{'W': 5.55e-06, 'L': 1.05e-06}",m,design_variable,all,mb2,8*(5.55/1.05),"{'W': 4.44e-05, 'L': 1.05e-06}",m
+1408078,missed,design_variable,all,m1,6.15/0.6 µm,"{'W': 6.15e-06, 'L': 6e-07}",m,,,,,,
+1408078,missed,design_variable,all,m2,6.15/0.6 µm,"{'W': 6.15e-06, 'L': 6e-07}",m,,,,,,
+1408078,missed,design_variable,all,m3,10.05/1.05 µm,"{'W': 1.005e-05, 'L': 1.05e-06}",m,,,,,,
+1408078,missed,design_variable,all,m4,10.05/1.05 µm,"{'W': 1.005e-05, 'L': 1.05e-06}",m,,,,,,
+1408078,missed,design_variable,all,m5,10.05/1.05 µm,"{'W': 1.005e-05, 'L': 1.05e-06}",m,,,,,,
+1408078,missed,design_variable,all,m6,10.05/1.05 µm,"{'W': 1.005e-05, 'L': 1.05e-06}",m,,,,,,
+1408078,missed,design_variable,all,m7,6.15/1.95 µm,"{'W': 6.15e-06, 'L': 1.95e-06}",m,,,,,,
+1408078,missed,design_variable,all,m8,6.15/1.95 µm,"{'W': 6.15e-06, 'L': 1.95e-06}",m,,,,,,
+1408078,wrong_value,design_variable,all,m9,6.3/0.6 µm,"{'W': 6.3e-06, 'L': 6e-07}",m,design_variable,all,m9,6*(6.3/0.6),"{'W': 3.78e-05, 'L': 6e-07}",m
+1408078,missed,design_variable,all,m10,9/0.75 µm,"{'W': 9e-06, 'L': 7.5e-07}",m,,,,,,
+1408078,missed,design_variable,all,m11,9/0.75 µm,"{'W': 9e-06, 'L': 7.5e-07}",m,,,,,,
+1408078,wrong_value,design_variable,all,m12,5.55/0.6 µm,"{'W': 5.55e-06, 'L': 6e-07}",m,design_variable,all,m12,6*(5.55/0.6),"{'W': 3.33e-05, 'L': 6e-07}",m
+1408078,wrong_value,design_variable,all,m13,9.3/0.6 µm,"{'W': 9.3e-06, 'L': 6e-07}",m,design_variable,all,m13,2*(9.3/0.6),"{'W': 1.86e-05, 'L': 6e-07}",m
+1408078,wrong_value,design_variable,all,m14,10.05/0.6 µm,"{'W': 1.005e-05, 'L': 6e-07}",m,design_variable,all,m14,10*(10.05/0.6),"{'W': 0.0001005, 'L': 6e-07}",m
+1408078,missed,design_variable,SMFFC,mf1,5.55/0.75 µm,"{'W': 5.55e-06, 'L': 7.5e-07}",m,,,,,,
+1408078,missed,design_variable,SMFFC,mf2,5.55/0.75 µm,"{'W': 5.55e-06, 'L': 7.5e-07}",m,,,,,,
+1408078,wrong_value,design_variable,SMFFC,mb3,5.55/1.05 µm,"{'W': 5.55e-06, 'L': 1.05e-06}",m,design_variable,SMFFC,mb3,6*(5.55/1.05),"{'W': 3.33e-05, 'L': 1.05e-06}",m
+1408078,correct,design_variable,SMC,cm,7 pF,7e-12,F,design_variable,SMC,cm,Cm=7 (one),7e-12,F
+1408078,correct,design_variable,SMFFC,cm,4 pF,4e-12,F,design_variable,SMFFC,cm,Cm=4 (one),4e-12,F
+1408078,extra,,,,,,,objective,all,power,less than 0.42 mW,0.00042,W
+1408078,extra,,,,,,,objective,all,gain,100-dB,100.0,dB
+1408078,extra,,,,,,,objective,SMFFC,phase_margin,57°,57.0,deg
+1408078,extra,,,,,,,design_variable,all,"m1,2",8*(6.15/0.6),"{'W': 4.92e-05, 'L': 6e-07}",m
+1408078,extra,,,,,,,design_variable,all,"m3,4",6*(10.05/1.05),"{'W': 6.03e-05, 'L': 1.05e-06}",m
+1408078,extra,,,,,,,design_variable,all,"m5,6",2*(10.05/1.05),"{'W': 2.01e-05, 'L': 1.05e-06}",m
+1408078,extra,,,,,,,design_variable,all,"m7,8",6*(6.15/1.95),"{'W': 3.69e-05, 'L': 1.95e-06}",m
+1408078,extra,,,,,,,design_variable,all,"m10,11",2*(9/0.75),"{'W': 1.8e-05, 'L': 7.5e-07}",m
+1408078,extra,,,,,,,design_variable,SMFFC,"mf1,2",6*(5.55/0.75),"{'W': 3.33e-05, 'L': 7.5e-07}",m
+1424228,correct,objective,main,resolution,12 bit,12.0,bit,objective,main,resolution,12 bits,12.0,bit
+1424228,correct,objective,main,sample_rate,5 MS/s,5000000.0,S/s,objective,main,sample_rate,5MSPS,5000000.0,S/s
+1424228,correct,objective,main,sfdr,48 dB,48.0,dB,objective,main,sfdr,48dB/47dB/44dB (before cal.),48.0,dB
+1424228,correct,objective,main,sfdr,77 dB,77.0,dB,objective,main,sfdr,77dB/50dB/50dB (after cal.),77.0,dB
+1424228,correct,objective,main,snr,47 dB,47.0,dB,objective,main,snr,48dB/47dB/44dB (before cal.),47.0,dB
+1424228,correct,objective,main,snr,50 dB,50.0,dB,objective,main,snr,77dB/50dB/50dB (after cal.),50.0,dB
+1424228,correct,objective,main,sndr,44 dB,44.0,dB,objective,main,sndr,48dB/47dB/44dB (before cal.),44.0,dB
+1424228,correct,objective,main,sndr,50 dB,50.0,dB,objective,main,sndr,77dB/50dB/50dB (after cal.),50.0,dB
+1424228,correct,objective,main,dnl,1.1 LSB,1.1,LSB,objective,main,dnl,1.1LSB/19LSB (before cal.),1.1,LSB
+1424228,correct,objective,main,dnl,0.6 LSB,0.6,LSB,objective,main,dnl,0.6LSB/1.4LSB (after cal.),0.6,LSB
+1424228,correct,objective,main,inl,19 LSB,19.0,LSB,objective,main,inl,1.1LSB/19LSB (before cal.),19.0,LSB
+1424228,correct,objective,main,inl,1.4 LSB,1.4,LSB,objective,main,inl,0.6LSB/1.4LSB (after cal.),1.4,LSB
+1424228,correct,objective,main,power,12 mW,0.012,W,objective,main,power,12mW,0.012,W
+1424228,correct,objective,main,,58 dB,58.0,dB,objective,main,snr,58 dB,58.0,dB
+1424228,correct,objective,main,area,1.4 mm²,1.4e-06,m²,objective,main,area,1.4 mm2,1.4e-06,m²
+1424228,correct,constraint,main,process,CMOS,CMOS,,constraint,main,process,CMOS,CMOS,
+1424228,correct,constraint,main,feature_size,0.18 µm,1.8e-07,m,constraint,main,feature_size,0.18µm,1.8e-07,m
+1424228,missed,design_variable,main,c1,0.2 pF,2e-13,F,,,,,,
+1424228,missed,design_variable,main,c2,0.2 pF,2e-13,F,,,,,,
+1424228,missed,design_variable,main,c3,0.1 pF,1e-13,F,,,,,,
+1424228,missed,design_variable,main,c4,0.1 pF,1e-13,F,,,,,,
+1424228,missed,design_variable,main,c5,0.05 pF,5e-14,F,,,,,,
+1424228,missed,design_variable,main,c6,0.05 pF,5e-14,F,,,,,,
+1424228,missed,design_variable,main,c7,0.1 pF,1e-13,F,,,,,,
+1424228,missed,design_variable,main,c8,0.1 pF,1e-13,F,,,,,,
+1424228,extra,,,,,,,objective,main,supply_current,about 100 µA,9.999999999999999e-05,A
+1501990,missed,objective,main,input_impedance,50 Ω,50.0,Ω,,,,,,
+1501990,missed,objective,main,,50 Ω,50.0,Ω,,,,,,
+1501990,correct,objective,main,output_power,+14.5 dBm,14.5,dBm,objective,main,output_power,+14.5-dBm,14.5,dBm
+1501990,correct,objective,main,p1db_out,11 dBm,11.0,dBm,objective,main,p1db_out,11 dBm,11.0,dBm
+1501990,correct,objective,main,drain_efficiency,11 %,11.0,%,objective,main,drain_efficiency,11%,11.0,%
+1501990,missed,objective,main,stability_factor,>30,30.0,,,,,,,
+1501990,correct,objective,main,pae,6.5 %,6.5,%,objective,main,pae,6.5%,6.5,%
+1501990,correct,objective,main,power_gain,7 dB,7.0,dB,objective,main,power_gain,7dB,7.0,dB
+1501990,correct,objective,main,bandwidth_3db,3.1 GHz,3100000000.0,Hz,objective,main,bandwidth_3db,3.1GHz,3100000000.0,Hz
+1501990,correct,objective,main,oip3,14 dBm,14.0,dBm,objective,main,oip3,14dBm,14.0,dBm
+1501990,correct,objective,main,s11,-6.9 dB,-6.9,dB,objective,main,s11,-6.9dB,-6.9,dB
+1501990,correct,objective,main,s22,-16 dB,-16.0,dB,objective,main,s22,-16dB,-16.0,dB
+1501990,correct,objective,main,supply_current,100 mA,0.1,A,objective,main,supply_current,100mA,0.1,A
+1501990,correct,objective,main,reverse_isolation,-40 dB,-40.0,dB,objective,main,reverse_isolation,-40dB,-40.0,dB
+1501990,missed,objective,main,reverse_isolation,<-38 dB,-38.0,dB,,,,,,
+1501990,correct,objective,main,area,1.26 mm²,1.26e-06,m²,objective,main,area,1.26 mm2,1.26e-06,m²
+1501990,correct,constraint,main,process,CMOS,CMOS,,constraint,main,process,CMOS,CMOS,
+1501990,correct,constraint,main,feature_size,0.18 µm,1.8e-07,m,constraint,main,feature_size,0.18-µm,1.8e-07,m
+1501990,missed,design_variable,main,m1,2/0.18 µm,"{'W': 2e-06, 'L': 1.8e-07}",m,,,,,,
+1501990,missed,design_variable,main,m2,2/0.18 µm,"{'W': 2e-06, 'L': 1.8e-07}",m,,,,,,
+1501990,missed,design_variable,main,m3,2/0.18 µm,"{'W': 2e-06, 'L': 1.8e-07}",m,,,,,,
+1501990,missed,design_variable,main,m4,2/0.18 µm,"{'W': 2e-06, 'L': 1.8e-07}",m,,,,,,
+1501990,missed,design_variable,main,rg1,330 Ω,330.0,Ω,,,,,,
+1501990,missed,design_variable,main,rg2,110 Ω,110.0,Ω,,,,,,
+1501990,missed,design_variable,main,cg1,0.3 pF,3e-13,F,,,,,,
+1501990,missed,design_variable,main,cg2,0.1 pF,1e-13,F,,,,,,
+1501990,missed,design_variable,main,cg3,0.22 pF,2.2e-13,F,,,,,,
+1501990,missed,design_variable,main,cg4,0.11 pF,1.1e-13,F,,,,,,
+1501990,missed,design_variable,main,r1,2.7 Ω,2.7,Ω,,,,,,
+1501990,missed,design_variable,main,r2,1 kΩ,1000.0,Ω,,,,,,
+1501990,missed,design_variable,main,c1,2 pF,2e-12,F,,,,,,
+1501990,extra,,,,,,,objective,main,bandwidth_3db,24–24.25 GHz,"{'min': 24000000000.0, 'max': 24250000000.0}",Hz
+1501990,extra,,,,,,,objective,main,power_gain,−16 dB,-16.0,dB
+1506898,wrong_value,objective,main,tuning_range,~5.13 to 5.68 GHz,"{'min': 5130000000.0, 'max': 5680000000.0}",Hz,objective,main,tuning_range,550,550000000.0,Hz
+1506898,missed,objective,main,supply_pushing,34 MHz,34000000.0,Hz,,,,,,
+1506898,missed,objective,main,output_variation,5 %,5.0,%,,,,,,
+1506898,correct,objective,main,phase_noise,-97 dBc/Hz,-97.0,dBc/Hz,objective,main,phase_noise,-97,-97.0,dBc/Hz
+1506898,correct,objective,main,phase_noise,-117 dBc/Hz,-117.0,dBc/Hz,objective,main,phase_noise,-117,-117.0,dBc/Hz
+1506898,correct,objective,main,power,13.5 mW,0.0135,W,objective,main,power,13.5,0.0135,W
+1506898,correct,objective,main,supply_current,5 mA,0.005,A,objective,main,supply_current,5-mA,0.005,A
+1506898,correct,objective,main,oscillation_frequency,5.4 GHz,5400000000.0,Hz,objective,main,oscillation_frequency,5.4,5400000000.0,Hz
+1506898,wrong_value,constraint,main,process,SiGe BiCMOS,SiGe BiCMOS,,constraint,main,process,BiCMOS SiGe,BiCMOS SiGe,
+1506898,correct,constraint,main,feature_size,0.35 µm,3.5e-07,m,constraint,main,feature_size,0.35-µm,3.5e-07,m
+1506898,extra,,,,,,,objective,main,oscillation_frequency,34 MHz,34000000.0,Hz
+1506898,extra,,,,,,,objective,main,offset,0.5 V,0.5,V
+974548,missed,objective,main,reference_voltage,1.1219 V,1.1219,V,,,,,,
+974548,missed,objective,main,output_variation,8.8 mV,0.0088,V,,,,,,
+974548,correct,objective,main,output_variation,9.4 mV,0.0094,V,objective,main,output_variation,9.4 mV,0.0094,V
+974548,missed,objective,main,output_variation,11.4 mV,0.0114,V,,,,,,
+974548,correct,objective,main,psrr,-45.1 dB,-45.1,dB,objective,main,psrr,-45.1 dB,-45.1,dB
+974548,correct,objective,main,output_noise,115 nV/√Hz,1.15e-07,V/√Hz,objective,main,output_noise,115 nV/√Hz,1.1500000000000001e-07,V/√Hz
+974548,correct,objective,main,power,1.4 mW,0.0014,W,objective,main,power,1.4 mW,0.0014,W
+974548,correct,objective,main,area,0.4 mm²,4e-07,m²,objective,main,area,0.4 mm²,4e-07,m²
+974548,correct,constraint,main,process,CMOS,CMOS,,constraint,main,process,CMOS,CMOS,
+974548,correct,constraint,main,feature_size,0.5 µm,5e-07,m,constraint,main,feature_size,0.5-µm,5e-07,m
+974548,correct,design_variable,main,m1,80/15 µm,"{'W': 8e-05, 'L': 1.5e-05}",m,design_variable,main,m1,80 | 15,"{'W': 8e-05, 'L': 1.5e-05}",m
+974548,correct,design_variable,main,m2,20/15 µm,"{'W': 2e-05, 'L': 1.5e-05}",m,design_variable,main,m2,20 | 15,"{'W': 2e-05, 'L': 1.5e-05}",m
+974548,correct,design_variable,main,m5,150/4 µm,"{'W': 0.00015, 'L': 4e-06}",m,design_variable,main,m5,150 | 4,"{'W': 0.00015, 'L': 4e-06}",m
+974548,correct,design_variable,main,m7,25/4 µm,"{'W': 2.5e-05, 'L': 4e-06}",m,design_variable,main,m7,25 | 4,"{'W': 2.5e-05, 'L': 4e-06}",m
+974548,correct,design_variable,main,m22,120/15 µm,"{'W': 0.00012, 'L': 1.5e-05}",m,design_variable,main,m22,120 | 15,"{'W': 0.00012, 'L': 1.5e-05}",m
+974548,correct,design_variable,main,m23,20/15 µm,"{'W': 2e-05, 'L': 1.5e-05}",m,design_variable,main,m23,20 | 15,"{'W': 2e-05, 'L': 1.5e-05}",m
+974548,correct,design_variable,main,m24,3.3/15 µm,"{'W': 3.3e-06, 'L': 1.5e-05}",m,design_variable,main,m24,3.3 | 15,"{'W': 3.3e-06, 'L': 1.5e-05}",m
+974548,correct,design_variable,main,m26,20/15 µm,"{'W': 2e-05, 'L': 1.5e-05}",m,design_variable,main,m26,20 | 15,"{'W': 2e-05, 'L': 1.5e-05}",m
+974548,correct,design_variable,main,m27,200/15 µm,"{'W': 0.0002, 'L': 1.5e-05}",m,design_variable,main,m27,200 | 15,"{'W': 0.0002, 'L': 1.5e-05}",m
+974548,correct,design_variable,main,m71,175/4 µm,"{'W': 0.000175, 'L': 4e-06}",m,design_variable,main,m71,175 | 4,"{'W': 0.000175, 'L': 4e-06}",m
+974548,correct,design_variable,main,m72,75/4 µm,"{'W': 7.5e-05, 'L': 4e-06}",m,design_variable,main,m72,75 | 4,"{'W': 7.5e-05, 'L': 4e-06}",m
+974548,correct,design_variable,main,m81,1.2/4 µm,"{'W': 1.2e-06, 'L': 4e-06}",m,design_variable,main,m81,1.2 | 4,"{'W': 1.2e-06, 'L': 4e-06}",m
+974548,correct,design_variable,main,m82,25/4 µm,"{'W': 2.5e-05, 'L': 4e-06}",m,design_variable,main,m82,25 | 4,"{'W': 2.5e-05, 'L': 4e-06}",m
+974548,correct,design_variable,main,m83,20/4 µm,"{'W': 2e-05, 'L': 4e-06}",m,design_variable,main,m83,20 | 4,"{'W': 2e-05, 'L': 4e-06}",m
+974548,correct,design_variable,main,m84,20/4 µm,"{'W': 2e-05, 'L': 4e-06}",m,design_variable,main,m84,20 | 4,"{'W': 2e-05, 'L': 4e-06}",m
+974548,correct,design_variable,main,m85,25/4 µm,"{'W': 2.5e-05, 'L': 4e-06}",m,design_variable,main,m85,25 | 4,"{'W': 2.5e-05, 'L': 4e-06}",m
+974548,correct,design_variable,main,md1,4800/10 µm,"{'W': 0.0048, 'L': 1e-05}",m,design_variable,main,md1,4800 | 10,"{'W': 0.0048, 'L': 1e-05}",m
+974548,correct,design_variable,main,md2,600/10 µm,"{'W': 0.0006, 'L': 1e-05}",m,design_variable,main,md2,600 | 10,"{'W': 0.0006, 'L': 1e-05}",m
+974548,correct,design_variable,main,m3a,80/15 µm,"{'W': 8e-05, 'L': 1.5e-05}",m,design_variable,main,m3a,80 | 15,"{'W': 8e-05, 'L': 1.5e-05}",m
+974548,correct,design_variable,main,m3b,40/15 µm,"{'W': 4e-05, 'L': 1.5e-05}",m,design_variable,main,m3b,40 | 15,"{'W': 4e-05, 'L': 1.5e-05}",m
+974548,correct,design_variable,main,m3c,20/15 µm,"{'W': 2e-05, 'L': 1.5e-05}",m,design_variable,main,m3c,20 | 15,"{'W': 2e-05, 'L': 1.5e-05}",m
+974548,correct,design_variable,main,m3d,10/15 µm,"{'W': 1e-05, 'L': 1.5e-05}",m,design_variable,main,m3d,10 | 15,"{'W': 1e-05, 'L': 1.5e-05}",m
+974548,correct,design_variable,main,m3e,5/15 µm,"{'W': 5e-06, 'L': 1.5e-05}",m,design_variable,main,m3e,5 | 15,"{'W': 5e-06, 'L': 1.5e-05}",m
+974548,correct,design_variable,main,m4a,320/15 µm,"{'W': 0.00032, 'L': 1.5e-05}",m,design_variable,main,m4a,320 | 15,"{'W': 0.00032, 'L': 1.5e-05}",m
+974548,correct,design_variable,main,m4b,160/15 µm,"{'W': 0.00016, 'L': 1.5e-05}",m,design_variable,main,m4b,160 | 15,"{'W': 0.00016, 'L': 1.5e-05}",m
+974548,correct,design_variable,main,m4c,80/15 µm,"{'W': 8e-05, 'L': 1.5e-05}",m,design_variable,main,m4c,80 | 15,"{'W': 8e-05, 'L': 1.5e-05}",m
+974548,correct,design_variable,main,m4d,40/15 µm,"{'W': 4e-05, 'L': 1.5e-05}",m,design_variable,main,m4d,40 | 15,"{'W': 4e-05, 'L': 1.5e-05}",m
+974548,correct,design_variable,main,m4e,20/15 µm,"{'W': 2e-05, 'L': 1.5e-05}",m,design_variable,main,m4e,20 | 15,"{'W': 2e-05, 'L': 1.5e-05}",m
+974548,correct,design_variable,main,m4f,10/15 µm,"{'W': 1e-05, 'L': 1.5e-05}",m,design_variable,main,m4f,10 | 15,"{'W': 1e-05, 'L': 1.5e-05}",m
+974548,missed,design_variable,main,m4g,5/15 µm,"{'W': 5e-06, 'L': 1.5e-05}",m,,,,,,
+974548,extra,,,,,,,design_variable,main,m49,5 | 15,"{'W': 5e-06, 'L': 1.5e-05}",m
+987079,missed,objective,main,output_swing,0.01 to 0.89 V,"{'min': 0.01, 'max': 0.89}",V,,,,,,
+987079,correct,objective,main,supply_current,0.36 to 0.50 µA,"{'min': 3.6e-07, 'max': 5e-07}",A,objective,main,supply_current,0.36μA min./0.50μA max.,"{'min': 3.6e-07, 'max': 5e-07}",A
+987079,correct,objective,main,offset,< 2.6 mV,0.0026,V,objective,main,offset,< 2.6mV,0.0026000000000000003,V
+987079,correct,objective,main,output_current,32 to 105 µA,"{'min': 3.2e-05, 'max': 0.000105}",A,objective,main,output_current,32μA min./105μA max.,"{'min': 3.2e-05, 'max': 0.00010499999999999999}",A
+987079,correct,objective,main,output_current,31 to 88 µA,"{'min': 3.1e-05, 'max': 8.8e-05}",A,objective,main,output_current,31μA min./88μA max.,"{'min': 3.1e-05, 'max': 8.8e-05}",A
+987079,correct,objective,main,dc_gain,70 to 79 dB,"{'min': 70.0, 'max': 79.0}",dB,objective,main,dc_gain,70dB min./79dB max.,"{'min': 70.0, 'max': 79.0}",dB
+987079,correct,objective,main,cmrr,26 to 59 dB,"{'min': 26.0, 'max': 59.0}",dB,objective,main,cmrr,26dB min./59dB max.,"{'min': 26.0, 'max': 59.0}",dB
+987079,correct,objective,main,gbw,5.6 kHz,5600.0,Hz,objective,main,gbw,5.6kHz,5600.0,Hz
+987079,correct,objective,main,phase_margin,62 deg,62.0,deg,objective,main,phase_margin,62 degrees,62.0,deg
+987079,missed,constraint,main,process,CMOS,CMOS,,,,,,,
+987079,missed,constraint,main,feature_size,2.5 µm,2.5e-06,m,,,,,,
+987079,missed,design_variable,main,cc,5.2 pF,5.2e-12,F,,,,,,
+987079,missed,design_variable,main,cm,0.5 pF,5e-13,F,,,,,,
+987079,extra,,,,,,,objective,main,gbw,approximately 10 kHz,10000.0,Hz
+987079,extra,,,,,,,objective,main,cmrr,over 50-dB,50.0,dB
+987079,extra,,,,,,,objective,main,quiescent_current,less than 500 nA,5.000000000000001e-07,A
+987079,extra,,,,,,,objective,main,dc_gain,70 dB,70.0,dB
+ieee_10398190,wrong_value,objective,main,bandwidth_3db,52.5 to 73.5 GHz,"{'min': 52500000000.0, 'max': 73500000000.0}",Hz,objective,main,bandwidth_3db,22.1 GHz,22100000000.0,Hz
+ieee_10398190,correct,objective,main,bandwidth_3db,51.6 to 73.7 GHz,"{'min': 51600000000.0, 'max': 73700000000.0}",Hz,objective,main,bandwidth_3db,51.6 to 73.7 GHz,"{'min': 51600000000.0, 'max': 73700000000.0}",Hz
+ieee_10398190,correct,objective,main,power_gain,22.4 dB,22.4,dB,objective,main,power_gain,22.4,22.4,dB
+ieee_10398190,correct,objective,main,noise_figure,3.78 to 6 dB,"{'min': 3.78, 'max': 6.0}",dB,objective,main,noise_figure,3.78-6,"{'min': 3.78, 'max': 6.0}",dB
+ieee_10398190,correct,objective,main,p1db_in,-14.2 to -10 dBm,"{'min': -14.2, 'max': -10.0}",dBm,objective,main,p1db_in,-14.2~-10,"{'min': -14.2, 'max': -10.0}",dBm
+ieee_10398190,correct,objective,main,power,34 mW,0.034,W,objective,main,power,34 mW,0.034,W
+ieee_10398190,missed,objective,main,power,26 mW,0.026,W,,,,,,
+ieee_10398190,correct,objective,main,area,0.12 mm²,1.2e-07,m²,objective,main,area,0.12,1.2e-07,m²
+ieee_10398190,correct,constraint,main,process,CMOS,CMOS,,constraint,main,process,CMOS,CMOS,
+ieee_10398190,correct,constraint,main,feature_size,40 nm,4e-08,m,constraint,main,feature_size,40nm,4e-08,m
+ieee_10398190,missed,design_variable,main,m1,40 µm,4e-05,m,,,,,,
+ieee_10398190,missed,design_variable,main,m1,40 nm,4e-08,m,,,,,,
+ieee_10398190,extra,,,,,,,objective,main,noise_figure,3.78,3.78,dB
+ieee_10398190,extra,,,,,,,objective,main,p1db_in,−12 dBm,-12.0,dBm
+ieee_10398190,extra,,,,,,,objective,main,bandwidth_3db,22.1 GHz,22100000000.0,Hz
+ieee_10398190,extra,,,,,,,objective,main,s11,< −10 dB,-10.0,dB
+ieee_10398190,extra,,,,,,,objective,main,noise_figure,less than 6 dB,6.0,dB
+ieee_10398190,extra,,,,,,,objective,main,p1db_in,-14.2,-14.2,dBm
+ieee_10398190,extra,,,,,,,design_variable,main,lg,150 pH,1.5e-10,H

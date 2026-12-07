@@ -1,0 +1,424 @@
+{
+  "source": {
+    "paper_id": "1015682",
+    "title": "A 7-GHz 1.8-dB NF CMOS Low-Noise Amplifier",
+    "doi": null,
+    "year": 2002
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "lna",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 2",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "NFmin",
+      "metric_id": "noise_figure_min",
+      "operator": "=",
+      "value": 1.8,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "1.8",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e4",
+        "e5",
+        "e6"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Current Consumption",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 0.006900000000000001,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "6.9",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e9",
+        "e10"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": "=",
+      "value": 8.4,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "+8.4",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e11",
+        "e12",
+        "e13"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "NF50",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 3.3,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "3.3",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e14",
+        "e15",
+        "e16"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "gain",
+      "metric_id": "power_gain",
+      "operator": "=",
+      "value": 4.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "4 dB",
+      "conditions": "7 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e16"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Gain",
+      "metric_id": "power_gain",
+      "operator": "=",
+      "value": 6.2,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "6.2",
+      "conditions": "|S21]",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e17"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Gain",
+      "metric_id": "power_gain",
+      "operator": "=",
+      "value": 8.9,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "8.9",
+      "conditions": "Associated; Ga",
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e5",
+        "e15",
+        "e18",
+        "e19"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 2.5e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.25-µm",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "technology",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "vdd",
+      "operator": "=",
+      "value": 2.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "2.0",
+      "status": "stated",
+      "evidence_ids": [
+        "e7",
+        "e8",
+        "e9"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "measured",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "A 7-GHz low-noise amplifier (LNA) was designed and fabricated using 0.25-µ m CMOS technology."
+    },
+    {
+      "id": "e2",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. III",
+      "quote": "The LNA with a dual-gate MOSFET was fabricated using 0.25-µ m CMOS technology."
+    },
+    {
+      "id": "e3",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. V",
+      "quote": "The circuit design and measured results of the 7-GHz LNA using 0.25-µ m CMOS technology were presented."
+    },
+    {
+      "id": "e4",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "NFmin[dB] | 1.8"
+    },
+    {
+      "id": "e5",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "An associated gain of 8.9 dB, a minimum noise figure of 1.8 dB, and an input-referred third-order intercept point of +8.4 dBm were obtained at 7 GHz."
+    },
+    {
+      "id": "e6",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "NFmin of 1.8 dB and Ga of 8.9 dB are obtained at 7 GHz."
+    },
+    {
+      "id": "e7",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "Supply Voltage[V] | 2.0"
+    },
+    {
+      "id": "e8",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The LNA consumes 6.9 mA from a 2.0-V supply voltage."
+    },
+    {
+      "id": "e9",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "The power supply voltage is 2 V and the current consumption of the LNA is 6.9 mA."
+    },
+    {
+      "id": "e10",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "Current Consumption[mA] | 6.9"
+    },
+    {
+      "id": "e11",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "IIP3[dBm] | +8.4"
+    },
+    {
+      "id": "e12",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "A very high input-referred third-order intercept point (IIP3) of +8.4 dBm is obtained without the input matching circuit."
+    },
+    {
+      "id": "e13",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "In this case, the IIP3 is expected to be + 5.7 dBm, and the LNA still attains high-linearity characteristic."
+    },
+    {
+      "id": "e14",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "NF50[dB] | 3.3"
+    },
+    {
+      "id": "e15",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "These results indicate that 4-dB gain loss and 0.8-dB NF degradation occurs in the case of using the conventional pads."
+    },
+    {
+      "id": "e16",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. V",
+      "quote": "The results of the comparison indicate that the shielded pads improve the noise figure by 0.8 dB and gain by 4 dB at 7 GHz."
+    },
+    {
+      "id": "e17",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "Gain(|S21])[dB] | 6.2"
+    },
+    {
+      "id": "e18",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "Associated Gain(Ga)[dB] | 8.9"
+    },
+    {
+      "id": "e19",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "A 2.7 dB gain enhancement is achieved by adopting the input matching circuit which realizes NFmin at 7 GHz."
+    },
+    {
+      "id": "e0",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 2 caption",
+      "quote": "Fig. 2."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.power",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.s11",
+      "reason": "only_in_plot",
+      "note": "shown only in a result plot"
+    },
+    {
+      "field": "objectives.bandwidth_3db",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

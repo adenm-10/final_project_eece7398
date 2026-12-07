@@ -1,0 +1,1043 @@
+{
+  "source": {
+    "paper_id": "1435603",
+    "title": "A Low-Voltage Folded-Switching Mixer in 0.18-µm CMOS",
+    "doi": "10.1109/JSSC.2005.848034",
+    "year": 2005
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": "One mixer fabricated and tested at 1.8 V and 1 V. Table I rows 6 and 7 describe these supply settings.",
+      "circuit_type": "mixer",
+      "function": "Low-voltage RF frequency conversion.",
+      "topology_ref": {
+        "value": "Fig. 3: AC-coupled complementary transconductor, independently biased NMOS/PMOS inputs, folded double-balanced switching stage and resistive load.",
+        "structures": null,
+        "figure": "Fig. 3",
+        "evidence_ids": [
+          "E01",
+          "E18",
+          "E19",
+          "E20"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "supply variation tolerance (not in list)",
+      "metric_id": null,
+      "operator": ">=",
+      "value": 10.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "%",
+      "raw": "≥ 10 %",
+      "conditions": "source metric: Supply variation tolerance",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "supply variation tolerance (not in list)",
+        "printed_value": "≥ 10",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'supply variation tolerance (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "noise figure",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 12.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "12 dB",
+      "conditions": "1.8 / 1 V; VDD = 1.8 V; source metric: Simulated SSB NF",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "noise figure",
+        "printed_value": "12",
+        "metric_match": "noise figure"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "noise figure",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 13.4,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "13.4 dB",
+      "conditions": "1.8 / 1 V; VDD = 1 V; source metric: Simulated SSB NF",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "noise figure",
+        "printed_value": "13.4",
+        "metric_match": "noise figure"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": "=",
+      "value": 0.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "0 dBm",
+      "conditions": "1.8 / 1 V; VDD = 1.8 V; source metric: Simulated IIP3",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "IIP3",
+        "printed_value": "0",
+        "metric_match": "iip3"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": "=",
+      "value": -2.7,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "-2.7 dBm",
+      "conditions": "1.8 / 1 V; VDD = 1 V; source metric: Simulated IIP3",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "IIP3",
+        "printed_value": "-2.7",
+        "metric_match": "iip3"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "conversion gain",
+      "metric_id": "conversion_gain",
+      "operator": "=",
+      "value": 15.7,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "15.7 dB",
+      "conditions": "1.8 / 1 V, 2.4 GHz; VDD = 1.8 V; source metric: Measured voltage gain",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 4,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "conversion gain",
+        "printed_value": "15.7",
+        "metric_match": "conversion gain"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "conversion gain",
+      "metric_id": "conversion_gain",
+      "operator": "=",
+      "value": 11.9,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "11.9 dB",
+      "conditions": "1.8 / 1 V, 2.4 GHz; VDD = 1 V; source metric: Measured voltage gain",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 5,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "conversion gain",
+        "printed_value": "11.9",
+        "metric_match": "conversion gain"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "noise figure",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 12.9,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "12.9 dB",
+      "conditions": "1.8 / 1 V, NF setup above; VDD = 1.8 V; source metric: SSB NF",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 6,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "noise figure",
+        "printed_value": "12.9",
+        "metric_match": "noise figure"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "noise figure",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 13.9,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "13.9 dB",
+      "conditions": "1.8 / 1 V, NF setup above; VDD = 1 V; source metric: SSB NF",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 7,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "noise figure",
+        "printed_value": "13.9",
+        "metric_match": "noise figure"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": "=",
+      "value": 1.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "+1 dBm",
+      "conditions": "1.8 / 1 V; VDD = 1.8 V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 8,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "IIP3",
+        "printed_value": "+1",
+        "metric_match": "iip3"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": "=",
+      "value": -3.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "-3 dBm",
+      "conditions": "1.8 / 1 V; VDD = 1 V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 9,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "IIP3",
+        "printed_value": "-3",
+        "metric_match": "iip3"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.0081,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "8.1 mW",
+      "conditions": "1.8 / 1 V, IC dissipation; VDD = 1.8 V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 10,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power",
+        "printed_value": "8.1",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.0032,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "3.2 mW",
+      "conditions": "1.8 / 1 V, IC dissipation; VDD = 1 V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 11,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power",
+        "printed_value": "3.2",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "supply current",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 0.0045,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "4.5 mA",
+      "conditions": "1.8 / 1 V; VDD = 1.8 V; source metric: Current",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 12,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "supply current",
+        "printed_value": "4.5",
+        "metric_match": "supply current"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "supply current",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 0.0032,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "3.2 mA",
+      "conditions": "1.8 / 1 V; VDD = 1 V; source metric: Current",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 13,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "supply current",
+        "printed_value": "3.2",
+        "metric_match": "supply current"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "process",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "process",
+        "printed_value": "CMOS"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'CMOS' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 1.8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.18 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "0.18"
+      }
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": null,
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [
+      "dc"
+    ],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "DC stability simulation: Process spread, 10% supply variation, −25 to +70 °C; internal V1 nominal 310 mV, range 232–450 mV (pp. 4–5).",
+        "evidence_ids": [
+          "E01",
+          "E18",
+          "E19",
+          "E20"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "NF measurement: 2.4 GHz LO, IF 1 MHz, 500 mV differential peak LO, source 50 Ω and load 1 kΩ.",
+        "evidence_ids": [
+          "E02",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "area: 160 × 200; µm × µm; Mixer active area; fabricated layout; no area calculated; source metric: Active area; measured",
+        "evidence_ids": [
+          "E02",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "other: other switch transconductance: gms; 2.5; mS",
+        "evidence_ids": [
+          "E01",
+          "E18",
+          "E19",
+          "E20"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "E01",
+      "E02",
+      "E18",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Fig. 3 caption",
+      "quote": "AC-coupled folded-switching mixer with current-reuse."
+    },
+    {
+      "id": "E18",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III-C",
+      "quote": "In order to design a robust ac-coupled folded-switching mixer with current-reuse that can stand at least voltage supply variations of 10%, it is necessary to calculate the variations of voltage V1 or V1′ as a function of the supply voltage variations (ΔVrfdcn and ΔVrfdcp)."
+    },
+    {
+      "id": "E19",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III-C",
+      "quote": "The denominator gms (in the design gms = 2.5 mS) dominates and reduces the variations of the voltage V1."
+    },
+    {
+      "id": "E20",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Abstract",
+      "quote": "The mixer is designed and implemented in 0.18-µm CMOS technology with metal– insulator–metal (MIM) capacitors as an option."
+    },
+    {
+      "id": "E02",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "The active chip area is 160 µm × 200 µm."
+    },
+    {
+      "id": "E21",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "The noise figure (NF) is measured and simulated at an IF of 1 MHz with a 50 Ω source resistance and 1 kΩ load resistance, and with a differential LO voltage swing of 500 mVP."
+    },
+    {
+      "id": "E22",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "For LO frequency of 2.4 GHz, a single side band (SSB) NF of 12.9 dB is measured at a supply voltage of 1.8 V and a SSB NF of 13.9 dB at a supply voltage of 1 V."
+    },
+    {
+      "id": "E23",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "The measured values for the NF corresponds very well to the simulated results: SSB NF = 12 dB at Vdd = 1.8 V and SSB NF = 13.4 dB at Vdd = 1 V."
+    },
+    {
+      "id": "E24",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "The simulated IIP3 for the same supply voltage is −2.7 dBm."
+    },
+    {
+      "id": "E25",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "At Vdd = 1.8 V, a measured and simulated IIP3 are 1 dBm and 0 dBm, respectively."
+    },
+    {
+      "id": "E03",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "row 6 freq. (GHz) | 2.4"
+    },
+    {
+      "id": "E5",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "row 6 Vdd (V) | 1.8"
+    },
+    {
+      "id": "E6",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "row 6 I (mA) | 4.5"
+    },
+    {
+      "id": "E7",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "row 6 NF (dB) | 12.9"
+    },
+    {
+      "id": "E8",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "row 6 G (dB) | 15.7"
+    },
+    {
+      "id": "E9",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "row 6 IIP3 (dBm) | 1"
+    },
+    {
+      "id": "E10",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "row 7 freq. (GHz) | 2.4"
+    },
+    {
+      "id": "E11",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "row 7 Vdd (V) | 1"
+    },
+    {
+      "id": "E12",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "row 7 I (mA) | 3.2"
+    },
+    {
+      "id": "E13",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "row 7 NF (dB) | 13.9"
+    },
+    {
+      "id": "E14",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "row 7 G (dB) | 11.9"
+    },
+    {
+      "id": "E15",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "row 7 IIP3 (dBm) | −3"
+    },
+    {
+      "id": "E16",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "Total dissipation of the IC is 8.1 mW at a supply voltage of 1.8 V and 3.2 mW at a supply voltage of 1 V."
+    },
+    {
+      "id": "E04",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The disadvantage of the ac-coupled folded-switching mixer with current-reuse is bad power supply rejection ratio."
+    },
+    {
+      "id": "E17",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "Therefore, care must be taken to provide stable power supply."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "test conditions: temperature",
+      "reason": "not_stated",
+      "note": "Temperature sweep belongs to DC stability simulations. No named corner or bench temperature."
+    },
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "Temperature sweep belongs to DC stability simulations. No named corner or bench temperature."
+    },
+    {
+      "field": "objectives: Cd and Cf",
+      "reason": "not_stated",
+      "note": "Fig. 3 labels the coupling and filter capacitors without numerical capacitance."
+    },
+    {
+      "field": "objectives: numeric_PSRR",
+      "reason": "not_stated",
+      "note": "E04, E17: the authors describe poor supply rejection and require a stable supply. The caveat is qualitative; no numeric PSRR is reported."
+    },
+    {
+      "field": "objectives: area",
+      "reason": "not_stated",
+      "note": "A numerical scalar area is not separately stated in the retained source entry; dimensions remain in Section 6 without multiplication."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/1435603.pdf",
+    "annotator": "AI-assisted reference extraction / 2026-11-25; First Pass completion and review checkboxes confirmed by user / 2026-11-29",
+    "verification": {
+      "Manual extraction completed": false,
+      "Values, units and classification checked": false,
+      "Evidence and missing information checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'supply variation tolerance (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 0,
+          "page": 1,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "supply variation tolerance (not in list)",
+          "printed_value": "≥ 10",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'CMOS' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 0,
+          "page": 1,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "process",
+          "printed_value": "CMOS"
+        }
+      }
+    ],
+    "features": [
+      "inequality",
+      "long_worksheet",
+      "no_metric_id",
+      "single_design",
+      "text_value"
+    ],
+    "corrections": []
+  }
+}

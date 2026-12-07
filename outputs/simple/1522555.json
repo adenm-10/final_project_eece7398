@@ -1,0 +1,168 @@
+{
+  "source": {
+    "paper": "1522555",
+    "title": "A 2.4 GHz CMOS Sub-Sampling Mixer With Integrated Filtering"
+  },
+  "circuit_type": "mixer",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 3",
+    "evidence": [
+      "p. 2, Fig. 3 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "noise_figure",
+      "operator": "=",
+      "value": 21.8,
+      "unit": "dB",
+      "evidence": [
+        "p. 8, TABLE IV",
+        "p. 1, Abstract",
+        "p. 2, Sec. II",
+        "p. 6, Sec. V",
+        "p. 7, Sec. V",
+        "p. 7, Sec. VI",
+        "p. 6, Sec. V"
+      ]
+    },
+    {
+      "metric": "input_impedance",
+      "operator": "=",
+      "value": 50.0,
+      "unit": "Ω",
+      "evidence": [
+        "p. 2, Sec. II"
+      ]
+    },
+    {
+      "metric": "conversion_gain",
+      "operator": "=",
+      "value": 4.6,
+      "unit": "dB",
+      "evidence": [
+        "p. 2, Sec. II",
+        "p. 5, Sec. V",
+        "p. 6, Sec. V"
+      ]
+    },
+    {
+      "metric": "supply_current",
+      "operator": "=",
+      "value": 0.001,
+      "unit": "A",
+      "evidence": [
+        "p. 3, Sec. III",
+        "p. 5, Sec. V",
+        "p. 7, Sec. V",
+        "p. 7, Sec. V",
+        "p. 7, Sec. V"
+      ]
+    },
+    {
+      "metric": "sfdr",
+      "operator": "=",
+      "value": 53.2,
+      "unit": "dBc",
+      "evidence": [
+        "p. 7, Sec. V"
+      ]
+    },
+    {
+      "metric": "bandwidth_3db",
+      "operator": "=",
+      "value": 20000000.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 7, Sec. V"
+      ]
+    },
+    {
+      "metric": "noise_figure",
+      "operator": "=",
+      "value": 21.5,
+      "unit": "dB",
+      "evidence": [
+        "p. 7, TABLE III"
+      ]
+    },
+    {
+      "metric": "noise_figure",
+      "operator": "=",
+      "value": 20.4,
+      "unit": "dB",
+      "evidence": [
+        "p. 7, TABLE III"
+      ]
+    },
+    {
+      "metric": "iip3",
+      "operator": "=",
+      "value": -6.0,
+      "unit": "dBm",
+      "evidence": [
+        "p. 8, TABLE IV"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "parameter": "feature_size",
+      "value": 1.8e-07,
+      "unit": "m",
+      "evidence": [
+        "p. 8, TABLE IV",
+        "p. 1, Abstract",
+        "p. 4, Sec. IV",
+        "p. 7, Sec. VI"
+      ]
+    },
+    {
+      "parameter": "technology",
+      "value": "CMOS",
+      "unit": null,
+      "evidence": [
+        "p. 8, TABLE IV",
+        "p. 1, Abstract",
+        "p. 4, Sec. IV",
+        "p. 7, Sec. VI"
+      ]
+    },
+    {
+      "parameter": "vdd",
+      "value": 1.5,
+      "unit": "V",
+      "evidence": [
+        "p. 4, Sec. IV",
+        "p. 4, Sec. IV",
+        "p. 5, Sec. IV"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 8, TABLE IV",
+    "p. 1, Abstract",
+    "p. 4, Sec. IV",
+    "p. 7, Sec. VI",
+    "p. 2, Sec. II",
+    "p. 6, Sec. V",
+    "p. 7, Sec. V",
+    "p. 5, Sec. V",
+    "p. 3, Sec. III",
+    "p. 5, Sec. IV",
+    "p. 7, TABLE III",
+    "p. 2, Fig. 3 caption"
+  ],
+  "missing_information": [
+    "simulation_conditions.temperature_C: not_stated",
+    "simulation_conditions.corner: not_stated",
+    "objectives.power: not_stated"
+  ]
+}

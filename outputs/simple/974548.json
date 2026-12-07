@@ -1,0 +1,480 @@
+{
+  "source": {
+    "paper": "974548",
+    "title": "A CMOS Bandgap Reference Without Resistors"
+  },
+  "circuit_type": "bandgap",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 3",
+    "evidence": [
+      "p. 2, Fig. 3 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "area",
+      "operator": "=",
+      "value": 4e-07,
+      "unit": "m²",
+      "evidence": [
+        "p. 3, TABLE II",
+        "p. 1, Abstract"
+      ]
+    },
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 0.0014,
+      "unit": "W",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 3, Sec. IV"
+      ]
+    },
+    {
+      "metric": "output_variation",
+      "operator": "=",
+      "value": 0.0094,
+      "unit": "V",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 3, TABLE II"
+      ]
+    },
+    {
+      "metric": "psrr",
+      "operator": "=",
+      "value": -45.1,
+      "unit": "dB",
+      "evidence": [
+        "p. 3, TABLE II",
+        "p. 3, Sec. IV"
+      ]
+    },
+    {
+      "metric": "output_noise",
+      "operator": "=",
+      "value": 1.15e-07,
+      "unit": "V/√Hz",
+      "evidence": [
+        "p. 3, TABLE II"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "parameter": "feature_size",
+      "value": 5e-07,
+      "unit": "m",
+      "evidence": [
+        "p. 3, TABLE II",
+        "p. 1, Abstract",
+        "p. 3, Sec. IV"
+      ]
+    },
+    {
+      "parameter": "technology",
+      "value": "CMOS",
+      "unit": null,
+      "evidence": [
+        "p. 3, TABLE II",
+        "p. 1, Abstract",
+        "p. 3, Sec. IV"
+      ]
+    },
+    {
+      "parameter": "vdd",
+      "value": 3.7,
+      "unit": "V",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 3, Sec. IV",
+        "p. 3, TABLE II"
+      ]
+    }
+  ],
+  "design_variables": [
+    {
+      "name": "M1",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 8e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M2",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 2e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M3a",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 8e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M3b",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 4e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M3c",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 2e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M3d",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 1e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M3e",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 5e-06,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M4a",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 0.00032,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M4b",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 0.00016,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M4c",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 8e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M4d",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 4e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M4e",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 2e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M4f",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 1e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M49",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 5e-06,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M5",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 0.00015,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M7",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 2.5e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M22",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 0.00012,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M23",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 2e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M24",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 3.3e-06,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M26",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 2e-05,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M27",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 0.0002,
+        "L": 1.5e-05
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M71",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 0.000175,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M72",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 7.5e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M81",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 1.2e-06,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M82",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 2.5e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M83",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 2e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M84",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 2e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "M85",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 2.5e-05,
+        "L": 4e-06
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "MD1",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 0.0048,
+        "L": 1e-05
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    },
+    {
+      "name": "MD2",
+      "kind": "transistor_W_L",
+      "value": {
+        "W": 0.0006,
+        "L": 1e-05
+      },
+      "unit": "m",
+      "evidence": [
+        "p. 2, TABLE I"
+      ]
+    }
+  ],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": {
+      "min": 0.0,
+      "max": 70.0
+    },
+    "analysis": []
+  },
+  "evidence": [
+    "p. 3, TABLE II",
+    "p. 1, Abstract",
+    "p. 3, Sec. IV",
+    "p. 2, TABLE I",
+    "p. 2, Fig. 3 caption"
+  ],
+  "missing_information": [
+    "simulation_conditions.corner: not_stated",
+    "objectives.reference_voltage: not_stated",
+    "objectives.temperature_coefficient: not_stated",
+    "objectives.line_regulation|supply_dependence: not_stated"
+  ]
+}

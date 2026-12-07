@@ -1,0 +1,253 @@
+{
+  "source": {
+    "paper": "1208468",
+    "title": "A 1.5-V 75-dB Dynamic Range Third-Order Gm-C Filter Integrated in a 0.18-µm Standard Digital CMOS Process"
+  },
+  "circuit_type": "filter",
+  "topology_ref": {
+    "value": null,
+    "figure": "Fig. 4",
+    "evidence": [
+      "p. 4, Fig. 4 caption"
+    ]
+  },
+  "objectives": [
+    {
+      "metric": "cutoff_frequency",
+      "operator": "range",
+      "value": {
+        "min": 15000.0,
+        "max": 85000.0
+      },
+      "unit": "Hz",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 7, Sec. V",
+        "p. 8, Sec. V",
+        "p. 9, Sec. VI",
+        "p. 7, Sec. V",
+        "p. 1, Abstract",
+        "p. 6, Sec. IV"
+      ]
+    },
+    {
+      "metric": "stopband_attenuation",
+      "operator": ">=",
+      "value": 70.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 7, Sec. V"
+      ]
+    },
+    {
+      "metric": "bandwidth_3db",
+      "operator": "=",
+      "value": 1000.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 7, Sec. V"
+      ]
+    },
+    {
+      "metric": "output_noise",
+      "operator": "=",
+      "value": 3.3e-05,
+      "unit": "V",
+      "evidence": [
+        "p. 7, Sec. V"
+      ]
+    },
+    {
+      "metric": "hd3",
+      "operator": "=",
+      "value": -55.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 7, Sec. V"
+      ]
+    },
+    {
+      "metric": "thd",
+      "operator": "=",
+      "value": -40.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 7, Sec. V",
+        "p. 8, Sec. V"
+      ]
+    },
+    {
+      "metric": "bandwidth_3db",
+      "operator": "=",
+      "value": 50000.0,
+      "unit": "Hz",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "metric": "tuning_range",
+      "operator": "range",
+      "value": {
+        "min": 13000.0,
+        "max": 65000.0
+      },
+      "unit": "Hz",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "metric": "tuning_range",
+      "operator": "range",
+      "value": {
+        "min": 20000.0,
+        "max": 86000.0
+      },
+      "unit": "Hz",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "metric": "tuning_range",
+      "operator": "range",
+      "value": {
+        "min": 18000.0,
+        "max": 80000.0
+      },
+      "unit": "Hz",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "metric": "dynamic_range",
+      "operator": "=",
+      "value": 67.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 9, Sec. VI",
+        "p. 8, TABLE II",
+        "p. 8, TABLE II",
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "metric": "dynamic_range",
+      "operator": "=",
+      "value": 78.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 8, TABLE II",
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "metric": "cmrr",
+      "operator": "=",
+      "value": 47.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "metric": "psrr",
+      "operator": "=",
+      "value": -30.0,
+      "unit": "dB",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "metric": "power",
+      "operator": "=",
+      "value": 167.0,
+      "unit": "W",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 8, TABLE II",
+        "p. 8, TABLE II",
+        "p. 8, TABLE II"
+      ]
+    },
+    {
+      "metric": "area",
+      "operator": "=",
+      "value": 1.13e-07,
+      "unit": "m²",
+      "evidence": [
+        "p. 8, TABLE II"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "parameter": "feature_size",
+      "value": 1.8e-07,
+      "unit": "m",
+      "evidence": [
+        "p. 8, TABLE II",
+        "p. 1, Abstract",
+        "p. 6, Sec. V",
+        "p. 8, Sec. VI"
+      ]
+    },
+    {
+      "parameter": "technology",
+      "value": "standard digital CMOS",
+      "unit": null,
+      "evidence": [
+        "p. 8, TABLE II",
+        "p. 1, Abstract",
+        "p. 6, Sec. V",
+        "p. 8, Sec. VI"
+      ]
+    },
+    {
+      "parameter": "vdd",
+      "value": 1.2,
+      "unit": "V",
+      "evidence": [
+        "p. 1, Abstract",
+        "p. 9, Sec. VI",
+        "p. 4, Sec. III",
+        "p. 6, Sec. III",
+        "p. 7, Sec. V",
+        "p. 7, Sec. V",
+        "p. 8, Sec. V",
+        "p. 9, Sec. VI",
+        "p. 6, Sec. V",
+        "p. 7, Sec. V",
+        "p. 8, Sec. V",
+        "p. 3, Sec. III"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "corner": null,
+    "temperature_C": null,
+    "analysis": []
+  },
+  "evidence": [
+    "p. 8, TABLE II",
+    "p. 1, Abstract",
+    "p. 6, Sec. V",
+    "p. 8, Sec. VI",
+    "p. 9, Sec. VI",
+    "p. 4, Sec. III",
+    "p. 6, Sec. III",
+    "p. 7, Sec. V",
+    "p. 8, Sec. V",
+    "p. 6, Sec. IV",
+    "p. 3, Sec. III",
+    "p. 4, Fig. 4 caption"
+  ],
+  "missing_information": [
+    "simulation_conditions.temperature_C: not_stated",
+    "simulation_conditions.corner: not_stated"
+  ]
+}

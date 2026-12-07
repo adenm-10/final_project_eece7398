@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PartA_PaperDesignTasks",
+  "description": "One file per paper. A paper may describe several designs (variants); every item names the variant it belongs to, or 'all' if it applies to the whole paper. Values are canonical SI except logarithmic and relative units (dB, dBm, dBc/Hz, %, ppm), which are kept as printed. 'raw' always keeps the printed text. Fields marked ground-truth only ('trace', 'review', 'annotation') may be omitted by pipeline outputs.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["source", "designs", "objectives", "constraints", "design_variables",
+               "simulation_conditions", "evidence", "missing_information"],
+  "properties": {
+    "source": {
+      "type": "object", "additionalProperties": false,
+      "required": ["paper_id", "title", "doi", "year"],
+      "properties": {
+        "paper_id": {"type": "string"},
+        "title":    {"type": "string"},
+        "doi":      {"type": ["string", "null"]},
+        "year":     {"type": ["integer", "null"]}
+      }
+    },
+    "designs": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["variant", "role", "description", "circuit_type", "function", "topology_ref"],
+        "properties": {
+          "variant":      {"type": "string", "description": "label used by items, e.g. 'main', 'STD', 'Design 1'"},
+          "role":         {"enum": ["proposed", "comparison", "subcircuit"]},
+          "description":  {"type": ["string", "null"]},
+          "circuit_type": {"anyOf": [{"$ref": "#/$defs/circuit_type"}, {"type": "null"}]},
+          "function":     {"type": ["string", "null"]},
+          "topology_ref": {
+            "type": "object", "additionalProperties": false,
+            "required": ["value", "structures", "figure", "evidence_ids"],
+            "properties": {
+              "value":        {"type": ["string", "null"]},
+              "structures":   {"type": ["string", "null"]},
+              "figure":       {"type": ["string", "null"]},
+              "evidence_ids": {"$ref": "#/$defs/ids"}
+            }
+          }
+        }
+      }
+    },
+    "objectives": {"type": "array", "items": {
+      "type": "object", "additionalProperties": false,
+      "required": ["variant", "metric", "metric_id", "operator", "value", "approximate", "tolerance",
+                   "unit", "raw", "conditions", "origin", "status", "evidence_ids"],
+      "properties": {
+        "variant":     {"type": "string"},
+        "metric":      {"type": "string", "description": "metric name as annotated (ground truth) or extracted (pipeline), including instance qualifiers such as 'PSRR, 100 mA'. Free text for reading and debugging; not scored. Metric identity is metric_id."},
+        "metric_id":   {"type": ["string", "null"], "description": "canonical id from schemas/metric_vocabulary.csv; the key objectives are matched on (see scoring_spec.md). null when no vocabulary metric fits: qualitative goals, differences between designs, two metrics in one name, or a name too ambiguous to place."},
+        "operator":    {"$ref": "#/$defs/operator"},
+        "value":       {"$ref": "#/$defs/value"},
+        "approximate": {"type": "boolean"},
+        "tolerance":   {"type": ["number", "null"], "description": "± spread, same unit as value"},
+        "unit":        {"type": ["string", "null"]},
+        "raw":         {"type": "string"},
+        "conditions":  {"type": ["string", "null"]},
+        "origin":      {"enum": ["target_stated", "measured", "simulated", null]},
+        "status":      {"$ref": "#/$defs/status"},
+        "evidence_ids": {"$ref": "#/$defs/ids"},
+        "trace":       {"$ref": "#/$defs/trace"},
+        "review":      {"$ref": "#/$defs/review"}
+      }}},
+    "constraints": {"type": "array", "items": {
+      "type": "object", "additionalProperties": false,
+      "required": ["variant", "parameter", "operator", "value", "approximate", "tolerance", "unit",
+                   "raw", "status", "evidence_ids"],
+      "properties": {
+        "variant":     {"type": "string"},
+        "parameter":   {"type": "string"},
+        "operator":    {"$ref": "#/$defs/operator"},
+        "value":       {"anyOf": [{"$ref": "#/$defs/value"}, {"type": "string"}]},
+        "approximate": {"type": "boolean"},
+        "tolerance":   {"type": ["number", "null"]},
+        "unit":        {"type": ["string", "null"]},
+        "raw":         {"type": "string"},
+        "status":      {"$ref": "#/$defs/status"},
+        "evidence_ids": {"$ref": "#/$defs/ids"},
+        "trace":       {"$ref": "#/$defs/trace"},
+        "review":      {"$ref": "#/$defs/review"}
+      }}},
+    "design_variables": {"type": "array", "items": {
+      "type": "object", "additionalProperties": false,
+      "required": ["variant", "name", "kind", "component_ref", "value", "unit", "raw", "status", "evidence_ids"],
+      "properties": {
+        "variant":       {"type": "string"},
+        "name":          {"type": "string"},
+        "kind":          {"enum": ["transistor_W_L", "bias_current", "bias_voltage", "resistance",
+                                   "capacitance", "inductance", "other"]},
+        "component_ref": {"type": ["string", "null"]},
+        "value":         {"anyOf": [{"type": "number"}, {"type": "null"}, {"$ref": "#/$defs/range"},
+                                    {"type": "object", "additionalProperties": false, "required": ["W", "L"],
+                                     "properties": {"W": {"type": "number"}, "L": {"type": "number"}}}]},
+        "unit":          {"type": ["string", "null"]},
+        "raw":           {"type": "string"},
+        "status":        {"$ref": "#/$defs/status"},
+        "evidence_ids":  {"$ref": "#/$defs/ids"},
+        "trace":         {"$ref": "#/$defs/trace"},
+        "review":        {"$ref": "#/$defs/review"}
+      }}},
+    "simulation_conditions": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_type", "corner", "temperature_C", "analysis", "other", "evidence_ids"],
+      "properties": {
+        "source_type":   {"enum": ["measured", "simulated", "both", null]},
+        "corner":        {"type": ["string", "null"]},
+        "temperature_C": {"anyOf": [{"type": "number"}, {"type": "null"}, {"$ref": "#/$defs/range"}]},
+        "analysis":      {"type": "array", "items": {"enum": ["dc", "ac", "tran", "noise", "pss", "sp"]}},
+        "other":         {"type": "array", "items": {
+          "type": "object", "additionalProperties": false,
+          "required": ["parameter", "value", "evidence_ids"],
+          "properties": {"parameter": {"type": "string"}, "value": {"type": "string"},
+                         "evidence_ids": {"$ref": "#/$defs/ids"}}}},
+        "evidence_ids":  {"$ref": "#/$defs/ids"}
+      }
+    },
+    "evidence": {"type": "array", "items": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "page", "pages", "locator", "quote"],
+      "properties": {
+        "id":      {"type": "string"},
+        "page":    {"type": ["integer", "null"], "description": "first PDF page"},
+        "pages":   {"type": "array", "items": {"type": "integer"}},
+        "locator": {"type": "string", "description": "free-text pointer within the page (section, figure, table, paragraph). No fixed format; not scored. Location is scored through page / pages."},
+        "quote":   {"type": "string"}
+      }}},
+    "missing_information": {"type": "array", "items": {
+      "type": "object", "additionalProperties": false,
+      "required": ["field", "reason", "note"],
+      "properties": {
+        "field":  {"type": "string", "description": "dotted path, e.g. 'simulation_conditions.corner'"},
+        "reason": {"enum": ["not_stated", "ambiguous", "only_in_plot", "unsupported", null]},
+        "note":   {"type": "string"}
+      }}},
+    "annotation": {
+      "description": "ground-truth only: where the file came from and whether it is ready for scoring",
+      "type": "object", "additionalProperties": false,
+      "required": ["worksheet", "annotator", "verification", "comments", "review_status", "review_items", "features"],
+      "properties": {
+        "worksheet":     {"type": "string"},
+        "annotator":     {"type": ["string", "null"]},
+        "verification":  {"type": "object", "additionalProperties": {"type": "boolean"}},
+        "comments":      {"type": "array", "items": {"type": "object"}},
+        "review_status": {"enum": ["ready", "needs_review"]},
+        "review_items":  {"type": "array", "items": {"type": "object"}},
+        "features":      {"type": "array", "items": {"type": "string"}},
+        "corrections":   {"type": "array", "items": {"type": "object"},
+                          "description": "reviewer corrections from corrections.csv applied to the worksheet before conversion"}
+      }
+    }
+  },
+  "$defs": {
+    "circuit_type": {"enum": ["op_amp", "ota", "ldo", "bandgap", "voltage_reference", "comparator", "lna", "pa",
+                              "mixer", "vco", "tia", "pga_vga", "filter", "adc", "dac", "pll", "other"]},
+    "operator": {"enum": [">=", "<=", "=", "range", "minimize", "maximize", null]},
+    "status":   {"enum": ["stated", "derived", "ambiguous"]},
+    "ids":      {"type": "array", "items": {"type": "string"}},
+    "range":    {"type": "object", "additionalProperties": false, "required": ["min", "max"],
+                 "properties": {"min": {"type": "number"}, "max": {"type": "number"}}},
+    "value":    {"anyOf": [{"type": "number"}, {"$ref": "#/$defs/range"}, {"type": "null"}]},
+    "trace":    {"type": "object", "description": "ground-truth only: worksheet section, row, page, and the rules applied"},
+    "review":   {"type": "array", "items": {"type": "object"},
+                 "description": "ground-truth only: issues found during conversion"}
+  }
+}

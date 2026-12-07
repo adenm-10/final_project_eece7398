@@ -1,0 +1,514 @@
+{
+  "source": {
+    "paper_id": "ieee_10398190",
+    "title": "A 52-73-GHz LNA With Tri-Coupled Transformer for Gm Boosting and Enhanced Noise Canceling",
+    "doi": "10.1109/JSSC.2023.3340300",
+    "year": 2024
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "lna",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 12",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "3-dB bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "=",
+      "value": 22100000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "22.1 GHz",
+      "conditions": "51.6 to 73.7 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e1"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "3-dB bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "range",
+      "value": {
+        "min": 51600000000.0,
+        "max": 73700000000.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "51.6 to 73.7 GHz",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Peak Gain",
+      "metric_id": "power_gain",
+      "operator": "=",
+      "value": 22.4,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "22.4",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e3",
+        "e5",
+        "e6"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "NF",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 3.78,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "3.78",
+      "conditions": "Minimum",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e7",
+        "e8"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "IP1dB",
+      "metric_id": "p1db_in",
+      "operator": "=",
+      "value": -12.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "−12 dBm",
+      "conditions": "average",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e9"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "power consumption",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.034,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "34 mW",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e8"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "3-dB bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "=",
+      "value": 22100000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "22.1 GHz",
+      "conditions": "51.6 to 73.7 GHz which is slightly wider than simulation",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e3"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "S11",
+      "metric_id": "s11",
+      "operator": "<=",
+      "value": -10.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "< −10 dB",
+      "conditions": "48.6 to 71.8 GHz is achieved",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e13"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "NF",
+      "metric_id": "noise_figure",
+      "operator": "<=",
+      "value": 6.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "less than 6 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e4"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Core Area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 1.2e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.12",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e8",
+        "e14"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "NF",
+      "metric_id": "noise_figure",
+      "operator": "range",
+      "value": {
+        "min": 3.78,
+        "max": 6.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "3.78-6",
+      "conditions": "In-band",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e16"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "IP1dB",
+      "metric_id": "p1db_in",
+      "operator": "range",
+      "value": {
+        "min": -14.2,
+        "max": -10.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "-14.2~-10",
+      "conditions": "In-band",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e17"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "IP1dB",
+      "metric_id": "p1db_in",
+      "operator": "=",
+      "value": -14.2,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "-14.2",
+      "conditions": "Minimum",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e18"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 4e-08,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "40nm",
+      "status": "stated",
+      "evidence_ids": [
+        "e15"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "technology",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "e15"
+      ]
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "main",
+      "name": "LG",
+      "kind": "inductance",
+      "component_ref": "LG",
+      "value": 1.5e-10,
+      "unit": "H",
+      "raw": "150 pH",
+      "status": "stated",
+      "evidence_ids": [
+        "e10",
+        "e11",
+        "e12"
+      ]
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": "both",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "Fabricated in a 40-nm CMOS process, the LNA achieves a 3-dB bandwidth of 22.1 GHz from 51.6 to 73.7 GHz, a peak gain of 22.4 dB, a minimum NF of 3.8 dB, and an average IP1dB of −12 dBm with a dc power consumption of 34 mW."
+    },
+    {
+      "id": "e2",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. IV",
+      "quote": "gain response shows a broadband GBW which is due to the summing of the four gain peaks, resulting in a 3-dB bandwidth from 52.5 to 73.5 GHz."
+    },
+    {
+      "id": "e3",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "The peak S21 is 22.4 dB with a 3-dB band- width of 22.1 GHz from 51.6 to 73.7 GHz which is slightly wider than simulation."
+    },
+    {
+      "id": "e4",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "As shown in Fig. 14(b) and (d), the measured NF of this design is less than 6 dB within the 3-dB bandwidth with a minimum value of 3.78 dB at 68.5 GHz."
+    },
+    {
+      "id": "e5",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. VI",
+      "quote": "Moreover, the tri- coupled XFMR-based matching network releases the tradeoff between power-matching and noise-matching and improves overall gain-bandwidth performance, resulting in a measured 3-dB bandwidth of 22.1 GHz with a peak gain of 22.4 dB."
+    },
+    {
+      "id": "e6",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work | Peak Gain (dB) | 22.4"
+    },
+    {
+      "id": "e7",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work | Minimum NF (dB) | 3.78"
+    },
+    {
+      "id": "e8",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. VI",
+      "quote": "This article presents a tri-coupled XFMR-based enhanced NC LNA with a minimum NF of 3.78 dB, a low dc power consumption of 34 mW, and a compact core area of 0.12 mm2 in a 40-nm CMOS process."
+    },
+    {
+      "id": "e9",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "Fig. 13(e) illustrates the IP1dB measurement results, where the average IP1dB of the LNA is about −12 dBm."
+    },
+    {
+      "id": "e10",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. II",
+      "quote": "Given that M1 sizes 40 µm/40 nm with a current density of 0.2 mA/µm, L P = 50 pH, LG = 150 pH, L S = 50 pH, kPS = 0.1, and kPG = −0.62, Fig. 4(a) shows that the NF is minimized with kGS = −0.2, while vn,out is minimized with kGS = −0.4."
+    },
+    {
+      "id": "e11",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. II",
+      "quote": "Given the following parameters: L P = 90 pH, LG = 150 pH, L S = 30 pH, kPS = 0.3, kPG = −0.62, and kGS = 0.28, M1a/b is 40 µm/40 nm with a current density of 0.2 mA/µm."
+    },
+    {
+      "id": "e12",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. II",
+      "quote": "Given that L D is 100 pH, the size of M1a/b is 40 µm/40 nm with a current density of 0.2 mA/µm, L P = 50 pH, LG = 150 pH, L S = 30 pH, kPS = 0.3, kPG = −0.62, and kGS = −0.28, Fig. 8 illustrates the comparison of equivalent transconductance between the conventional CG topology (without LG) and the proposed topology."
+    },
+    {
+      "id": "e13",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "A good agreement is applied for S22, while input matching S11 < −10 dB from 48.6 to 71.8 GHz is achieved."
+    },
+    {
+      "id": "e14",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work | Core Area (mm²) | 0.12"
+    },
+    {
+      "id": "e15",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work | Process | 40nm CMOS Tri-coupled XFMR"
+    },
+    {
+      "id": "e16",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work | In-band NF (dB) | 3.78-6"
+    },
+    {
+      "id": "e17",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work | In-band IP1dB (dBm) | -14.2~-10"
+    },
+    {
+      "id": "e18",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work | Minimum IP1dB (dBm) | -14.2"
+    },
+    {
+      "id": "e0",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 12 caption",
+      "quote": "Fig. 12. (a) Complete schematic of the proposed LNA. (b) Staggered gain of each amplifying stage and the overall gain response. (c) Interstage tri-coupled-based"
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "constraints.vdd",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

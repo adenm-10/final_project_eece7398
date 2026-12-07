@@ -1,0 +1,1755 @@
+{
+  "source": {
+    "paper_id": "1501990",
+    "title": "A 24-GHz, +14.5-dBm Fully Integrated Power Amplifier in 0.18-µm CMOS",
+    "doi": "10.1109/JSSC.2005.848143",
+    "year": 2005
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": "One two-stage class-AB PA. The CPW test structure is a separate passive characterization coupon.",
+      "circuit_type": "pa",
+      "function": "24-GHz single-ended transmitter power amplification.",
+      "topology_ref": {
+        "value": "Two cascode stages with substrate-shielded CPW input, interstage and output matching, Fig. 8.",
+        "structures": null,
+        "figure": "Fig. 8",
+        "evidence_ids": [
+          "E01",
+          "E20",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "input impedance",
+      "metric_id": "input_impedance",
+      "operator": "=",
+      "value": 50.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Ω",
+      "raw": "50 Ω",
+      "conditions": "Input matching design at 24 GHz.",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "input impedance",
+        "printed_value": "50",
+        "metric_match": "input impedance"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "output impedance (not in list)",
+      "metric_id": null,
+      "operator": "=",
+      "value": 50.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Ω",
+      "raw": "50 Ω",
+      "conditions": "Single-ended antenna/load target at 24 GHz.",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 1,
+        "page": 1,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "output impedance (not in list)",
+        "printed_value": "50",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'output impedance (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Maximum output (not in list)",
+      "metric_id": "output_power",
+      "operator": "=",
+      "value": 14.5,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "+14.5 dBm",
+      "conditions": "Single-ended at 24 GHz, 2.8 V; source metric: Maximum output",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "Maximum output (not in list)",
+        "printed_value": "+14.5",
+        "metric_match": "maximum output"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "output P1dB",
+      "metric_id": "p1db_out",
+      "operator": "=",
+      "value": 11.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "11 dBm",
+      "conditions": "24 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "output P1dB",
+        "printed_value": "11",
+        "metric_match": "output p1db"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "drain efficiency",
+      "metric_id": "drain_efficiency",
+      "operator": "=",
+      "value": 11.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "%",
+      "raw": "11 %",
+      "conditions": "24 GHz large-signal test; source metric: Peak drain efficiency",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "drain efficiency",
+        "printed_value": "11",
+        "metric_match": "drain efficiency"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "stability factor",
+      "metric_id": "stability_factor",
+      "operator": ">=",
+      "value": 30.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": ">30",
+      "conditions": "DC to 65 GHz across gate and drain biases examined, Sec. III-F; source metric: Rollett K",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 3,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "stability factor",
+        "printed_value": ">30",
+        "metric_match": "stability factor"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "PAE",
+      "metric_id": "pae",
+      "operator": "=",
+      "value": 6.5,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "%",
+      "raw": "6.5 %",
+      "conditions": "24 GHz; source metric: Peak PAE",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 4,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "PAE",
+        "printed_value": "6.5",
+        "metric_match": "pae"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "power gain",
+      "metric_id": "power_gain",
+      "operator": "=",
+      "value": 7.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "7 dB",
+      "conditions": "22.9–26 GHz passband, peak at 23.9 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 5,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "power gain",
+        "printed_value": "7",
+        "metric_match": "power gain"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "3-dB bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "=",
+      "value": 3100000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "3.1 GHz",
+      "conditions": "22.9–26 GHz passband, peak at 23.9 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 6,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "3-dB bandwidth",
+        "printed_value": "3.1",
+        "metric_match": "3-db bandwidth"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "OIP3",
+      "metric_id": "oip3",
+      "operator": "=",
+      "value": 14.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "14 dBm",
+      "conditions": "100 MHz tone spacing, output-referred",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 7,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "OIP3",
+        "printed_value": "14",
+        "metric_match": "oip3"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "S11",
+      "metric_id": "s11",
+      "operator": "=",
+      "value": -6.9,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "-6.9 dB",
+      "conditions": "24–24.25 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 8,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "S11",
+        "printed_value": "-6.9",
+        "metric_match": "s11"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "S22",
+      "metric_id": "s22",
+      "operator": "=",
+      "value": -16.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "-16 dB",
+      "conditions": "24–24.25 GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 9,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "S22",
+        "printed_value": "-16",
+        "metric_match": "s22"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "supply current",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 0.1,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "100 mA",
+      "conditions": "2.8 V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 10,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "supply current",
+        "printed_value": "100",
+        "metric_match": "supply current"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "reverse isolation",
+      "metric_id": "reverse_isolation",
+      "operator": "=",
+      "value": -40.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "-40 dB",
+      "conditions": "Table II maximum over 15–35 GHz; separate from the prose bound below; source metric: Maximum reverse transmission S12 (Table II)",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E13"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 11,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "reverse isolation",
+        "printed_value": "-40",
+        "metric_match": "reverse isolation"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "reverse isolation",
+      "metric_id": "reverse_isolation",
+      "operator": "<=",
+      "value": -38.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "<-38 dB",
+      "conditions": "Measured across 15–35 GHz; prose bound, not a replacement for Table II maximum; source metric: Reverse transmission S12 (prose bound)",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E13"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 12,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "reverse isolation",
+        "printed_value": "<-38",
+        "metric_match": "reverse isolation"
+      }
+    },
+    {
+      "variant": "main",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 1.26e-06,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "1.26 mm²",
+      "conditions": "Printed abstract area; includes pads in chip dimensions discussion.",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 13,
+        "page": 3,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "area",
+        "printed_value": "1.26",
+        "metric_match": "area"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "process",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "process",
+        "printed_value": "CMOS"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'CMOS' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 1.8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.18 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "0.18"
+      }
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "main",
+      "name": "transistor size (78 fingers)",
+      "kind": "transistor_W_L",
+      "component_ref": "M1",
+      "value": {
+        "W": 2e-06,
+        "L": 1.8e-07
+      },
+      "unit": "m",
+      "raw": "2/0.18 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size (78 fingers)",
+        "printed_value": "2/0.18"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size (78 fingers)",
+      "kind": "transistor_W_L",
+      "component_ref": "M2",
+      "value": {
+        "W": 2e-06,
+        "L": 1.8e-07
+      },
+      "unit": "m",
+      "raw": "2/0.18 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size (78 fingers)",
+        "printed_value": "2/0.18"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size (200 fingers)",
+      "kind": "transistor_W_L",
+      "component_ref": "M3",
+      "value": {
+        "W": 2e-06,
+        "L": 1.8e-07
+      },
+      "unit": "m",
+      "raw": "2/0.18 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size (200 fingers)",
+        "printed_value": "2/0.18"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "transistor size (200 fingers)",
+      "kind": "transistor_W_L",
+      "component_ref": "M4",
+      "value": {
+        "W": 2e-06,
+        "L": 1.8e-07
+      },
+      "unit": "m",
+      "raw": "2/0.18 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "transistor size (200 fingers)",
+        "printed_value": "2/0.18"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "resistance",
+      "kind": "resistance",
+      "component_ref": "RG1",
+      "value": 330.0,
+      "unit": "Ω",
+      "raw": "330 Ω",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 4,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "resistance",
+        "printed_value": "330"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "resistance",
+      "kind": "resistance",
+      "component_ref": "RG2",
+      "value": 110.0,
+      "unit": "Ω",
+      "raw": "110 Ω",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 5,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "resistance",
+        "printed_value": "110"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "CG1",
+      "value": 3e-13,
+      "unit": "F",
+      "raw": "0.3 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 6,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "capacitance",
+        "printed_value": "0.3"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "CG2",
+      "value": 1e-13,
+      "unit": "F",
+      "raw": "0.1 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 7,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "capacitance",
+        "printed_value": "0.1"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "CG3",
+      "value": 2.2e-13,
+      "unit": "F",
+      "raw": "0.22 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 8,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "capacitance",
+        "printed_value": "0.22"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "CG4",
+      "value": 1.1e-13,
+      "unit": "F",
+      "raw": "0.11 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 9,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "capacitance",
+        "printed_value": "0.11"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "resistance",
+      "kind": "resistance",
+      "component_ref": "R1",
+      "value": 2.7,
+      "unit": "Ω",
+      "raw": "2.7 Ω",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 10,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "resistance",
+        "printed_value": "2.7"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "resistance",
+      "kind": "resistance",
+      "component_ref": "R2",
+      "value": 1000.0,
+      "unit": "Ω",
+      "raw": "1 kΩ",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 11,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "resistance",
+        "printed_value": "1"
+      }
+    },
+    {
+      "variant": "main",
+      "name": "capacitance",
+      "kind": "capacitance",
+      "component_ref": "C1",
+      "value": 2e-12,
+      "unit": "F",
+      "raw": "2 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 12,
+        "page": 2,
+        "rules": [
+          "single_design"
+        ],
+        "name_as_written": "capacitance",
+        "printed_value": "2"
+      }
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": null,
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Analysis Type",
+        "value": "Not stated",
+        "evidence_ids": [
+          "E02",
+          "E32",
+          "E33",
+          "E34",
+          "E35",
+          "E36",
+          "E37",
+          "E38"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Large-signal measurement: On-wafer RF probes and calibrated power sensor. Two-tone test at 23.9 and 24 GHz (Fig. 13).",
+        "evidence_ids": [
+          "E02",
+          "E32",
+          "E33",
+          "E34",
+          "E35",
+          "E36",
+          "E37",
+          "E38"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Chip dimensions (not in list): 0.7 × 1.8; mm × mm; Including pads, stated area 1.26 mm² (abstract); fabricated layout; no area calculated; source metric: Chip dimensions; measured",
+        "evidence_ids": [
+          "E02",
+          "E32",
+          "E33",
+          "E34",
+          "E35",
+          "E36",
+          "E37",
+          "E38"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "MOS finger count × W/L: M1/M2; M3/M4; 78 × 2/0.18; 200 × 2/0.18; µm",
+        "evidence_ids": [
+          "E01",
+          "E20",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Coupling networks: RG1 / RG2; CG1–CG4; 330 / 110 Ω; 0.3, 0.1, 0.22, 0.11 pF; as listed",
+        "evidence_ids": [
+          "E01",
+          "E20",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Cascode stabilization: R1 / R2 / C1; 2.7 Ω / 1 kΩ / 2 pF; as listed",
+        "evidence_ids": [
+          "E02",
+          "E32",
+          "E33",
+          "E34",
+          "E35",
+          "E36",
+          "E37",
+          "E38"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "On-chip matching lines: Characteristic impedance; 27.5; Ω",
+        "evidence_ids": [
+          "E01",
+          "E20",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "CPW test-line attenuation coefficient: Separate test structure; measurement-fitted wideband model; 1; dB/mm",
+        "evidence_ids": [
+          "E05",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E19"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "CPW test-line characteristic impedance: Separate test structure; measurement-fitted wideband model; 27.5; Ω",
+        "evidence_ids": [
+          "E05",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E19"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "CPW test-line effective relative permittivity: Separate test structure; measurement-fitted wideband model; 18; —",
+        "evidence_ids": [
+          "E05",
+          "E14",
+          "E15",
+          "E16",
+          "E17",
+          "E18",
+          "E19"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "E01",
+      "E02",
+      "E05",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "E28",
+      "E29",
+      "E30",
+      "E31",
+      "E32",
+      "E33",
+      "E34",
+      "E35",
+      "E36",
+      "E37",
+      "E38"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. III-E",
+      "quote": "The 24-GHz PA shown in Fig. 8 is a single-ended two-stage design that can directly feed a single-ended 50-Ω antenna, thereby making a Balun or a differential antenna unnecessary."
+    },
+    {
+      "id": "E20",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The chip area is 1.26 mm²."
+    },
+    {
+      "id": "E21",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 8 printed label",
+      "quote": "M1 78 × 2/0.18"
+    },
+    {
+      "id": "E22",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 8 printed label",
+      "quote": "M2 78 × 2/0.18"
+    },
+    {
+      "id": "E23",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 8 printed label",
+      "quote": "M3 200 × 2/0.18"
+    },
+    {
+      "id": "E24",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 8 printed label",
+      "quote": "M4 200 × 2/0.18"
+    },
+    {
+      "id": "E25",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 8 printed label",
+      "quote": "RG1 330 Ω"
+    },
+    {
+      "id": "E26",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 8 printed label",
+      "quote": "RG2 110 Ω"
+    },
+    {
+      "id": "E27",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 8 printed label",
+      "quote": "CG1 0.3 pF"
+    },
+    {
+      "id": "E28",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 8 printed label",
+      "quote": "CG2 0.1 pF"
+    },
+    {
+      "id": "E29",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 8 printed label",
+      "quote": "CG3 0.22 pF"
+    },
+    {
+      "id": "E30",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Fig. 8 printed label",
+      "quote": "CG4 0.11 pF"
+    },
+    {
+      "id": "E31",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III-B",
+      "quote": "The test structure was designed for a characteristic impedance of 27.5 Ω, the same impedance used for impedance matching in the PA."
+    },
+    {
+      "id": "E02",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Fig. 7 printed label",
+      "quote": "R1 2.7 Ω"
+    },
+    {
+      "id": "E32",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Fig. 7 printed label",
+      "quote": "R2 1 kΩ"
+    },
+    {
+      "id": "E33",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Fig. 7 printed label",
+      "quote": "C1 2 pF"
+    },
+    {
+      "id": "E34",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. III-F",
+      "quote": "The simulated Rollett stability factor [20] K of the amplifier was greater than 30 for all frequencies between dc and 65 GHz."
+    },
+    {
+      "id": "E35",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "As shown in Fig. 10, the chip occupies an area of 0.7 mm × 1.8 mm including pads."
+    },
+    {
+      "id": "E36",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "As shown in Fig. 12, at 24 GHz the amplifier has a small-signal gain of 7 dB and can produce 14.5 dBm of output power, while drawing 100 mA from a 2.8 V supply."
+    },
+    {
+      "id": "E37",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "The corresponding peak drain efficiency is 11%."
+    },
+    {
+      "id": "E38",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "The output-referred 1 dB compression point is 11 dBm."
+    },
+    {
+      "id": "E03",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE II",
+      "quote": "Frequency | 24GHz"
+    },
+    {
+      "id": "E6",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE II",
+      "quote": "Output 3rd-Order Intercept Point (OIP3) | 14dBm"
+    },
+    {
+      "id": "E7",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE II",
+      "quote": "Peak PAE | 6.5%"
+    },
+    {
+      "id": "E8",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE II",
+      "quote": "3dB bandwidth | 3.1GHz"
+    },
+    {
+      "id": "E9",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE II",
+      "quote": "Small-Signal Gain | 7dB"
+    },
+    {
+      "id": "E10",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE II",
+      "quote": "Max. S11 @ 24GHz ~ 24.25GHz | −6.9dB"
+    },
+    {
+      "id": "E11",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE II",
+      "quote": "Max. S22 @ 24GHz ~ 24.25GHz | −16dB"
+    },
+    {
+      "id": "E12",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE II",
+      "quote": "Current Consumption @ 2.8V | 100mA"
+    },
+    {
+      "id": "E04",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "TABLE II",
+      "quote": "Max. S12 @ 15GHz ~ 35GHz | −40dB"
+    },
+    {
+      "id": "E13",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. IV",
+      "quote": "Measured S12 of the amplifier across the 15–35-GHz band is lower than −38 dB."
+    },
+    {
+      "id": "E05",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III-B",
+      "quote": "To characterize the substrate-shielded CPW structure, a separate test structure was fabricated in the same process as the amplifier."
+    },
+    {
+      "id": "E14",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "EM Simulation Attenuation constant (α) | 0.5dB/mm"
+    },
+    {
+      "id": "E15",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "Wideband model from Measurement Results Attenuation constant (α) | 1dB/mm"
+    },
+    {
+      "id": "E16",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "EM Simulation Characteristic impedance (Z0) | 27.5Ω"
+    },
+    {
+      "id": "E17",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "Wideband model from Measurement Results Characteristic impedance (Z0) | 27.5Ω"
+    },
+    {
+      "id": "E18",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "EM Simulation Effective relative permittivity (εr,eff) | 18.7"
+    },
+    {
+      "id": "E19",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "TABLE I",
+      "quote": "Wideband model from Measurement Results Effective relative permittivity (εr,eff) | 18"
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "test conditions: temperature",
+      "reason": "not_stated",
+      "note": "No stated bench temperature or named process corner."
+    },
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "No stated bench temperature or named process corner."
+    },
+    {
+      "field": "objectives: power",
+      "reason": "not_stated",
+      "note": "No explicit total power value is supplied. Stated voltage and current are retained separately; no product is calculated."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/1501990.pdf",
+    "annotator": "AI-assisted reference extraction / 2026-11-25; First Pass completion and review checkboxes confirmed by user / 2026-11-29",
+    "verification": {
+      "Manual extraction completed": false,
+      "Values, units and classification checked": false,
+      "Evidence and missing information checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'output impedance (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 1,
+          "page": 1,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "output impedance (not in list)",
+          "printed_value": "50",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'CMOS' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 0,
+          "page": 2,
+          "rules": [
+            "single_design"
+          ],
+          "name_as_written": "process",
+          "printed_value": "CMOS"
+        }
+      }
+    ],
+    "features": [
+      "inequality",
+      "long_worksheet",
+      "no_metric_id",
+      "single_design",
+      "text_value",
+      "w_l_value"
+    ],
+    "corrections": []
+  }
+}

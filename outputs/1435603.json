@@ -1,0 +1,383 @@
+{
+  "source": {
+    "paper_id": "1435603",
+    "title": "A Low-Voltage Folded-Switching Mixer in 0.18-µm CMOS",
+    "doi": "10.1109/JSSC.2005.848034",
+    "year": 2005
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "mixer",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 2",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "noise figure",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 13.9,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "13.9 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "voltage gain",
+      "metric_id": "conversion_gain",
+      "operator": "=",
+      "value": 11.9,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "11.9 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e4",
+        "e6",
+        "e7",
+        "e8"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": "=",
+      "value": -3.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "− 3 dBm",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e4",
+        "e6",
+        "e8",
+        "e9"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "power consumption",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.0032,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "3.2 mW",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e4",
+        "e6",
+        "e8",
+        "e13"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "NF",
+      "metric_id": "noise_figure",
+      "operator": "=",
+      "value": 12.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "12 dB",
+      "conditions": "Vdd = 1·�V and SSB �� = 1�·�dB at Vdd = 1 V",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "e15"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 1.8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.18-µm",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "technology",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "vdd",
+      "operator": "=",
+      "value": 1.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "1 V",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e2",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e10",
+        "e11",
+        "e12",
+        "e13",
+        "e14",
+        "e15",
+        "e16"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "load_resistance",
+      "operator": "=",
+      "value": 1000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Ω",
+      "raw": "1 kΩ",
+      "status": "stated",
+      "evidence_ids": [
+        "e17"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "both",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Abstract",
+      "quote": "The mixer is designed and implemented in 0.18-µ m CMOS technology with metal–insulator–metal (MIM) capacitors as an op- tion."
+    },
+    {
+      "id": "e2",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. II",
+      "quote": "Finally, the minimal supply voltage (Vdd,��n ), at which this mixer can operate, is expressed as Typical value of V� in 0.18- µm CMOS is in the range of 500 mV."
+    },
+    {
+      "id": "e3",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. VI",
+      "quote": "This mixer is designed and implemented in 0.18-µ m CMOS technology."
+    },
+    {
+      "id": "e4",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Abstract",
+      "quote": "At 2.4 GHz a single side band (SSB) noise ﬁgure of 13.9 dB, a voltage gain of 11.9 dB and an IIP3 of − 3 dBm are measured at a supply voltage of 1 V and with a power consumption of only 3.2 mW."
+    },
+    {
+      "id": "e5",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "For LO frequency of 2.4 GHz, a single side band (SSB) NF of 12.9 dB is measured at a supply voltage of 1.8 V and a SSB NF of 13.9 dB at a supply voltage of 1 V."
+    },
+    {
+      "id": "e6",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Abstract",
+      "quote": "At a supply voltage of 1.8 V, an SSB noise ﬁgure of 12.9 dB, a voltage gain of 16 dB and an IIP3 of 1 dBm are measured at a power consumption of 8.1 mW."
+    },
+    {
+      "id": "e7",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. VI",
+      "quote": "The main advantages of the proposed new mixer topology are high voltage gain (15.7 dB), moderate noise ﬁgure (12.9 dB), moderate linearity (���� = 1 dBm), operation at low supply voltages (Vdd = 1 V), and simplicity since common-mode feedback is not necessary."
+    },
+    {
+      "id": "e8",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. I",
+      "quote": "The performance of double-balanced switching mixers is nor- mally sufﬁcient for a majority of applications (typically noise ﬁgure (NF) of 10 dB, voltage gain of 10 dB and IIP3 of 1 dBm at power dissipation levels of 6 mW) [1]."
+    },
+    {
+      "id": "e9",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "At Vdd = 1·� V, a measured and simulated IIP3 are 1 dBm and 0 dBm, respectively."
+    },
+    {
+      "id": "e10",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. I",
+      "quote": "This mixer can operate at a supply voltage of 1 V and still offer good performance."
+    },
+    {
+      "id": "e11",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. I",
+      "quote": "Therefore, at a low voltage supply (for example at Vdd = 1 V) the voltage drops, across the load resistors, the switching transistors and the tran- sistors in the transconductor become critical."
+    },
+    {
+      "id": "e12",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. II",
+      "quote": "From (3), it is clear that the minimum supply voltage (Vdd,��n) must be higher than 1 V."
+    },
+    {
+      "id": "e13",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "Total dissipation of the IC is 8.1 mW at a supply voltage (V dd) of 1.8 V and 3.2 mW at a supply voltage of 1 V."
+    },
+    {
+      "id": "e14",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "Measured and simulated voltage gain at supply voltages of 1 V and 1.8 V versus frequency are shown in Fig. 7."
+    },
+    {
+      "id": "e15",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "The measured values for the NF cor- responds very well to the simulated results: SSB �� = 12 dB at Vdd = 1·� V and SSB �� = 1�·� dB at Vdd = 1 V."
+    },
+    {
+      "id": "e16",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "Fig. 8 shows a measured IIP3 at a supply voltage of 1 V."
+    },
+    {
+      "id": "e17",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "The noise ﬁgure (NF) is measured and simulated at an IF of 1 MHz with a 50 Ω source resistance and 1 kΩ load resistance, and with a differential LO voltage swing of 500 mVp ."
+    },
+    {
+      "id": "e0",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Fig. 2 caption",
+      "quote": "Fig. 2(b)]. By replacing the resistor R"
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

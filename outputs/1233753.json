@@ -1,0 +1,558 @@
+{
+  "source": {
+    "paper_id": "1233753",
+    "title": "A Highly Linear 125-MHz CMOS Switched-Resistor Programmable-Gain Amplifier",
+    "doi": "10.1109/JSSC.2003.817665",
+    "year": 2003
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "pga_vga",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 5",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "voltage gain",
+      "metric_id": "gain",
+      "operator": "range",
+      "value": {
+        "min": 0.0,
+        "max": 19.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "0 to 19 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e7",
+        "e8",
+        "e9",
+        "e10",
+        "e11",
+        "e12",
+        "e13",
+        "e14"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "=",
+      "value": 125000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "125MHz",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e7",
+        "e9",
+        "e15",
+        "e16"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.021,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "21 mW",
+      "conditions": "a 3.3-V supply",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e17",
+        "e18"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "dc gain",
+      "metric_id": "dc_gain",
+      "operator": "=",
+      "value": 94.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "94 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e22"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.0066,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "6.6 mW",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e18"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "gain error",
+      "metric_id": "gain_error",
+      "operator": "=",
+      "value": 1.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "1 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e11"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "IM3",
+      "metric_id": "im3",
+      "operator": "=",
+      "value": -86.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "−86 dB",
+      "conditions": "10 MHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e24",
+        "e25"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "IIP3",
+      "metric_id": "iip3",
+      "operator": "=",
+      "value": 12.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "12 dBm",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e13"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Input Referred Noise",
+      "metric_id": "input_noise",
+      "operator": "=",
+      "value": 8.630000000000002e-09,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/√Hz",
+      "raw": "8.63 nV/√Hz",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e14",
+        "e26"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Current",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 0.0064,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "6.4 mA",
+      "conditions": "Total",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e27"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 3.5e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.35-µm",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "technology",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "vdd",
+      "operator": "=",
+      "value": 3.3,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "3.3 V",
+      "status": "stated",
+      "evidence_ids": [
+        "e17",
+        "e18",
+        "e19"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "load_capacitance",
+      "operator": "=",
+      "value": 2e-12,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "F",
+      "raw": "2 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "e23"
+      ]
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "main",
+      "name": "CL",
+      "kind": "capacitance",
+      "component_ref": "CL",
+      "value": 2e-12,
+      "unit": "F",
+      "raw": "2 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "e23"
+      ]
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": "measured",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "A highly linear programmable-gain amplifier (PGA) is fabricated using a 0.35-µ m CMOS technology."
+    },
+    {
+      "id": "e2",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "Neglecting terms whose order is higher than three, the mobility reduction caused by voltage Vds can be also expressed as is the carrier mobility when Vds ≈ 0 and �� is the critical electric field which is approximately 6.09 MV/m for the 0.35-µ m CMOS technology used in this paper."
+    },
+    {
+      "id": "e3",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "N-channel MOSFETs from a standard 0.35-µ m CMOS technology are measured."
+    },
+    {
+      "id": "e4",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. V",
+      "quote": "A PGA test chip was fabricated in a standard 0.35- µm CMOS technology."
+    },
+    {
+      "id": "e5",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. VI",
+      "quote": "A PGA has been designed and fabricated using a standard 0.35-µ m CMOS technology."
+    },
+    {
+      "id": "e6",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work | Technology | 0.35 m CMOS"
+    },
+    {
+      "id": "e7",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The PGA has a voltage gain varying from 0 to 19 dB, while maintaining a constant bandwidth of 125 MHz."
+    },
+    {
+      "id": "e8",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The voltage gain can be varied from 0 to 19 dB."
+    },
+    {
+      "id": "e9",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. VI",
+      "quote": "The PGA has a voltage gain varying from 0 to 19 dB, while maintaining a constant band- width of 125 MHz."
+    },
+    {
+      "id": "e10",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The switched resistors are weighted to obtain a dB-linear gain step with a step size of 2 dB."
+    },
+    {
+      "id": "e11",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The maximum gain error is 1 dB at 20-dB gain setting."
+    },
+    {
+      "id": "e12",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The variation of the IM3 for different gain settings is less than 5 dB over the 0–80-MHz frequency range for 1-Vpp output."
+    },
+    {
+      "id": "e13",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The IIP3 are 35 and 12 dBm for 0 and 19 dB gain settings, respectively."
+    },
+    {
+      "id": "e14",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The input-referred noise is 8.63 nV/√ Hz for 19-dB gain."
+    },
+    {
+      "id": "e15",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work | Bandwidth | 125MHz"
+    },
+    {
+      "id": "e16",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The PGA maintains a constant bandwidth of 125 MHz over the entire gain range, while driving 2-pF capacitive loads."
+    },
+    {
+      "id": "e17",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The circuit dissipates 21 mW from a 3.3-V supply."
+    },
+    {
+      "id": "e18",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. V",
+      "quote": "Power dissipation is 21 mW from a 3.3-V supply, of which 6.6 mW is consumed by the two input voltage buffers."
+    },
+    {
+      "id": "e19",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work | Supply Voltage | 3.3 V"
+    },
+    {
+      "id": "e22",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "The dc gain of the voltage-mode operational amplifier (opamp) is 94 dB, which is enough to suppress the distortions caused by the opamp itself."
+    },
+    {
+      "id": "e23",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "Simulation shows that, with C�1 = C�2 = 0·� pF and CL = 2 pF, the compensation capacitors can improve the linearity by 3 dB, comparing with the traditional Miller compensation."
+    },
+    {
+      "id": "e24",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "With 2-Vpp output, the IM3 are −74 and −86 dB at 10 MHz, respectively."
+    },
+    {
+      "id": "e25",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. VI",
+      "quote": "With 2-Vpp output, the IM3 are −74 and −86 dB at 10 MHz, respectively."
+    },
+    {
+      "id": "e26",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work | Input Referred Noise | 8.63 nV/√Hz"
+    },
+    {
+      "id": "e27",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "TABLE I",
+      "quote": "This Work | Total Current | 6.4 mA"
+    },
+    {
+      "id": "e0",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 5 caption",
+      "quote": "Fig. 5(a) [14]. The overall voltage gain is equal to the ratios of"
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.gain_range",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+{
+  "source": {
+    "paper_id": "ieee_10546477",
+    "title": "A Compact E-Band Load-Modulation Balanced Power Amplifier in 65-nm CMOS",
+    "doi": "10.1109/JSSC.2024.3404610",
+    "year": 2024
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "pa",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 1",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "PAE",
+      "metric_id": "pae",
+      "operator": "=",
+      "value": 34.9,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "%",
+      "raw": "34.9%",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Psat",
+      "metric_id": "psat",
+      "operator": "=",
+      "value": 22.1,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "22.1-dBm",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e9"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "OP1dB",
+      "metric_id": "p1db_out",
+      "operator": "=",
+      "value": 21.1,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "21.1-dBm",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "power gain",
+      "metric_id": "power_gain",
+      "operator": "=",
+      "value": 17.8,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "17.8-dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e4",
+        "e10"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "core area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 2.8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.28 mm2",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e11",
+        "e12"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "3-dB bandwidth",
+      "metric_id": "bandwidth_3db",
+      "operator": "=",
+      "value": 1600000000.0,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "about 1.6 GHz",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e13",
+        "e14"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "S22",
+      "metric_id": "s22",
+      "operator": "<=",
+      "value": -10.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "below −10 dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e15"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "rate",
+      "metric_id": "sample_rate",
+      "operator": "<=",
+      "value": 67000000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "up to 67-GHz",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e16"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "EVM",
+      "metric_id": "evm",
+      "operator": "=",
+      "value": -31.1,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "−31.1-dB",
+      "conditions": null,
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e17",
+        "e18"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "average output power",
+      "metric_id": "output_power",
+      "operator": "=",
+      "value": 11.2,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBm",
+      "raw": "11.2 dBm",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e18"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "EVM",
+      "metric_id": "evm",
+      "operator": "<=",
+      "value": -28.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "lower than −28-dB",
+      "conditions": "60 to 65-GHz",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e19"
+      ]
+    }
+  ],
+  "constraints": [],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "both",
+    "corner": null,
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": []
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The proposed LMBA achieves a measured peak power-added efficiency (PAE) of 34.9%, a saturated output power (Psat) of 22.1-dBm, and an OP1dB of 21.1-dBm with a maximum power gain of 17.8-dB."
+    },
+    {
+      "id": "e2",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. III",
+      "quote": "At 65 GHz the PA achieves a measured PAE max of 34.9% with 22.1 dBm Psat and 30.9% PAE at 21.2 dBm OP1dB."
+    },
+    {
+      "id": "e3",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. III",
+      "quote": "At 70 GHz the PA achieves a measured PAE max of 34.6% with 22.1 dBm Psat and 30.1% PAE at 21.1 dBm OP1dB."
+    },
+    {
+      "id": "e4",
+      "page": 10,
+      "pages": [
+        10
+      ],
+      "locator": "Sec. IV",
+      "quote": "The proposed PA achieves a measured PAE of 34.9%, a Psat of 22.1-dBm, and an OP1dB of 21.1-dBm with a maximum power gain of 17.8- dB."
+    },
+    {
+      "id": "e5",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "At 6 dB power back-off (PBO) from Psat, the PA achieves a PAE of 12.1%."
+    },
+    {
+      "id": "e6",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. III",
+      "quote": "At 6 dB PBO from Psat, the PA achieves a PAE of 12.1%."
+    },
+    {
+      "id": "e7",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. III",
+      "quote": "At 6 dB PBO from Psat, the PA achieves a PAE of 12.2%."
+    },
+    {
+      "id": "e8",
+      "page": 10,
+      "pages": [
+        10
+      ],
+      "locator": "Sec. IV",
+      "quote": "At 6 dB PBO from Psat, the LMBA achieves a PAE of 12.1%."
+    },
+    {
+      "id": "e9",
+      "page": 7,
+      "pages": [
+        7,
+        8
+      ],
+      "locator": "Sec. III",
+      "quote": "Over a frequency range of 58–74 GHz, the PA achieves a saturated output power (Psat) > 21.2 dBm and peak PAE (PAEmax) > 31.7%."
+    },
+    {
+      "id": "e10",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. III",
+      "quote": "The presented PA achieves a maximum small-signal gain (S21) of 17.8-dB at a frequency of 70-GHz."
+    },
+    {
+      "id": "e11",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "The core area of the PA is only 0.28 mm2."
+    },
+    {
+      "id": "e12",
+      "page": 10,
+      "pages": [
+        10
+      ],
+      "locator": "Sec. III",
+      "quote": "Benefiting from the proposed phase compensation technique and optimized layout floorplan combined with the CTL-based matching technique, the proposed LMBA achieved the highest PAEmax, output power, and PAE@6-dB PBO, supporting up to 256-QAM modulation scheme with the excellent data rate, while the core area is only 0.28 mm2."
+    },
+    {
+      "id": "e13",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. II",
+      "quote": "The 3-dB bandwidth of the frequency response is about 1.6 GHz."
+    },
+    {
+      "id": "e14",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. III",
+      "quote": "The corresponding 3-dB small-signal bandwidth of the amplifier is from 57.7 to 74.5-GHz, which is also shown in Fig. 18."
+    },
+    {
+      "id": "e15",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. III",
+      "quote": "Due to the balanced structure, S22 is well below −10 dB over the entire bandwidth."
+    },
+    {
+      "id": "e16",
+      "page": 10,
+      "pages": [
+        10
+      ],
+      "locator": "Sec. III",
+      "quote": "Limited by the testing equipment, the maxi- mum baud rate is up to 600-MSym/s and the maximum carrier frequency is up to 67-GHz."
+    },
+    {
+      "id": "e17",
+      "page": 10,
+      "pages": [
+        10
+      ],
+      "locator": "Sec. III",
+      "quote": "For a 64- QAM signal with a baud rate of 600-MSym/s (3.6 Gb/s), the PA achieves a Pavg of 13.1-dBm with a PAEavg of 8.1% with an EVM of −31.1-dB."
+    },
+    {
+      "id": "e18",
+      "page": 10,
+      "pages": [
+        10
+      ],
+      "locator": "Sec. III",
+      "quote": "The average output power is 11.2 dBm with an efficiency of 4.1% at an EVM of −29.9 dB."
+    },
+    {
+      "id": "e19",
+      "page": 10,
+      "pages": [
+        10
+      ],
+      "locator": "Sec. III",
+      "quote": "EVM is lower than −28-dB from 60 to 65-GHz."
+    },
+    {
+      "id": "e0",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Fig. 1 caption",
+      "quote": "Fig. 1."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "constraints.process",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "constraints.vdd",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "simulation_conditions.corner",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.power",
+      "reason": "only_in_plot",
+      "note": "shown only in a result plot"
+    }
+  ]
+}

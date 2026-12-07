@@ -1,0 +1,1168 @@
+{
+  "source": {
+    "paper_id": "1408085",
+    "title": "Ultra-Low-Voltage High-Performance CMOS VCOs Using Transformer Feedback",
+    "doi": "10.1109/JSSC.2005.843614",
+    "year": 2005
+  },
+  "designs": [
+    {
+      "variant": "D1",
+      "role": "proposed",
+      "description": "PMOS VCO with two single-ended transformers",
+      "circuit_type": "vco",
+      "function": "Low-voltage RF oscillation for wireless frequency synthesis.",
+      "topology_ref": {
+        "value": "D1: PMOS transformer-feedback LC VCO with two single-ended transformers. D2: NMOS transformer-feedback LC VCO with a differential transformer.",
+        "structures": null,
+        "figure": "Fig. 3(a)",
+        "evidence_ids": [
+          "E01",
+          "E6"
+        ]
+      }
+    },
+    {
+      "variant": "D2",
+      "role": "proposed",
+      "description": "NMOS VCO with one differential transformer and accumulation-mode varactor",
+      "circuit_type": "vco",
+      "function": "Low-voltage RF oscillation for wireless frequency synthesis.",
+      "topology_ref": {
+        "value": "D1: PMOS transformer-feedback LC VCO with two single-ended transformers. D2: NMOS transformer-feedback LC VCO with a differential transformer.",
+        "structures": null,
+        "figure": "Fig. 3(a)",
+        "evidence_ids": [
+          "E01",
+          "E6"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "all",
+      "metric": "phase noise",
+      "metric_id": "phase_noise",
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Low phase noise and power at supplies approaching or below threshold",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E6"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 1,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "phase noise",
+        "printed_value": "minimize",
+        "metric_match": "phase noise"
+      }
+    },
+    {
+      "variant": "all",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Low phase noise and power at supplies approaching or below threshold",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E6"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 1,
+        "page": 1,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "power",
+        "printed_value": "minimize",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "D1",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 7.6e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.76 mm²",
+      "conditions": "Including pads; fabricated layout; no area calculated; source metric: Design 1 area",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E27",
+        "E7",
+        "E8",
+        "E9",
+        "E10"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "D1 area",
+        "printed_value": "0.76",
+        "metric_match": "area"
+      }
+    },
+    {
+      "variant": "D1",
+      "metric": "phase noise",
+      "metric_id": "phase_noise",
+      "operator": "=",
+      "value": -128.6,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBc/Hz",
+      "raw": "-128.6 dBc/Hz",
+      "conditions": "1 MHz offset from 1.38 GHz, VDD 0.35 V; source metric: Design 1 phase noise",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E27",
+        "E7",
+        "E8",
+        "E9",
+        "E10"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "D1 phase noise",
+        "printed_value": "-128.6",
+        "metric_match": "phase noise"
+      }
+    },
+    {
+      "variant": "D1",
+      "metric": "supply pushing",
+      "metric_id": "supply_pushing",
+      "operator": "=",
+      "value": -230000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz/V",
+      "raw": "-230 MHz/V",
+      "conditions": "Measured / simulated respectively, Fig. 12",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E27",
+        "E7",
+        "E8",
+        "E9",
+        "E10"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "D1 supply pushing",
+        "printed_value": "-230",
+        "metric_match": "supply pushing"
+      }
+    },
+    {
+      "variant": "D1",
+      "metric": "supply pushing",
+      "metric_id": "supply_pushing",
+      "operator": "=",
+      "value": -383000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz/V",
+      "raw": "-383 MHz/V",
+      "conditions": "Measured / simulated respectively, Fig. 12",
+      "origin": "simulated",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E27",
+        "E7",
+        "E8",
+        "E9",
+        "E10"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 3,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "D1 supply pushing",
+        "printed_value": "-383",
+        "metric_match": "supply pushing"
+      }
+    },
+    {
+      "variant": "D2",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 2.3e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.23 mm²",
+      "conditions": "Excluding pads; fabricated layout; no area calculated; source metric: Design 2 area",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E28",
+        "E29",
+        "E30",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 4,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "D2 area",
+        "printed_value": "0.23",
+        "metric_match": "area"
+      }
+    },
+    {
+      "variant": "D2",
+      "metric": "tuning range",
+      "metric_id": "tuning_range",
+      "operator": "range",
+      "value": {
+        "min": 3650000000.0,
+        "max": 3760000000.0
+      },
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "3.65 to 3.76 GHz",
+      "conditions": "0–0.5 V control, 3.0%; full 1.8-V control yields 8.4%; source metric: Design 2 tuning",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E28",
+        "E29",
+        "E30",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 5,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "D2 tuning range",
+        "printed_value": "3.65 to 3.76",
+        "metric_match": "tuning range"
+      }
+    },
+    {
+      "variant": "D2",
+      "metric": "vco gain",
+      "metric_id": "vco_gain",
+      "operator": "=",
+      "value": 285000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz/V",
+      "raw": "285 MHz/V",
+      "conditions": "Tuning sensitivity; source metric: Design 2 vco gain",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E28",
+        "E29",
+        "E30",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 6,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "D2 vco gain",
+        "printed_value": "285",
+        "metric_match": "vco gain"
+      }
+    },
+    {
+      "variant": "D2",
+      "metric": "phase noise",
+      "metric_id": "phase_noise",
+      "operator": "=",
+      "value": -119.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dBc/Hz",
+      "raw": "-119 dBc/Hz",
+      "conditions": "1 MHz offset, tuning 0.2 V, supply 0.5 V; source metric: Design 2 phase noise",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E28",
+        "E29",
+        "E30",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 7,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "D2 phase noise",
+        "printed_value": "-119",
+        "metric_match": "phase noise"
+      }
+    },
+    {
+      "variant": "D1",
+      "metric": "oscillation frequency",
+      "metric_id": "oscillation_frequency",
+      "operator": "=",
+      "value": 1400000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "1.4 GHz",
+      "conditions": "Design 1 / Design 2",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 8,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "D1 oscillation frequency",
+        "printed_value": "1.4",
+        "metric_match": "oscillation frequency"
+      }
+    },
+    {
+      "variant": "D2",
+      "metric": "oscillation frequency",
+      "metric_id": "oscillation_frequency",
+      "operator": "=",
+      "value": 3800000000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "Hz",
+      "raw": "3.8 GHz",
+      "conditions": "Design 1 / Design 2",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 9,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "D2 oscillation frequency",
+        "printed_value": "3.8",
+        "metric_match": "oscillation frequency"
+      }
+    },
+    {
+      "variant": "D1",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.00146,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "1460 µW",
+      "conditions": "supply voltage = 0.35 V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 10,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "D1 power",
+        "printed_value": "1460",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "D2",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.00057,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "570 µW",
+      "conditions": "supply voltage = 0.5 V",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 11,
+        "page": 3,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "D2 power",
+        "printed_value": "570",
+        "metric_match": "power"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "all",
+      "parameter": "process",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E6"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "process",
+        "printed_value": "CMOS"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'CMOS' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "all",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 1.8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.18 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E6"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "0.18"
+      }
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "D1",
+      "name": "inductance",
+      "kind": "inductance",
+      "component_ref": "Ld",
+      "value": 2.6e-09,
+      "unit": "H",
+      "raw": "2.6 nH",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E27",
+        "E7",
+        "E8",
+        "E9",
+        "E10"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "D1 inductance",
+        "printed_value": "2.6"
+      }
+    },
+    {
+      "variant": "D1",
+      "name": "inductance",
+      "kind": "inductance",
+      "component_ref": "Ls",
+      "value": 5.5e-10,
+      "unit": "H",
+      "raw": "0.55 nH",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E27",
+        "E7",
+        "E8",
+        "E9",
+        "E10"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "D1 inductance",
+        "printed_value": "0.55"
+      }
+    },
+    {
+      "variant": "D2",
+      "name": "inductance",
+      "kind": "inductance",
+      "component_ref": "Ld",
+      "value": 7.74e-09,
+      "unit": "H",
+      "raw": "7.74 nH",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E28",
+        "E29",
+        "E30",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "D2 inductance",
+        "printed_value": "7.74"
+      }
+    },
+    {
+      "variant": "D2",
+      "name": "inductance",
+      "kind": "inductance",
+      "component_ref": "Ls",
+      "value": 1.65e-09,
+      "unit": "H",
+      "raw": "1.65 nH",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E28",
+        "E29",
+        "E30",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "D2 inductance",
+        "printed_value": "1.65"
+      }
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": null,
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Analysis Type",
+        "value": "Not stated",
+        "evidence_ids": [
+          "E02",
+          "E27",
+          "E7",
+          "E8",
+          "E9",
+          "E10"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Design 1 bench: Buffered to 50 Ω with open-drain common-source PMOS; spectrum analyzer.",
+        "evidence_ids": [
+          "E02",
+          "E27",
+          "E7",
+          "E8",
+          "E9",
+          "E10"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "D1 transformer: Turns, outer / hole size, width / spacing; 3:1, 325/120 µm, 25/1 µm; as listed",
+        "evidence_ids": [
+          "E02",
+          "E27",
+          "E7",
+          "E8",
+          "E9",
+          "E10"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "D1 transformer: Primary / secondary inductance; 2.6 / 0.55; nH, measured",
+        "evidence_ids": [
+          "E02",
+          "E27",
+          "E7",
+          "E8",
+          "E9",
+          "E10"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "D2 transformer: Turns, outer / hole, outer / inner widths; 5:2, 343/156 µm, 15/9 µm; as listed",
+        "evidence_ids": [
+          "E03",
+          "E28",
+          "E29",
+          "E30",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "D2 transformer: Primary / secondary inductance; 7.74 / 1.65; nH, simulated",
+        "evidence_ids": [
+          "E03",
+          "E28",
+          "E29",
+          "E30",
+          "E11",
+          "E12",
+          "E13",
+          "E14",
+          "E15"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "E02",
+      "E03",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E27",
+      "E28",
+      "E29",
+      "E30",
+      "E7",
+      "E8",
+      "E9"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "Two prototypes using the proposed TF-VCO techniques are demonstrated in a standard 0.18-µm CMOS process."
+    },
+    {
+      "id": "E6",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "Both the primary coil Ld and the secondary coil Ls are magnetically coupled to each other with a coupling factor k."
+    },
+    {
+      "id": "E02",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The total area including pads is 0.76 mm²."
+    },
+    {
+      "id": "E27",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The measured and simulated frequency sensitivities to the supply voltage are given in Fig. 12 with values of −230 and −383 MHz/V, respectively."
+    },
+    {
+      "id": "E7",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The transformer is laid out as two interwound square spirals using the top metal layer with three turns for the primary and a single turn for the secondary."
+    },
+    {
+      "id": "E8",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The transformer has an outer length of 325 µm, an inner hole length of 120 µm, a metal width of 25 µm and a spacing of 1 µm."
+    },
+    {
+      "id": "E9",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The primary and secondary self-inductances and quality factors at 1.4 GHz are measured to be 2.6 nH, 0.55 nH, 6, and 2.8, respectively, with a coupling factor of 0.66."
+    },
+    {
+      "id": "E10",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The output spectrum is given in Fig. 11 and the phase noise is measured to be −128.6 dBc/Hz at 1-MHz frequency offset from a center frequency of 1.38 GHz."
+    },
+    {
+      "id": "E03",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "Fig. 13 depicts the microphotograph with an area of 0.23 mm² excluding pads."
+    },
+    {
+      "id": "E28",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The frequency is tuned from 3.65 to 3.76 GHz by a 0–0.5-V tuning voltage which corresponds to a tuning range of 3.0%."
+    },
+    {
+      "id": "E29",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The peak VCO gain is 285 MHz/V, which is not small for a LC-type VCO designs."
+    },
+    {
+      "id": "E30",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The phase noise at 1-MHz frequency offset is −119 dBc/Hz at a 0.2-V tuning voltage."
+    },
+    {
+      "id": "E11",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "Differential coils are used in both primary and secondary coils, which have a turn ratio of 5 to 2."
+    },
+    {
+      "id": "E12",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "The transformer has an outer length of 343 µm and an inner hole length of 156 µm."
+    },
+    {
+      "id": "E13",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. V",
+      "quote": "Metal width is 15 µm for the outermost turn and 9 µm for the innermost turn."
+    },
+    {
+      "id": "E14",
+      "page": 6,
+      "pages": [
+        6,
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "The self-inductance of the primary and secondary coils and the coupling factor are simulated using FASTHENRY with values of 7.74 nH, 1.65 nH, and 0.78, respectively."
+    },
+    {
+      "id": "E15",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. V",
+      "quote": "With a full tuning voltage of 1.8 V, the tuning range increases to 8.4%."
+    },
+    {
+      "id": "E04",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Design 1 Power consumption (µW) | 1460"
+    },
+    {
+      "id": "E16",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Design 1 Supply voltage (V) | 0.35"
+    },
+    {
+      "id": "E17",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Design 1 Oscillation frequency (GHz) | 1.4"
+    },
+    {
+      "id": "E18",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Design 1 Tuning range (%) | 0"
+    },
+    {
+      "id": "E19",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Design 1 Phase noise @ 1 MHz (dBc/Hz) | −129"
+    },
+    {
+      "id": "E20",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Design 1 FOM (dB) | 190"
+    },
+    {
+      "id": "E21",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Design 2 Power consumption (µW) | 570"
+    },
+    {
+      "id": "E22",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Design 2 Supply voltage (V) | 0.5"
+    },
+    {
+      "id": "E23",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Design 2 Oscillation frequency (GHz) | 3.8"
+    },
+    {
+      "id": "E24",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Design 2 Tuning range (%) | 8.4"
+    },
+    {
+      "id": "E25",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Design 2 Phase noise @ 1 MHz (dBc/Hz) | −119"
+    },
+    {
+      "id": "E26",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Design 2 FOM (dB) | 193"
+    },
+    {
+      "id": "E05",
+      "page": 7,
+      "pages": [
+        7,
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "The two proposed TF-VCOs achieve FOMs of 189.9 and 193 dB, respectively."
+    },
+    {
+      "id": "E31",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Design 1 FOM (dB) | 190"
+    },
+    {
+      "id": "E32",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Design 2 FOM (dB) | 193"
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "test conditions: temperature",
+      "reason": "not_stated",
+      "note": "No temperature or named corner for prototype results."
+    },
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "No temperature or named corner for prototype results."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/1408085.pdf",
+    "annotator": "AI-assisted reference extraction / 2026-11-25; First Pass completion and review checkboxes confirmed by user / 2026-11-29",
+    "verification": {
+      "Manual extraction completed": false,
+      "Values, units and classification checked": false,
+      "Evidence and missing information checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'CMOS' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 0,
+          "page": 2,
+          "rules": [
+            "shared_row"
+          ],
+          "name_as_written": "process",
+          "printed_value": "CMOS"
+        }
+      }
+    ],
+    "features": [
+      "long_worksheet",
+      "name_prefix",
+      "qualitative",
+      "range",
+      "shared_row",
+      "text_value",
+      "variant_labels"
+    ],
+    "corrections": []
+  }
+}

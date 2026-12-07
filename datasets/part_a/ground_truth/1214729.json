@@ -1,0 +1,3205 @@
+{
+  "source": {
+    "paper_id": "1214729",
+    "title": "Constant-gm Constant-Slew-Rate High-Bandwidth Low-Voltage Rail-to-Rail CMOS Input Stage for VLSI Cell Libraries",
+    "doi": "10.1109/JSSC.2003.814430",
+    "year": 2003
+  },
+  "designs": [
+    {
+      "variant": "T",
+      "role": "proposed",
+      "description": "standalone transconductor, Fig. 5 (ota)",
+      "circuit_type": "ota",
+      "function": "General-purpose analog/mixed-signal VLSI cells; constant small/large-signal behavior over rail-to-rail input common-mode range. O supports high-drive/video operation.",
+      "topology_ref": {
+        "value": "Shared input stage: two nMOS differential pairs, source-follower level shifting and feedforward cancellation. T: folded-cascode load. O: T plus rail-to-rail class-AB output.",
+        "structures": "O: MO1/MO2 push-pull output; MO3/MO4 level shifter; MQ1–MQ4 replicas and MI1/MI2 static current-control loop; Miller CF and zero-nulling RF.",
+        "figure": "Fig. 5",
+        "evidence_ids": [
+          "E02",
+          "E03",
+          "E04",
+          "E10",
+          "E11",
+          "E14",
+          "E15",
+          "E16",
+          "E9"
+        ]
+      }
+    },
+    {
+      "variant": "O",
+      "role": "proposed",
+      "description": "I/O rail-to-rail op-amp, Fig. 8 (op_amp). Both fabricated; O is an application of T with an output stage, not previous work",
+      "circuit_type": "op_amp",
+      "function": "General-purpose analog/mixed-signal VLSI cells; constant small/large-signal behavior over rail-to-rail input common-mode range. O supports high-drive/video operation.",
+      "topology_ref": {
+        "value": "Shared input stage: two nMOS differential pairs, source-follower level shifting and feedforward cancellation. T: folded-cascode load. O: T plus rail-to-rail class-AB output.",
+        "structures": "O: MO1/MO2 push-pull output; MO3/MO4 level shifter; MQ1–MQ4 replicas and MI1/MI2 static current-control loop; Miller CF and zero-nulling RF.",
+        "figure": "Fig. 8",
+        "evidence_ids": [
+          "E02",
+          "E03",
+          "E04",
+          "E10",
+          "E11",
+          "E14",
+          "E15",
+          "E16",
+          "E9"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "all",
+      "metric": "transconductance variation (not in list)",
+      "metric_id": null,
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Constant gm and slew rate over full input CM range",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E14",
+        "E15"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "transconductance variation (not in list)",
+        "printed_value": "minimize",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'transconductance variation (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "slew-rate variation (not in list)",
+      "metric_id": null,
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Constant gm and slew rate over full input CM range",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E02",
+        "E14",
+        "E15"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "slew-rate variation (not in list)",
+        "printed_value": "minimize",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'slew-rate variation (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "high-frequency degradation (not in list)",
+      "metric_id": null,
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Avoid appreciably restricting high-frequency operation; avoid critical complementary-device mobility matching",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E13",
+        "E02",
+        "E14",
+        "E15"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "high-frequency degradation (not in list)",
+        "printed_value": "minimize",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'high-frequency degradation (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "all",
+      "metric": "mobility-matching dependence (not in list)",
+      "metric_id": null,
+      "operator": "minimize",
+      "value": null,
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "minimize",
+      "conditions": "Qualitative target; Avoid appreciably restricting high-frequency operation; avoid critical complementary-device mobility matching",
+      "origin": "target_stated",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E13",
+        "E02",
+        "E14",
+        "E15"
+      ],
+      "trace": {
+        "section": 3,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "mobility-matching dependence (not in list)",
+        "printed_value": "minimize",
+        "metric_match": null
+      },
+      "review": [
+        {
+          "code": "no_metric_id",
+          "blocking": false,
+          "message": "'mobility-matching dependence (not in list)' matches no metric in metric_vocabulary.csv"
+        }
+      ]
+    },
+    {
+      "variant": "T",
+      "metric": "transconductance",
+      "metric_id": "transconductance",
+      "operator": "=",
+      "value": 0.00055,
+      "approximate": false,
+      "tolerance": 2.6e-05,
+      "unit": "A/V",
+      "raw": "0.550 ± 0.026 mA/V",
+      "conditions": "Table I; rail-to-rail CM sweep; source metric: T gm,total",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 0,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "T transconductance",
+        "printed_value": "0.550 ± 0.026",
+        "metric_match": "transconductance"
+      }
+    },
+    {
+      "variant": "T",
+      "metric": "output current",
+      "metric_id": "output_current",
+      "operator": "=",
+      "value": 9.962e-05,
+      "approximate": false,
+      "tolerance": 3.77e-06,
+      "unit": "A",
+      "raw": "99.62 ± 3.77 µA",
+      "conditions": "Table I; source metric: T output limiting current",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 1,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "T output current",
+        "printed_value": "99.62 ± 3.77",
+        "metric_match": "output current"
+      }
+    },
+    {
+      "variant": "T",
+      "metric": "dc gain",
+      "metric_id": "dc_gain",
+      "operator": "=",
+      "value": 59.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "59.0 dB",
+      "conditions": "CL = 15 pF",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 2,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "T dc gain",
+        "printed_value": "59.0",
+        "metric_match": "dc gain"
+      }
+    },
+    {
+      "variant": "T",
+      "metric": "GBW",
+      "metric_id": "gbw",
+      "operator": "=",
+      "value": 5900000.0,
+      "approximate": false,
+      "tolerance": 200000.0,
+      "unit": "Hz",
+      "raw": "5.9 ± 0.2 MHz",
+      "conditions": "CL = 15 pF",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 3,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "T GBW",
+        "printed_value": "5.9 ± 0.2",
+        "metric_match": "gbw"
+      }
+    },
+    {
+      "variant": "T",
+      "metric": "phase margin",
+      "metric_id": "phase_margin",
+      "operator": "=",
+      "value": 84.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "deg",
+      "raw": "84 deg",
+      "conditions": "CL = 15 pF",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 4,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "T phase margin",
+        "printed_value": "84",
+        "metric_match": "phase margin"
+      }
+    },
+    {
+      "variant": "T",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.00342,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "3.42 mW",
+      "conditions": "Input CM = 1.5 V; 3 V supply",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E07",
+        "E43",
+        "E44"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 5,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "T power",
+        "printed_value": "3.42",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "T",
+      "metric": "PSRR",
+      "metric_id": "psrr",
+      "operator": "=",
+      "value": 54.4,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "54.4 dB",
+      "conditions": "Table I; positive supply",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 6,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "T PSRR",
+        "printed_value": "54.4",
+        "metric_match": "psrr"
+      }
+    },
+    {
+      "variant": "T",
+      "metric": "PSRR",
+      "metric_id": "psrr",
+      "operator": "=",
+      "value": 52.3,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "52.3 dB",
+      "conditions": "Table I; negative supply",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 7,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "T PSRR",
+        "printed_value": "52.3",
+        "metric_match": "psrr"
+      }
+    },
+    {
+      "variant": "T",
+      "metric": "slew rate",
+      "metric_id": "slew_rate",
+      "operator": "=",
+      "value": 6580000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/s",
+      "raw": "6.58 V/µs",
+      "conditions": "CL = 15 pF; pulse details in Sec. IV-A; rising",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E08",
+        "E45"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 8,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "T slew rate",
+        "printed_value": "6.58",
+        "metric_match": "slew rate"
+      }
+    },
+    {
+      "variant": "T",
+      "metric": "slew rate",
+      "metric_id": "slew_rate",
+      "operator": "=",
+      "value": 6410000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/s",
+      "raw": "6.41 V/µs",
+      "conditions": "CL = 15 pF; pulse details in Sec. IV-A; falling",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E08",
+        "E45"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 9,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "T slew rate",
+        "printed_value": "6.41",
+        "metric_match": "slew rate"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "dc gain",
+      "metric_id": "dc_gain",
+      "operator": "=",
+      "value": 95.1,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "95.1 dB",
+      "conditions": "load resistance = 1 MΩ; load capacitance = 15 pF",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 10,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O dc gain",
+        "printed_value": "95.1",
+        "metric_match": "dc gain"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "dc gain",
+      "metric_id": "dc_gain",
+      "operator": "=",
+      "value": 67.5,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "67.5 dB",
+      "conditions": "load resistance = 560 Ω; load capacitance = 33 pF",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 11,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O dc gain",
+        "printed_value": "67.5",
+        "metric_match": "dc gain"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "GBW",
+      "metric_id": "gbw",
+      "operator": "=",
+      "value": 17500000.0,
+      "approximate": false,
+      "tolerance": 700000.0,
+      "unit": "Hz",
+      "raw": "17.5 ± 0.7 MHz",
+      "conditions": "load resistance = 1 MΩ; load capacitance = 15 pF; source metric: O unity-gain frequency",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 12,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O GBW",
+        "printed_value": "17.5 ± 0.7",
+        "metric_match": "gbw"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "GBW",
+      "metric_id": "gbw",
+      "operator": "=",
+      "value": 14400000.0,
+      "approximate": false,
+      "tolerance": 600000.0,
+      "unit": "Hz",
+      "raw": "14.4 ± 0.6 MHz",
+      "conditions": "load resistance = 560 Ω; load capacitance = 33 pF; source metric: O unity-gain frequency",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 13,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O GBW",
+        "printed_value": "14.4 ± 0.6",
+        "metric_match": "gbw"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "phase margin",
+      "metric_id": "phase_margin",
+      "operator": "=",
+      "value": 60.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "deg",
+      "raw": "60 deg",
+      "conditions": "load resistance = 1 MΩ; load capacitance = 15 pF",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 14,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O phase margin",
+        "printed_value": "60",
+        "metric_match": "phase margin"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "phase margin",
+      "metric_id": "phase_margin",
+      "operator": "=",
+      "value": 63.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "deg",
+      "raw": "63 deg",
+      "conditions": "load resistance = 560 Ω; load capacitance = 33 pF",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 15,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O phase margin",
+        "printed_value": "63",
+        "metric_match": "phase margin"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "output swing",
+      "metric_id": "output_swing",
+      "operator": "=",
+      "value": 3.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "3.0 V",
+      "conditions": "maximum; load resistance = 1 MΩ; load capacitance = 15 pF",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 16,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O output swing",
+        "printed_value": "3.0",
+        "metric_match": "output swing"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "output swing",
+      "metric_id": "output_swing",
+      "operator": "=",
+      "value": 0.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "0.0 V",
+      "conditions": "minimum; load resistance = 1 MΩ; load capacitance = 15 pF",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 17,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O output swing",
+        "printed_value": "0.0",
+        "metric_match": "output swing"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "output swing",
+      "metric_id": "output_swing",
+      "operator": "=",
+      "value": 2.93,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "2.93 V",
+      "conditions": "maximum; load resistance = 560 Ω; load capacitance = 33 pF",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 18,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O output swing",
+        "printed_value": "2.93",
+        "metric_match": "output swing"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "output swing",
+      "metric_id": "output_swing",
+      "operator": "=",
+      "value": 0.07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "0.07 V",
+      "conditions": "minimum; load resistance = 560 Ω; load capacitance = 33 pF",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 19,
+        "page": 4,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O output swing",
+        "printed_value": "0.07",
+        "metric_match": "output swing"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "power",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.0048,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "4.80 mW",
+      "conditions": "Input CM = 1.5 V; 3 V supply; not duplicated per load",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E07",
+        "E43",
+        "E44"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 20,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O power",
+        "printed_value": "4.80",
+        "metric_match": "power"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "input noise",
+      "metric_id": "input_noise",
+      "operator": "=",
+      "value": 6.63e-08,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/√Hz",
+      "raw": "66.3 nV/√Hz",
+      "conditions": "frequency = 100 kHz; Table I; source metric: O noise",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 21,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O input noise",
+        "printed_value": "66.3",
+        "metric_match": "input noise"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "input noise",
+      "metric_id": "input_noise",
+      "operator": "=",
+      "value": 2.82e-08,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/√Hz",
+      "raw": "28.2 nV/√Hz",
+      "conditions": "frequency = 1 MHz; Table I; source metric: O noise",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 22,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O input noise",
+        "printed_value": "28.2",
+        "metric_match": "input noise"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "CMRR",
+      "metric_id": "cmrr",
+      "operator": "=",
+      "value": 70.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "70.0 dB",
+      "conditions": "Table I; minima at CM transition regions; maximum",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E07",
+        "E43",
+        "E44"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 23,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O CMRR",
+        "printed_value": "70.0",
+        "metric_match": "cmrr"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "CMRR",
+      "metric_id": "cmrr",
+      "operator": "=",
+      "value": 50.4,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "50.4 dB",
+      "conditions": "Table I; minima at CM transition regions; minimum",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E07",
+        "E43",
+        "E44"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 24,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O CMRR",
+        "printed_value": "50.4",
+        "metric_match": "cmrr"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "PSRR",
+      "metric_id": "psrr",
+      "operator": "=",
+      "value": 55.4,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "55.4 dB",
+      "conditions": "Table I; positive supply",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 25,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O PSRR",
+        "printed_value": "55.4",
+        "metric_match": "psrr"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "PSRR",
+      "metric_id": "psrr",
+      "operator": "=",
+      "value": 58.7,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "58.7 dB",
+      "conditions": "Table I; negative supply",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 26,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O PSRR",
+        "printed_value": "58.7",
+        "metric_match": "psrr"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "slew rate",
+      "metric_id": "slew_rate",
+      "operator": "=",
+      "value": 16260000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/s",
+      "raw": "16.26 V/µs",
+      "conditions": "1 MΩ ∥ 15 pF; rising",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 27,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O slew rate",
+        "printed_value": "16.26",
+        "metric_match": "slew rate"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "slew rate",
+      "metric_id": "slew_rate",
+      "operator": "=",
+      "value": 16280000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/s",
+      "raw": "16.28 V/µs",
+      "conditions": "1 MΩ ∥ 15 pF; falling",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 28,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O slew rate",
+        "printed_value": "16.28",
+        "metric_match": "slew rate"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "slew rate",
+      "metric_id": "slew_rate",
+      "operator": "=",
+      "value": 14230000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/s",
+      "raw": "14.23 V/µs",
+      "conditions": "560 Ω ∥ 33 pF; rising",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 29,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O slew rate",
+        "printed_value": "14.23",
+        "metric_match": "slew rate"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "slew rate",
+      "metric_id": "slew_rate",
+      "operator": "=",
+      "value": 13700000.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V/s",
+      "raw": "13.70 V/µs",
+      "conditions": "560 Ω ∥ 33 pF; falling",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 30,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O slew rate",
+        "printed_value": "13.70",
+        "metric_match": "slew rate"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "input voltage range",
+      "metric_id": "input_range",
+      "operator": "=",
+      "value": 2.85,
+      "approximate": true,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "~2.85 V",
+      "conditions": "1 MHz sine; CM 1.5 V; 560 Ω ∥ 33 pF; peak-to-peak; source metric: O input amplitude at 1% THD",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42",
+        "E07",
+        "E43",
+        "E44"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 31,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O input voltage range",
+        "printed_value": "~2.85",
+        "metric_match": "input voltage range"
+      }
+    },
+    {
+      "variant": "T",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 4.7e-08,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.047 mm²",
+      "conditions": "T transconductor, Fig.5; pad inclusion not stated; fabricated layout; no area calculated; source metric: T circuit area",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 32,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "T area",
+        "printed_value": "0.047",
+        "metric_match": "area"
+      }
+    },
+    {
+      "variant": "O",
+      "metric": "area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 8.1e-08,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.081 mm²",
+      "conditions": "O op-amp, Fig.8; not a separate area for each load; fabricated layout; no area calculated; source metric: O circuit area",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "E05",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22",
+        "E23",
+        "E24",
+        "E25",
+        "E26",
+        "E27",
+        "E28",
+        "E29",
+        "E30",
+        "E31",
+        "E32",
+        "E33",
+        "E34",
+        "E35",
+        "E36",
+        "E37",
+        "E38",
+        "E39",
+        "E40",
+        "E41",
+        "E42"
+      ],
+      "trace": {
+        "section": 7,
+        "row": 33,
+        "page": 5,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O area",
+        "printed_value": "0.081",
+        "metric_match": "area"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "all",
+      "parameter": "supply voltage",
+      "operator": "=",
+      "value": 3.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "3 V",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E13",
+        "E03",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "supply voltage",
+        "printed_value": "3"
+      }
+    },
+    {
+      "variant": "all",
+      "parameter": "process",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E13",
+        "E03",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "process",
+        "printed_value": "CMOS"
+      },
+      "review": [
+        {
+          "code": "text_value",
+          "blocking": false,
+          "message": "value 'CMOS' is not a single number; kept in raw"
+        }
+      ]
+    },
+    {
+      "variant": "all",
+      "parameter": "feature size",
+      "operator": "=",
+      "value": 8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.8 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E01",
+        "E13",
+        "E03",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 4,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "shared_row"
+        ],
+        "name_as_written": "feature size",
+        "printed_value": "0.8"
+      }
+    }
+  ],
+  "design_variables": [
+    {
+      "variant": "T",
+      "name": "bias current",
+      "kind": "bias_current",
+      "component_ref": "IB",
+      "value": 0.0001,
+      "unit": "A",
+      "raw": "100 µA",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 0,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "T bias current",
+        "printed_value": "100"
+      }
+    },
+    {
+      "variant": "T",
+      "name": "bias current",
+      "kind": "bias_current",
+      "component_ref": "IBS",
+      "value": 0.0001,
+      "unit": "A",
+      "raw": "100 µA",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 1,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "T bias current",
+        "printed_value": "100"
+      }
+    },
+    {
+      "variant": "T",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "MS1",
+      "value": {
+        "W": 4e-05,
+        "L": 1e-06
+      },
+      "unit": "m",
+      "raw": "40/1 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 2,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "T transistor size",
+        "printed_value": "40/1"
+      }
+    },
+    {
+      "variant": "T",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "MS3",
+      "value": {
+        "W": 4e-05,
+        "L": 1e-06
+      },
+      "unit": "m",
+      "raw": "40/1 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 3,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "T transistor size",
+        "printed_value": "40/1"
+      }
+    },
+    {
+      "variant": "T",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M1N",
+      "value": {
+        "W": 5e-05,
+        "L": 1e-06
+      },
+      "unit": "m",
+      "raw": "50/1 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 4,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "T transistor size",
+        "printed_value": "50/1"
+      }
+    },
+    {
+      "variant": "T",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M2N",
+      "value": {
+        "W": 5e-05,
+        "L": 1e-06
+      },
+      "unit": "m",
+      "raw": "50/1 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 5,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "T transistor size",
+        "printed_value": "50/1"
+      }
+    },
+    {
+      "variant": "T",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M1NS",
+      "value": {
+        "W": 5e-05,
+        "L": 1e-06
+      },
+      "unit": "m",
+      "raw": "50/1 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 6,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "T transistor size",
+        "printed_value": "50/1"
+      }
+    },
+    {
+      "variant": "T",
+      "name": "transistor size",
+      "kind": "transistor_W_L",
+      "component_ref": "M2NS",
+      "value": {
+        "W": 5e-05,
+        "L": 1e-06
+      },
+      "unit": "m",
+      "raw": "50/1 µm",
+      "status": "stated",
+      "evidence_ids": [
+        "E03",
+        "E9",
+        "E10",
+        "E11"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 7,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "T transistor size",
+        "printed_value": "50/1"
+      }
+    },
+    {
+      "variant": "O",
+      "name": "bias current",
+      "kind": "bias_current",
+      "component_ref": "IB",
+      "value": 0.0001,
+      "unit": "A",
+      "raw": "100 µA",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E16"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 8,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O bias current",
+        "printed_value": "100"
+      }
+    },
+    {
+      "variant": "O",
+      "name": "bias current",
+      "kind": "bias_current",
+      "component_ref": "IOB,Q",
+      "value": 0.0002,
+      "unit": "A",
+      "raw": "200 µA",
+      "status": "stated",
+      "evidence_ids": [
+        "E04",
+        "E16"
+      ],
+      "trace": {
+        "section": 5,
+        "row": 9,
+        "page": 2,
+        "rules": [
+          "name_prefix"
+        ],
+        "name_as_written": "O bias current",
+        "printed_value": "200"
+      }
+    }
+  ],
+  "simulation_conditions": {
+    "source_type": null,
+    "corner": "Not stated",
+    "temperature_C": null,
+    "analysis": [
+      "dc",
+      "ac",
+      "tran"
+    ],
+    "other": [
+      {
+        "parameter": "Temperature",
+        "value": "Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Source Type: Both: T/O experimental measurements; shared input-stage Monte Carlo simulations separately scoped.",
+        "evidence_ids": [
+          "E01",
+          "E13",
+          "E03",
+          "E9",
+          "E10",
+          "E11",
+          "E06",
+          "E12"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Temperature: Not stated",
+        "evidence_ids": []
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Process Corner: No named corner; Monte Carlo uses Gaussian process-parameter mismatch around typical values, not a TT corner declaration.",
+        "evidence_ids": [
+          "E06",
+          "E12"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Analysis Type: DC transfer/common-mode sweep; frequency response; transient response; THD; mismatch Monte Carlo (shared input stage).",
+        "evidence_ids": [
+          "E03",
+          "E9",
+          "E10",
+          "E11",
+          "E07",
+          "E43",
+          "E44"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Other Conditions: T: CL = 15 pF. O: 1 MΩ ∥ 15 pF or 560 Ω ∥ 33 pF, kept separate. Table I: VDD = 3 V, IB = 100 µA. Power measured at input CM = 1.5 V.",
+        "evidence_ids": [
+          "E05",
+          "E17",
+          "E18",
+          "E19",
+          "E20",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32",
+          "E33",
+          "E34",
+          "E35",
+          "E36",
+          "E37",
+          "E38",
+          "E39",
+          "E40",
+          "E41",
+          "E42",
+          "E07",
+          "E43",
+          "E44"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "Additional topology references: T: Fig. 5, PDF p.5. O: Fig. 8(a)/(b), PDF p.7. Shared input/FF section: Fig. 2, PDF p.3.",
+        "evidence_ids": [
+          "E02",
+          "E14",
+          "E15",
+          "E03",
+          "E9",
+          "E10",
+          "E11",
+          "E04",
+          "E16"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "O current-control scale factor — m; MQ/MO replicas: 10 ratio",
+        "evidence_ids": [
+          "E04",
+          "E16"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "O frequency compensation — CF / RF: Not stated F / Ω",
+        "evidence_ids": [
+          "E04",
+          "E16"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "T permitted IBS range: 50 to 350 µA; applies to 40/1 µm input level-shifter sizing",
+        "evidence_ids": [
+          "E03",
+          "E9",
+          "E10",
+          "E11"
+        ]
+      },
+      {
+        "parameter": "Other Conditions",
+        "value": "O input amplitude at 1% THD: Out of range; 1 MHz; 1 MΩ ∥ 15 pF; numerical threshold not supplied",
+        "evidence_ids": [
+          "E05",
+          "E17",
+          "E18",
+          "E19",
+          "E20",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32",
+          "E33",
+          "E34",
+          "E35",
+          "E36",
+          "E37",
+          "E38",
+          "E39",
+          "E40",
+          "E41",
+          "E42"
+        ]
+      }
+    ],
+    "evidence_ids": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "E28",
+      "E29",
+      "E30",
+      "E31",
+      "E32",
+      "E33",
+      "E34",
+      "E35",
+      "E36",
+      "E37",
+      "E38",
+      "E39",
+      "E40",
+      "E41",
+      "E42",
+      "E43",
+      "E44",
+      "E9"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "Based on the proposed input stage, a transconductor with rail-to-rail input common-mode range and an input/output rail-to-rail operational amplifier were developed."
+    },
+    {
+      "id": "E13",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "Both cells were designed to operate with a 3-V single supply and fabricated in standard 0.8-µm CMOS technology."
+    },
+    {
+      "id": "E02",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. I",
+      "quote": "Moving these requirements to a circuit-level point of view, first, a constant transconductance is needed to maintain the gain-bandwidth product and, hence, the small-signal behavior constant over the entire input CM range."
+    },
+    {
+      "id": "E14",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. I",
+      "quote": "Second, a constant SR is needed to maintain the large-signal behavior constant over the full CM voltage range."
+    },
+    {
+      "id": "E15",
+      "page": 2,
+      "pages": [
+        2
+      ],
+      "locator": "Sec. I",
+      "quote": "Finally, another important requirement is that the technique used for maintaining the small- and large-signal behaviors constant should not substantially limit the operating frequency range of the whole circuit."
+    },
+    {
+      "id": "E03",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV-A",
+      "quote": "Fig. 5 illustrates a transconductor with rail-to-rail input CM range, which consists of the input stage in Fig. 2 connected to a folded-cascode load."
+    },
+    {
+      "id": "E9",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV-A",
+      "quote": "The nominal biasing current IB has been set to 100 µA."
+    },
+    {
+      "id": "E10",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV-A",
+      "quote": "IBS has also been set to 100 µA, as a good tradeoff between power consumption and the need for pushing the secondary poles due to the level shifters to sufficiently high frequency (with the aspect ratios chosen for the active transistors of the input level shifters, i.e., 40 µm/1 µm, the allowed range of IBS for correct circuit operation is from 50 to 350 µA)."
+    },
+    {
+      "id": "E11",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV-A",
+      "quote": "With the chosen value of IB and the aspect ratios used for the nMOS transistors of the differential input pairs (50 µm/1 µm), the nominal value of the total transconductance is 0.56 mA/V, and the total limiting current is 100 µA."
+    },
+    {
+      "id": "E04",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. IV-B",
+      "quote": "The opamp in Fig. 8 has been designed to operate with nominal values of the biasing currents of the input IB and output stage IOB,Q equal to 100 and 200 µA, respectively."
+    },
+    {
+      "id": "E16",
+      "page": 7,
+      "pages": [
+        7
+      ],
+      "locator": "Sec. IV-B",
+      "quote": "The scaling factor m of the output quiescent current tuning circuit was set equal to 10."
+    },
+    {
+      "id": "E05",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Transconductor gm,t | 0.550 (±0.026) mA/V"
+    },
+    {
+      "id": "E17",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Transconductor Io,t | 99.62 (±3.77) µA"
+    },
+    {
+      "id": "E18",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Transconductor dc open-loop gain | 59.0 dB"
+    },
+    {
+      "id": "E19",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Transconductor Unity-gain frequency | 5.9 (±0.2) MHz"
+    },
+    {
+      "id": "E20",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Transconductor Phase margin | 84°"
+    },
+    {
+      "id": "E21",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Transconductor Power Consumption | 3.42 mW"
+    },
+    {
+      "id": "E22",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Transconductor Area | 0.047 mm²"
+    },
+    {
+      "id": "E23",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Transconductor PSRR+ / PSRR− | 54.4 dB / 52.3 dB"
+    },
+    {
+      "id": "E24",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Transconductor SR+ / SR− | 6.58 / 6.41 V/µs"
+    },
+    {
+      "id": "E25",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Op-amp dc open-loop gain 1 MΩ ∥ 15 pF | 95.1 dB"
+    },
+    {
+      "id": "E26",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Op-amp dc open-loop gain 560 Ω ∥ 33 pF | 67.5 dB"
+    },
+    {
+      "id": "E27",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Op-amp Unity-gain frequency 1 MΩ ∥ 15 pF | 17.5 (±0.7) MHz"
+    },
+    {
+      "id": "E28",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Op-amp Unity-gain frequency 560 Ω ∥ 33 pF | 14.4 (±0.6) MHz"
+    },
+    {
+      "id": "E29",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Op-amp Phase margin 1 MΩ ∥ 15 pF | 60°"
+    },
+    {
+      "id": "E30",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Op-amp Phase margin 560 Ω ∥ 33 pF | 63°"
+    },
+    {
+      "id": "E31",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Op-amp Vo|max / Vo|min 1 MΩ ∥ 15 pF | 3.0 V / 0.0 V"
+    },
+    {
+      "id": "E32",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Op-amp Vo|max / Vo|min 560 Ω ∥ 33 pF | 2.93 V / 0.07 V"
+    },
+    {
+      "id": "E33",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Op-amp Power Consumption | 4.80 mW"
+    },
+    {
+      "id": "E34",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Op-amp Area | 0.081 mm²"
+    },
+    {
+      "id": "E35",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Op-amp Noise (@ 100 kHz) | 66.3 nV/√Hz"
+    },
+    {
+      "id": "E36",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Op-amp Noise (@ 1 MHz) | 28.2 nV/√Hz"
+    },
+    {
+      "id": "E37",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Op-amp CMRR|max / CMRR|min @ dc | 70.0 dB / 50.4 dB"
+    },
+    {
+      "id": "E38",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Op-amp PSRR+ / PSRR− | 55.4 dB / 58.7 dB"
+    },
+    {
+      "id": "E39",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Op-amp SR+ / SR− 1 MΩ ∥ 15 pF | 16.26 / 16.28 V/µs"
+    },
+    {
+      "id": "E40",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Op-amp SR+ / SR− 560 Ω ∥ 33 pF | 14.23 / 13.70 V/µs"
+    },
+    {
+      "id": "E41",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Op-amp THD 1% @ fin = 1MHz 1 MΩ ∥ 15 pF | Out of range"
+    },
+    {
+      "id": "E42",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Op-amp THD 1% @ fin = 1MHz 560 Ω ∥ 33 pF | 2.85 Vp-p"
+    },
+    {
+      "id": "E06",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. III",
+      "quote": "The effect of transistor mismatches on the total limiting current and the total transconductance of the input stage (Fig. 2) was analyzed by means of Monte Carlo simulations, using the process parameter mismatches of the corresponding 0.8-µm fabrication technology."
+    },
+    {
+      "id": "E12",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. III",
+      "quote": "The maximum deviations of Io,t and gm,t over the whole input CM voltage range, which under nominal conditions and no parameter mismatch were 2.63% and 2.74%, respectively, were found to be 3.57% and 3.30% when the mismatches presented a Gaussian distribution with one sigma deviation around their typical process parameter values."
+    },
+    {
+      "id": "E07",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. IV-B",
+      "quote": "Fig. 10 illustrates the experimental frequency responses obtained when varying the input CM voltage from 0.3 to 2.7 V with a step of 0.2 V (load: 1 MΩ∥15 pF)."
+    },
+    {
+      "id": "E43",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. IV-B",
+      "quote": "In the presence of a 560-Ω∥33-pF load, THD reaches 1% for an input signal amplitude around 2.85 Vp-p."
+    },
+    {
+      "id": "E44",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. IV-B",
+      "quote": "The total power consumption of the circuits has been measured at Vi,cm = 1.5 V."
+    },
+    {
+      "id": "E08",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV-A",
+      "quote": "Fig. 7(a) shows the transient response of the transconductor in unity-gain noninverting configuration to a 2.5-µs pulse with an amplitude varying from ±0.2 to ±1.2 V in steps of ±0.2 V around an average value of 1.5 V."
+    },
+    {
+      "id": "E45",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV-A",
+      "quote": "In all cases, the slew-rate is kept almost perfectly constant (SR+ = 6.58 V/µs, SR− = 6.41 V/µs, with CL ≃ 15 pF)."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "test conditions: temperature",
+      "reason": "not_stated",
+      "note": "No temperature or named corner identified in full source."
+    },
+    {
+      "field": "test conditions: process corner",
+      "reason": "not_stated",
+      "note": "No temperature or named corner identified in full source."
+    },
+    {
+      "field": "design variables: CF",
+      "reason": "not_stated",
+      "note": "Miller capacitor and zero-nulling resistor identified; numerical values not given."
+    },
+    {
+      "field": "design variables: RF",
+      "reason": "not_stated",
+      "note": "Miller capacitor and zero-nulling resistor identified; numerical values not given."
+    },
+    {
+      "field": "objectives: T input noise",
+      "reason": "not_stated",
+      "note": "These cells are blank in Table I; O values are not transferred to T."
+    },
+    {
+      "field": "objectives: T CMRR",
+      "reason": "not_stated",
+      "note": "These cells are blank in Table I; O values are not transferred to T."
+    },
+    {
+      "field": "objectives: objectives.quantitative",
+      "reason": "not_stated",
+      "note": "No explicit numerical performance target separated from chosen bias settings and reported results."
+    },
+    {
+      "field": "objectives: O light-load input amplitude at 1% THD",
+      "reason": "not_stated",
+      "note": "The source reports Out of range, without a numerical threshold."
+    }
+  ],
+  "annotation": {
+    "worksheet": "annotations/worksheets/1214729.pdf",
+    "annotator": "AI-assisted reference extraction / 2026-11-24; First Pass completion and review checkboxes confirmed by user / 2026-11-27",
+    "verification": {
+      "Manual extraction completed": false,
+      "Values, units and classification checked": false,
+      "Evidence and missing information checked": false,
+      "JSON conversion completed": false,
+      "Independent human review completed": false
+    },
+    "comments": [],
+    "review_status": "ready",
+    "review_items": [
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'transconductance variation (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 0,
+          "page": 2,
+          "rules": [
+            "shared_row"
+          ],
+          "name_as_written": "transconductance variation (not in list)",
+          "printed_value": "minimize",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'slew-rate variation (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 1,
+          "page": 2,
+          "rules": [
+            "shared_row"
+          ],
+          "name_as_written": "slew-rate variation (not in list)",
+          "printed_value": "minimize",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'high-frequency degradation (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 2,
+          "page": 2,
+          "rules": [
+            "shared_row"
+          ],
+          "name_as_written": "high-frequency degradation (not in list)",
+          "printed_value": "minimize",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "no_metric_id",
+        "blocking": false,
+        "message": "'mobility-matching dependence (not in list)' matches no metric in metric_vocabulary.csv",
+        "trace": {
+          "section": 3,
+          "row": 3,
+          "page": 2,
+          "rules": [
+            "shared_row"
+          ],
+          "name_as_written": "mobility-matching dependence (not in list)",
+          "printed_value": "minimize",
+          "metric_match": null
+        }
+      },
+      {
+        "code": "text_value",
+        "blocking": false,
+        "message": "value 'CMOS' is not a single number; kept in raw",
+        "trace": {
+          "section": 4,
+          "row": 1,
+          "page": 2,
+          "rules": [
+            "shared_row"
+          ],
+          "name_as_written": "process",
+          "printed_value": "CMOS"
+        }
+      }
+    ],
+    "features": [
+      "approximate",
+      "long_worksheet",
+      "name_prefix",
+      "no_metric_id",
+      "qualitative",
+      "shared_row",
+      "text_value",
+      "tolerance",
+      "variant_labels",
+      "w_l_value"
+    ],
+    "corrections": []
+  }
+}

@@ -1,0 +1,788 @@
+{
+  "source": {
+    "paper_id": "1214729",
+    "title": "Constant-gm Constant-Slew-Rate High-Bandwidth Low-Voltage Rail-to-Rail CMOS Input Stage for VLSI Cell Libraries",
+    "doi": "10.1109/JSSC.2003.814430",
+    "year": 2003
+  },
+  "designs": [
+    {
+      "variant": "main",
+      "role": "proposed",
+      "description": null,
+      "circuit_type": "op_amp",
+      "function": null,
+      "topology_ref": {
+        "value": null,
+        "structures": null,
+        "figure": "Fig. 5",
+        "evidence_ids": [
+          "e0"
+        ]
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "variant": "main",
+      "metric": "transconductance",
+      "metric_id": "transconductance",
+      "operator": "=",
+      "value": 0.0005600000000000001,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A/V",
+      "raw": "0.56 mA/V",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e18"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "current",
+      "metric_id": "supply_current",
+      "operator": "=",
+      "value": 9.999999999999999e-05,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "A",
+      "raw": "100 µA",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e18"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "transient response",
+      "metric_id": "transient_response_time",
+      "operator": "=",
+      "value": 2.4999999999999998e-06,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "s",
+      "raw": "2.5-µs",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e20"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "offset",
+      "metric_id": "offset",
+      "operator": "=",
+      "value": 3.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "3 V",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e21"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "THD",
+      "metric_id": "thd",
+      "operator": "=",
+      "value": 1.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "%",
+      "raw": "1%",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e22"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "open-loop gain",
+      "metric_id": "dc_gain",
+      "operator": "=",
+      "value": 59.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "59.0 dB",
+      "conditions": "Transconductor; dc",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e23"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Phase margin",
+      "metric_id": "phase_margin",
+      "operator": "=",
+      "value": 84.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "deg",
+      "raw": "84°",
+      "conditions": "Transconductor",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e24"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Power Consumption",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.00342,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "3.42 mW",
+      "conditions": "Transconductor",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e25"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 4.7e-08,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.047 mm²",
+      "conditions": "Transconductor",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e26"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "PSRR",
+      "metric_id": "psrr",
+      "operator": "=",
+      "value": 54.4,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "54.4 dB / 52.3 dB",
+      "conditions": "Transconductor; ⁺",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e27"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "PSRR",
+      "metric_id": "psrr",
+      "operator": "=",
+      "value": 52.3,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "54.4 dB / 52.3 dB",
+      "conditions": "Transconductor; −",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e27"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "open-loop gain",
+      "metric_id": "dc_gain",
+      "operator": "=",
+      "value": 95.1,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "95.1 dB",
+      "conditions": "Op-amp; dc",
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e28",
+        "e29"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Phase margin",
+      "metric_id": "phase_margin",
+      "operator": "=",
+      "value": 60.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "deg",
+      "raw": "60°",
+      "conditions": "Op-amp",
+      "origin": "measured",
+      "status": "ambiguous",
+      "evidence_ids": [
+        "e30",
+        "e31"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Power Consumption",
+      "metric_id": "power",
+      "operator": "=",
+      "value": 0.0048,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "W",
+      "raw": "4.80 mW",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e32"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "Area",
+      "metric_id": "area",
+      "operator": "=",
+      "value": 8.1e-08,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m²",
+      "raw": "0.081 mm²",
+      "conditions": null,
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e33"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "CMRR",
+      "metric_id": "cmrr",
+      "operator": "=",
+      "value": 70.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "70.0 dB / 50.4 dB",
+      "conditions": "|max; dc",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e34"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "CMRR",
+      "metric_id": "cmrr",
+      "operator": "=",
+      "value": 50.4,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "70.0 dB / 50.4 dB",
+      "conditions": "|min; dc",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e34"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "PSRR",
+      "metric_id": "psrr",
+      "operator": "=",
+      "value": 55.4,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "55.4 dB / 58.7 dB",
+      "conditions": "⁺",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e35"
+      ]
+    },
+    {
+      "variant": "main",
+      "metric": "PSRR",
+      "metric_id": "psrr",
+      "operator": "=",
+      "value": 58.7,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "dB",
+      "raw": "55.4 dB / 58.7 dB",
+      "conditions": "−",
+      "origin": "measured",
+      "status": "stated",
+      "evidence_ids": [
+        "e35"
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "variant": "main",
+      "parameter": "vdd",
+      "operator": "=",
+      "value": 3.0,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "V",
+      "raw": "3-V",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "feature_size",
+      "operator": "=",
+      "value": 8e-07,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "m",
+      "raw": "0.8-µm",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e3",
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "technology",
+      "operator": null,
+      "value": "CMOS",
+      "approximate": false,
+      "tolerance": null,
+      "unit": null,
+      "raw": "CMOS",
+      "status": "stated",
+      "evidence_ids": [
+        "e1",
+        "e3",
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "variant": "main",
+      "parameter": "load_capacitance",
+      "operator": "=",
+      "value": 1.5e-11,
+      "approximate": false,
+      "tolerance": null,
+      "unit": "F",
+      "raw": "15 pF",
+      "status": "stated",
+      "evidence_ids": [
+        "e19"
+      ]
+    }
+  ],
+  "design_variables": [],
+  "simulation_conditions": {
+    "source_type": "both",
+    "corner": "FF",
+    "temperature_C": null,
+    "analysis": [],
+    "other": [],
+    "evidence_ids": [
+      "e6",
+      "e7",
+      "e8",
+      "e9",
+      "e10",
+      "e11",
+      "e12",
+      "e13",
+      "e14",
+      "e15",
+      "e16",
+      "e17"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Abstract",
+      "quote": "Both cells were designed to operate with a 3-V single supply and fabricated in standard 0.8-µ m CMOS technology."
+    },
+    {
+      "id": "e2",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "AND EXPERIMENTAL RESULTS Based on the proposed constant-gm constant-SR high-band- width rail-to-rail input stage, a complete transconductor with rail-to-rail input CM range and an I/O rail-to-rail opamp have been designed to operate with a 3-V single supply."
+    },
+    {
+      "id": "e3",
+      "page": 1,
+      "pages": [
+        1
+      ],
+      "locator": "Sec. I",
+      "quote": "Two practical applications of the proposed circuit (i.e., a transconductor and an opamp), along with their corresponding experimental results obtained from 0.8-µ m CMOS prototypes, are provided in Section IV."
+    },
+    {
+      "id": "e4",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "Both circuits have been fabricated in standard 0.8-µ m CMOS technology."
+    },
+    {
+      "id": "e5",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. V",
+      "quote": "A test chip including the two cir- cuits has been fabricated in standard 0.8-µ m CMOS technology."
+    },
+    {
+      "id": "e6",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "The basic idea for avoiding the variations in the small- and large-signal behaviors of the circuit in Fig. 1(a), without paying any appreciable price on speed, consists in using an appropriate feedforward (FF) canceling section, as illustrated in Fig. 2(a)."
+    },
+    {
+      "id": "e7",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "This FF section is designed so as to display exactly the same variations in the transconductance and in the limiting current as the rail-to-rail input stage in Fig. 1(a), and is connected so that its output current is subtracted from the output current of the input stage."
+    },
+    {
+      "id": "e8",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "Fig. 2(b) depicts a circuit implementation of the FF canceling section."
+    },
+    {
+      "id": "e9",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "The output terminals of the FF canceling section are connected to the output nodes with the same label (i.e., A or B) of the rail-to-rail input stage in Fig. 2(a)."
+    },
+    {
+      "id": "e10",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "In this way, the current contribution of the FF section is subtracted from the output current of the rail-to-rail input stage, as desired."
+    },
+    {
+      "id": "e11",
+      "page": 3,
+      "pages": [
+        3
+      ],
+      "locator": "Sec. III",
+      "quote": "Thus, for Vi,�� levels close to ground, the current source transistors MBA and MBN and, hence, the pair M1N–M2N and the FF canceling section, are cut off."
+    },
+    {
+      "id": "e12",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "However, a current equal to IB is provided to the input pair MA1S–MA2S of the FF section, which cancels out the limiting current and transconductance contribution of one of the differential pairs of the input stage."
+    },
+    {
+      "id": "e13",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "Finally, for Vi,�� values close to V�� , the bias current of the input source followers (MS2, MS4) becomes zero and, consequently, the FF stage and the input pair M1NS–M2NS give no contribution to the output."
+    },
+    {
+      "id": "e14",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "Indeed, when the current source MBN is in the triode region, the current source MBA of the FF canceling stage also operates in the same bias conditions, and the current through MBAS turns out to be identical to the current through MBN."
+    },
+    {
+      "id": "e15",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "To achieve adequately high speed in the injection of the cor- recting current by the FF stage, mainly when the current source MBA is turning off, two current sources I� are included [these currents are generated in the shaded circuit portion at the left side of Fig. 2(b)]."
+    },
+    {
+      "id": "e16",
+      "page": 4,
+      "pages": [
+        4
+      ],
+      "locator": "Sec. III",
+      "quote": "The limiting current Io,�� as well as the transconductance gm,�� contributions of the FF canceling section are shown in Fig. 3(a) and (b), respectively, by dotted lines."
+    },
+    {
+      "id": "e17",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. III",
+      "quote": "The effect of transistor mismatches on the total lim- iting current and the total transconductance of the input stage (Fig. 2) was analyzed by means of Monte Carlo simulations, using the process parameter mismatches of the corresponding 0.8-µ m fabrication technology."
+    },
+    {
+      "id": "e18",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "With the chosen value of IB and the aspect ratios used for the nMOS transistors of the differential input pairs (�0 µ /1 µ ) , the nominal value of the total transconductance is 0.56 mA/V, and the total limiting current is 100 µ A."
+    },
+    {
+      "id": "e19",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Sec. IV",
+      "quote": "With the input CM component at mid supply voltage, the measured dc gain of the transconductor and its unity-gain frequency with a capacitive load CL of 15 pF were around 59 dB and 5.9 MHz, respectively."
+    },
+    {
+      "id": "e20",
+      "page": 6,
+      "pages": [
+        6
+      ],
+      "locator": "Sec. IV",
+      "quote": "Fig. 7(a) shows the transient response of the transconductor in unity-gain noninverting configuration to a 2.5-µ s pulse with an amplitude varying from ± 0.2 to ±1.2 V in steps of ±0.2 V around an average value of 1.5 V."
+    },
+    {
+      "id": "e21",
+      "page": 7,
+      "pages": [
+        7,
+        8
+      ],
+      "locator": "Sec. IV",
+      "quote": "Fig. 9 also provides the offset voltage in the = 3 V, I� = 100 \u0016A) �� 1-MHz input sinewave of the amplifier in unity-gain noninverting configuration (top trace: input signal; bottom trace: output signal)."
+    },
+    {
+      "id": "e22",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "Sec. IV",
+      "quote": "In the presence of a ��0 Ω��� -pF load, THD reaches 1% for an input signal amplitude around 2.85 Vpp ."
+    },
+    {
+      "id": "e23",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Transconductor | dc open-loop gain | 59.0 dB"
+    },
+    {
+      "id": "e24",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Transconductor | Phase margin | 84°"
+    },
+    {
+      "id": "e25",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Transconductor | Power Consumption | 3.42 mW"
+    },
+    {
+      "id": "e26",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Transconductor | Area | 0.047 mm²"
+    },
+    {
+      "id": "e27",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Transconductor | PSRR⁺ / PSRR− | 54.4 dB / 52.3 dB"
+    },
+    {
+      "id": "e28",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Op-amp | dc open-loop gain | 95.1 dB"
+    },
+    {
+      "id": "e29",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Op-amp | dc open-loop gain | 67.5 dB"
+    },
+    {
+      "id": "e30",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Op-amp | Phase margin | 60°"
+    },
+    {
+      "id": "e31",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Op-amp | Phase margin | 63°"
+    },
+    {
+      "id": "e32",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Power Consumption | 4.80 mW"
+    },
+    {
+      "id": "e33",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "Area | 0.081 mm²"
+    },
+    {
+      "id": "e34",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "CMRR|max / CMRR|min @ dc | 70.0 dB / 50.4 dB"
+    },
+    {
+      "id": "e35",
+      "page": 8,
+      "pages": [
+        8
+      ],
+      "locator": "TABLE I",
+      "quote": "PSRR⁺ / PSRR− | 55.4 dB / 58.7 dB"
+    },
+    {
+      "id": "e0",
+      "page": 5,
+      "pages": [
+        5
+      ],
+      "locator": "Fig. 5 caption",
+      "quote": "Fig. 5."
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "simulation_conditions.temperature_C",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.gbw",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.slew_rate",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    },
+    {
+      "field": "objectives.input_noise",
+      "reason": "not_stated",
+      "note": "not found in the text or tables"
+    }
+  ]
+}
